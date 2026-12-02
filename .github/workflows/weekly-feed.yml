@@ -1,0 +1,37 @@
+name: Weekly research briefing
+
+on:
+  schedule:
+    - cron: "0 15 * * 1"   # Mondays 15:00 UTC (7am Pacific)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate briefing
+        id: gen
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: echo "path=$(python feed.py)" >> "$GITHUB_OUTPUT"
+      - name: Commit briefing
+        run: |
+          git config user.name "weekly-feed-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add briefings
+          git commit -m "Add briefing ${{ steps.gen.outputs.path }}" || echo "nothing to commit"
+          git push
+      - name: Open issue (triggers GitHub email notification)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Research briefing $(date +%F)" \
+            --body-file "${{ steps.gen.outputs.path }}" --assignee "${{ github.repository_owner }}"

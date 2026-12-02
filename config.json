@@ -1,0 +1,17 @@
+{
+  "days_back": 7,
+  "max_papers_in_briefing": 12,
+  "candidates_per_topic": 25,
+  "model": "claude-sonnet-5-5",
+  "interests": [
+    "N-heterocyclic carbene monolayers on gold",
+    "self-assembled monolayers on electrode surfaces",
+    "electrochemical interfaces and electrode surface structure",
+    "surface science of metal surfaces and adsorbates",
+    "electrocatalysis and electrode-electrolyte interface",
+    "in situ spectroscopy of electrochemical interfaces",
+    "water splitting and CO2 reduction catalysts",
+    "molecular modification of electrode surfaces"
+  ],
+  "interest_description": "Researcher at LBNL working on NHC (N-heterocyclic carbene) monolayer deposition on gold electrodes and electrochemical characterization. Interested in electrochemistry, surface science, electrode/electrolyte interfaces, molecular surface modification, electrocatalysis, and related methods."
+}

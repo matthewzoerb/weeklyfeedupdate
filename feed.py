@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""Weekly paper briefing: OpenAlex search -> Claude ranking/summary -> markdown."""
+import json, os, sys, urllib.parse, urllib.request, datetime as dt
+
+CFG = json.load(open(os.path.join(os.path.dirname(__file__), "config.json")))
+MAILTO = os.environ.get("CONTACT_EMAIL", "mzoerb@lbl.gov")
+
+
+def http_json(url, data=None, headers=None):
+    req = urllib.request.Request(url, data=data, headers=headers or {})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def abstract_text(inv):
+    if not inv:
+        return ""
+    words = {}
+    for w, pos in inv.items():
+        for p in pos:
+            words[p] = w
+    return " ".join(words[i] for i in sorted(words))
+
+
+def fetch_candidates(start, end):
+    seen = {}
+    for topic in CFG["interests"]:
+        params = {
+            "search": topic,
+            "filter": f"from_publication_date:{start},to_publication_date:{end},type:article,has_doi:true",
+            "per-page": CFG["candidates_per_topic"],
+            "sort": "relevance_score:desc",
+            "mailto": MAILTO,
+        }
+        url = "https://api.openalex.org/works?" + urllib.parse.urlencode(params)
+        try:
+            data = http_json(url)
+        except Exception as e:
+            print(f"warn: topic '{topic}' failed: {e}", file=sys.stderr)
+            continue
+        for w in data.get("results", []):
+            doi = w.get("doi")
+            if not doi or doi in seen:
+                continue
+            auths = w.get("authorships") or []
+            if not auths:
+                continue
+            seen[doi] = {
+                "doi": doi,
+                "title": (w.get("title") or "").strip(),
+                "first_author": auths[0]["author"]["display_name"],
+                "last_author": auths[-1]["author"]["display_name"],
+                "journal": ((w.get("primary_location") or {}).get("source") or {}).get("display_name", ""),
+                "date": w.get("publication_date"),
+                "abstract": abstract_text(w.get("abstract_inverted_index"))[:1800],
+            }
+    return list(seen.values())
+
+
+def ask_claude(cands):
+    listing = "\n\n".join(
+        f"[{i}] {c['title']} ({c['journal']})\nAbstract: {c['abstract'] or 'N/A'}"
+        for i, c in enumerate(cands)
+    )
+    prompt = f"""Reader profile: {CFG['interest_description']}
+
+Below are candidate papers published in the last week. Select the {CFG['max_papers_in_briefing']} (or fewer, if few are genuinely relevant) most relevant and impactful for this reader. Skip papers with no abstract unless the title is clearly on point.
+
+For each, write a 2-3 sentence note on why the findings matter. Base it ONLY on the abstract; do not invent results, numbers, or claims.
+
+Return ONLY JSON: [{{"index": <int>, "why": "<note>"}}, ...] ordered most to least relevant.
+
+{listing}"""
+    body = json.dumps({
+        "model": CFG["model"],
+        "max_tokens": 4000,
+        "messages": [{"role": "user", "content": prompt}],
+    }).encode()
+    resp = http_json(
+        "https://api.anthropic.com/v1/messages",
+        data=body,
+        headers={
+            "x-api-key": os.environ["ANTHROPIC_API_KEY"],
+            "anthropic-version": "2023-06-01",
+            "content-type": "application/json",
+        },
+    )
+    text = "".join(b.get("text", "") for b in resp["content"])
+    text = text[text.index("["): text.rindex("]") + 1]
+    return json.loads(text)
+
+
+def main():
+    end = dt.date.today()
+    start = end - dt.timedelta(days=CFG["days_back"])
+    cands = fetch_candidates(start.isoformat(), end.isoformat())
+    print(f"{len(cands)} candidates", file=sys.stderr)
+    lines = [f"# Weekly research briefing: {start} to {end}", ""]
+    if not cands:
+        lines.append("No candidate papers found this week.")
+    else:
+        picks = ask_claude(cands)
+        for n, p in enumerate(picks, 1):
+            c = cands[p["index"]]
+            lines += [
+                f"## {n}. {c['title']}",
+                f"**First author:** {c['first_author']} | **Last author:** {c['last_author']}  ",
+                f"*{c['journal']}, {c['date']}*  ",
+                f"**DOI:** [{c['doi'].replace('https://doi.org/', '')}]({c['doi']})",
+                "",
+                f"**Why it matters:** {p['why']}",
+                "",
+            ]
+        lines.append("---\n*Notes are generated from abstracts only; read the paper before relying on them.*")
+    out = "\n".join(lines)
+    os.makedirs("briefings", exist_ok=True)
+    path = f"briefings/{end}.md"
+    open(path, "w").write(out)
+    print(path)
+
+
+if __name__ == "__main__":
+    main()
