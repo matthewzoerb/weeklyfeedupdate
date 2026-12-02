@@ -27,7 +27,7 @@ def main():
     path = sys.argv[1]
     user, pw = os.environ["SMTP_USER"], os.environ["SMTP_PASSWORD"]
     host, port = os.environ["SMTP_HOST"], int(os.environ.get("SMTP_PORT") or 587)
-    to = os.environ.get("EMAIL_TO") or "mzoerb@lbl.gov"
+    to = os.environ.get("EMAIL_TO") or "Matthew.zoerb@berkeley.edu"
     msg = build_message(path, to, os.environ.get("EMAIL_FROM") or user)
     ctx = ssl.create_default_context()
     if port == 465:
