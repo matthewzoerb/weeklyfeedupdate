@@ -21,7 +21,9 @@ jobs:
         id: gen
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: echo "path=$(python feed.py)" >> "$GITHUB_OUTPUT"
+        run: |
+          path=$(python feed.py)
+          echo "path=$path" >> "$GITHUB_OUTPUT"
       - name: Commit briefing
         run: |
           git config user.name "weekly-feed-bot"

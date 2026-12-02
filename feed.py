@@ -104,13 +104,24 @@ def to_cand(w):
     auths = w.get("authorships") or []
     if not auths or not w.get("doi"):
         return None
-    names = [a["author"]["display_name"] for a in auths]
+    auths = [a for a in auths if a.get("author")]
+    if not auths:
+        return None
+    names = [a["author"].get("display_name") or "" for a in auths]
     positions = [("first" if i == 0 else "last" if i == len(names) - 1 else "middle", n) for i, n in enumerate(names)]
     src = (w.get("primary_location") or {}).get("source") or {}
     return {"doi": w["doi"], "title": (w.get("title") or "").strip(), "first_author": names[0], "last_author": names[-1],
             "journal": src.get("display_name", ""), "source_type": src.get("type", ""), "date": w.get("publication_date"),
             "abstract": abstract_text(w.get("abstract_inverted_index"))[:2000], "positions": positions,
-            "author_ids": [a["author"]["id"].rsplit("/", 1)[-1] for a in auths]}
+            "author_ids": [a["author"]["id"].rsplit("/", 1)[-1] for a in auths if a["author"].get("id")]}
+
+
+def safe_cand(w):
+    try:
+        return to_cand(w)
+    except Exception as e:
+        print(f"warn: skipped malformed record: {e}", file=sys.stderr)
+        return None
 
 
 def search_works(query, start, end, per_page):
@@ -122,7 +133,7 @@ def search_works(query, start, end, per_page):
         data = http_json("https://api.openalex.org/works?" + urllib.parse.urlencode(p))
     except Exception as e:
         print(f"warn: '{query}' failed: {e}", file=sys.stderr); return []
-    return [c for c in (to_cand(w) for w in (data or {}).get("results", [])) if c]
+    return [c for c in (safe_cand(w) for w in (data or {}).get("results", [])) if c]
 
 
 def fetch_candidates(start, end):
@@ -149,7 +160,7 @@ def fetch_by_authors(id_to_label, start, end):
         except Exception as e:
             print(f"warn: author fetch failed: {e}", file=sys.stderr); continue
         for w in (data or {}).get("results", []):
-            c = to_cand(w)
+            c = safe_cand(w)
             if not c: continue
             c["followed"] = sorted({id_to_label[a] for a in c["author_ids"] if a in id_to_label})
             out[c["doi"]] = c
