@@ -1072,13 +1072,6 @@
    "confidence": "medium"
   },
   {
-   "keyword": "abstract available",
-   "topic": "",
-   "weight": 0.146,
-   "basis": "observed",
-   "confidence": "medium"
-  },
-  {
    "keyword": "anion exchange",
    "topic": "membrane_electrolyzers_fuel_cells",
    "weight": 0.134,
@@ -1521,20 +1514,6 @@
   },
   {
    "keyword": "tandem solar",
-   "topic": "",
-   "weight": 0.061,
-   "basis": "observed",
-   "confidence": "low"
-  },
-  {
-   "keyword": "joule available",
-   "topic": "",
-   "weight": 0.061,
-   "basis": "observed",
-   "confidence": "low"
-  },
-  {
-   "keyword": "available online",
    "topic": "",
    "weight": 0.061,
    "basis": "observed",
