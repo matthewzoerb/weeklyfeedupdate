@@ -13,5 +13,10 @@
     "water splitting and CO2 reduction catalysts",
     "molecular modification of electrode surfaces"
   ],
-  "interest_description": "Researcher at LBNL working on NHC (N-heterocyclic carbene) monolayer deposition on gold electrodes and electrochemical characterization. Interested in electrochemistry, surface science, electrode/electrolyte interfaces, molecular surface modification, electrocatalysis, and related methods."
+  "interest_description": "Researcher at LBNL working on NHC (N-heterocyclic carbene) monolayer deposition on gold electrodes and electrochemical characterization. Interested in electrochemistry, surface science, electrode/electrolyte interfaces, molecular surface modification, electrocatalysis, and related methods.",
+  "watched_authors": {
+    "Yogesh Surendranath (MIT)": "A5021899292",
+    "Marc T. M. Koper (Leiden)": "A5028485156",
+    "Kelsey A. Stoerzinger (Oregon State)": "A5037449353"
+  }
 }

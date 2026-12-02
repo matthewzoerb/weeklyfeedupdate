@@ -91,6 +91,56 @@ Return ONLY JSON: [{{"index": <int>, "why": "<note>"}}, ...] ordered most to lea
     return json.loads(text)
 
 
+def fetch_watched(start, end):
+    """All new works by followed authors, no relevance filtering."""
+    ids = CFG.get("watched_authors", {})
+    if not ids:
+        return []
+    by_id = {v: k for k, v in ids.items()}
+    params = {
+        "filter": f"authorships.author.id:{'|'.join(ids.values())},from_publication_date:{start},to_publication_date:{end},has_doi:true",
+        "per-page": 100,
+        "sort": "publication_date:desc",
+        "mailto": MAILTO,
+    }
+    try:
+        data = http_json("https://api.openalex.org/works?" + urllib.parse.urlencode(params))
+    except Exception as e:
+        print(f"warn: watched authors failed: {e}", file=sys.stderr)
+        return []
+    out = []
+    for w in data.get("results", []):
+        auths = w.get("authorships") or []
+        if not auths or not w.get("doi"):
+            continue
+        followed = [by_id[a["author"]["id"].rsplit("/", 1)[-1]] for a in auths
+                    if a["author"]["id"].rsplit("/", 1)[-1] in by_id]
+        out.append({
+            "doi": w["doi"],
+            "title": (w.get("title") or "").strip(),
+            "first_author": auths[0]["author"]["display_name"],
+            "last_author": auths[-1]["author"]["display_name"],
+            "journal": ((w.get("primary_location") or {}).get("source") or {}).get("display_name", ""),
+            "date": w.get("publication_date"),
+            "abstract": abstract_text(w.get("abstract_inverted_index"))[:1800],
+            "followed": followed,
+        })
+    return out
+
+
+def render(c, n, label, note):
+    lines = [
+        f"## {n}. {c['title']}",
+        f"**First author:** {c['first_author']} | **Last author:** {c['last_author']}  ",
+        f"*{c['journal']}, {c['date']}*  ",
+    ]
+    if c.get("followed"):
+        lines.append(f"**Followed author:** {', '.join(c['followed'])}  ")
+    lines += [f"**DOI:** [{c['doi'].replace('https://doi.org/', '')}]({c['doi']})", "",
+              f"**{label}:** {note}", ""]
+    return lines
+
+
 def snippet(text, limit=450):
     if not text:
         return "(No abstract available.)"
@@ -111,25 +161,27 @@ def fallback_picks(cands):
 def main():
     end = dt.date.today()
     start = end - dt.timedelta(days=CFG["days_back"])
-    cands = fetch_candidates(start.isoformat(), end.isoformat())
-    print(f"{len(cands)} candidates", file=sys.stderr)
     lines = [f"# Weekly research briefing: {start} to {end}", ""]
+
+    watched = fetch_watched(start.isoformat(), end.isoformat())
+    lines += ["# Papers from authors you follow", ""]
+    if watched:
+        for n, c in enumerate(watched, 1):
+            lines += render(c, n, "Abstract excerpt", snippet(c["abstract"]))
+    else:
+        lines += ["No new papers from followed authors this week.", ""]
+    seen = {c["doi"] for c in watched}
+
+    cands = [c for c in fetch_candidates(start.isoformat(), end.isoformat()) if c["doi"] not in seen]
+    print(f"{len(watched)} watched, {len(cands)} candidates", file=sys.stderr)
+    lines += ["# Topic highlights", ""]
     if not cands:
         lines.append("No candidate papers found this week.")
     else:
         picks = ask_claude(cands) if os.environ.get("ANTHROPIC_API_KEY") else fallback_picks(cands)
         for n, p in enumerate(picks, 1):
-            c = cands[p["index"]]
-            lines += [
-                f"## {n}. {c['title']}",
-                f"**First author:** {c['first_author']} | **Last author:** {c['last_author']}  ",
-                f"*{c['journal']}, {c['date']}*  ",
-                f"**DOI:** [{c['doi'].replace('https://doi.org/', '')}]({c['doi']})",
-                "",
-                f"**{p.get('label', 'Why it matters')}:** {p['why']}",
-                "",
-            ]
-        lines.append("---\n*Ranked by OpenAlex relevance; excerpts are from abstracts. Read the paper before relying on them.*")
+            lines += render(cands[p["index"]], n, p.get("label", "Why it matters"), p["why"])
+        lines.append("---\n*Topic picks ranked by OpenAlex relevance; excerpts are from abstracts. Read the paper before relying on them.*")
     out = "\n".join(lines)
     os.makedirs("briefings", exist_ok=True)
     path = f"briefings/{end}.md"
