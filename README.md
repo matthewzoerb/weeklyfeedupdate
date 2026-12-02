@@ -11,7 +11,7 @@ Each entry: title, first and last author, journal/date, hyperlinked DOI, and a s
 4. Edit `config.json` to tune interests, window, and number of papers.
 
 ## Literature preference profile
-`literature_profile/` holds the profile built from the lab's curated Feedly feed (see `literature_profile/README_profile.md`): journal, author and keyword watchlists (`watchlists.json`) and `publications.csv`. Only 13% of records have a DOI in the source, so run **Actions > Enrich DOIs from OpenAlex** to fill them in. Matches require title-prefix similarity plus author agreement; uncertain ones stay blank (`doi_status` = `ambiguous` / `not_found`) and weak ones are labeled `openalex_matched_low_confidence`. Scripts: `scripts/parse_cards.py`, `analyze.py`, `finalize.py`, `enrich_dois.py`.
+`literature_profile/` holds the profile built from the lab's curated Feedly feed (see `literature_profile/README_profile.md`): journal, author and keyword watchlists (`watchlists.json`) and `publications.csv`. Only 13% of records have a DOI in the source. DOI enrichment is paused: `scripts/enrich_dois.py` is kept for later but has no workflow, and it is not needed by the weekly feed. To resume, restore `.github/workflows/enrich-dois.yml` from git history (commit 4b2e0a8). Scripts: `scripts/parse_cards.py`, `analyze.py`, `finalize.py`, `enrich_dois.py`.
 
 ## How papers are scored (no API key needed)
 `feed.py` scores each candidate from `literature_profile/data/watchlists.json` and `config.json`:
