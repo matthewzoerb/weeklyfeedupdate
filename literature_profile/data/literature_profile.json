@@ -1,0 +1,837 @@
+{
+ "schema_version": "1.0",
+ "generated": "2026-12-02",
+ "source_file": "Boettcher_Lab_Interesting_Recent_Articles.pdf.txt",
+ "source_description": "Text extraction of a Feedly card view (\"Boettcher Lab / Interesting Recent Articles\"), all cards tagged source \"teste\"; multi-column PDF text with lossy layout.",
+ "counts": {
+  "raw_cards": 1220,
+  "unique_publications": 1210,
+  "duplicates_removed": 10,
+  "with_title_text": 998,
+  "titles_truncated_in_source": 743,
+  "with_complete_doi": 155,
+  "with_truncated_doi": 132,
+  "with_resolved_journal": 562,
+  "with_author_list": 948,
+  "multi_author_lists": 595,
+  "single_author_lists": 352
+ },
+ "time_coverage": {
+  "approx_scrape_month": "2026-11",
+  "calibration_n": 180,
+  "calibration_sd_months": 0.54,
+  "by_approx_year": {
+   "2020": 20,
+   "2021": 394,
+   "2022": 365,
+   "2023": 285,
+   "2024": 87,
+   "2025": 59
+  },
+  "note": "Item ages are relative (\"53mo\"); dates derived from a scrape month calibrated on items with an explicit publication date. Treat as +/-1-2 months. Some items may be saved later than published."
+ },
+ "observed": {
+  "journal_ranking": [
+   {
+    "rank": "1",
+    "journal": "Journal of the American Chemical Society",
+    "n_publications": "98",
+    "share_of_resolved": "0.1744",
+    "watch_tier": "1"
+   },
+   {
+    "rank": "2",
+    "journal": "Nature",
+    "n_publications": "77",
+    "share_of_resolved": "0.137",
+    "watch_tier": "1"
+   },
+   {
+    "rank": "3",
+    "journal": "ACS Catalysis",
+    "n_publications": "67",
+    "share_of_resolved": "0.1192",
+    "watch_tier": "1"
+   },
+   {
+    "rank": "4",
+    "journal": "ACS Energy Letters",
+    "n_publications": "62",
+    "share_of_resolved": "0.1103",
+    "watch_tier": "1"
+   },
+   {
+    "rank": "5",
+    "journal": "Energy & Environmental Science",
+    "n_publications": "49",
+    "share_of_resolved": "0.0872",
+    "watch_tier": "2"
+   },
+   {
+    "rank": "6",
+    "journal": "ACS Applied Energy Materials",
+    "n_publications": "45",
+    "share_of_resolved": "0.0801",
+    "watch_tier": "2"
+   },
+   {
+    "rank": "7",
+    "journal": "Chemistry of Materials",
+    "n_publications": "37",
+    "share_of_resolved": "0.0658",
+    "watch_tier": "2"
+   },
+   {
+    "rank": "8",
+    "journal": "Nano Letters",
+    "n_publications": "23",
+    "share_of_resolved": "0.0409",
+    "watch_tier": "2"
+   },
+   {
+    "rank": "9",
+    "journal": "Nature Energy",
+    "n_publications": "21",
+    "share_of_resolved": "0.0374",
+    "watch_tier": "3"
+   },
+   {
+    "rank": "10",
+    "journal": "Nature Catalysis",
+    "n_publications": "19",
+    "share_of_resolved": "0.0338",
+    "watch_tier": "3"
+   },
+   {
+    "rank": "11",
+    "journal": "The Journal of Physical Chemistry Letters",
+    "n_publications": "19",
+    "share_of_resolved": "0.0338",
+    "watch_tier": "3"
+   },
+   {
+    "rank": "12",
+    "journal": "Nature Chemistry",
+    "n_publications": "12",
+    "share_of_resolved": "0.0214",
+    "watch_tier": "3"
+   },
+   {
+    "rank": "13",
+    "journal": "Science",
+    "n_publications": "10",
+    "share_of_resolved": "0.0178",
+    "watch_tier": "3"
+   },
+   {
+    "rank": "14",
+    "journal": "Joule",
+    "n_publications": "10",
+    "share_of_resolved": "0.0178",
+    "watch_tier": "3"
+   },
+   {
+    "rank": "15",
+    "journal": "Nature Materials",
+    "n_publications": "6",
+    "share_of_resolved": "0.0107",
+    "watch_tier": "3"
+   },
+   {
+    "rank": "16",
+    "journal": "Nature Reviews Materials",
+    "n_publications": "4",
+    "share_of_resolved": "0.0071",
+    "watch_tier": "3"
+   },
+   {
+    "rank": "17",
+    "journal": "Nature Nanotechnology",
+    "n_publications": "3",
+    "share_of_resolved": "0.0053",
+    "watch_tier": "3"
+   }
+  ],
+  "top_authors": [
+   {
+    "name": "Serhiy Cherevko",
+    "author_id": "cherevko|serhiy",
+    "watch_tier": 1,
+    "last_author_n": 4,
+    "first_author_n": 0,
+    "middle_n": 4,
+    "sole_listed_n": 0,
+    "total_appearances": 8,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Marc T. M. Koper",
+    "author_id": "koper|marc",
+    "watch_tier": 1,
+    "last_author_n": 4,
+    "first_author_n": 0,
+    "middle_n": 3,
+    "sole_listed_n": 0,
+    "total_appearances": 7,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred; also user-specified follow",
+    "openalex_id": "A5028485156"
+   },
+   {
+    "name": "Thomas F. Jaramillo",
+    "author_id": "jaramillo|thomas",
+    "watch_tier": 1,
+    "last_author_n": 4,
+    "first_author_n": 0,
+    "middle_n": 2,
+    "sole_listed_n": 0,
+    "total_appearances": 6,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Thomas J. Schmidt",
+    "author_id": "schmidt|thomas",
+    "watch_tier": 1,
+    "last_author_n": 4,
+    "first_author_n": 0,
+    "middle_n": 2,
+    "sole_listed_n": 0,
+    "total_appearances": 6,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Daniel G. Nocera",
+    "author_id": "nocera|daniel",
+    "watch_tier": 1,
+    "last_author_n": 4,
+    "first_author_n": 0,
+    "middle_n": 0,
+    "sole_listed_n": 1,
+    "total_appearances": 5,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Curtis P. Berlinguette",
+    "author_id": "berlinguette|curtis",
+    "watch_tier": 1,
+    "last_author_n": 4,
+    "first_author_n": 0,
+    "middle_n": 0,
+    "sole_listed_n": 0,
+    "total_appearances": 4,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Peter Strasser",
+    "author_id": "strasser|peter",
+    "watch_tier": 1,
+    "last_author_n": 4,
+    "first_author_n": 0,
+    "middle_n": 0,
+    "sole_listed_n": 0,
+    "total_appearances": 4,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Shannon W. Boettcher",
+    "author_id": "boettcher|shannon",
+    "watch_tier": 1,
+    "last_author_n": 4,
+    "first_author_n": 0,
+    "middle_n": 0,
+    "sole_listed_n": 0,
+    "total_appearances": 4,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Delia J. Milliron",
+    "author_id": "milliron|delia",
+    "watch_tier": 2,
+    "last_author_n": 3,
+    "first_author_n": 0,
+    "middle_n": 1,
+    "sole_listed_n": 0,
+    "total_appearances": 4,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Edward H. Sargent",
+    "author_id": "sargent|edward",
+    "watch_tier": 2,
+    "last_author_n": 3,
+    "first_author_n": 0,
+    "middle_n": 1,
+    "sole_listed_n": 0,
+    "total_appearances": 4,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Yang Shao-Horn",
+    "author_id": "shaohorn|yang",
+    "watch_tier": 2,
+    "last_author_n": 3,
+    "first_author_n": 0,
+    "middle_n": 1,
+    "sole_listed_n": 0,
+    "total_appearances": 4,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Dirk Henkensmeier",
+    "author_id": "henkensmeier|dirk",
+    "watch_tier": 2,
+    "last_author_n": 3,
+    "first_author_n": 0,
+    "middle_n": 0,
+    "sole_listed_n": 0,
+    "total_appearances": 3,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Jun Chen",
+    "author_id": "chen|jun",
+    "watch_tier": 2,
+    "last_author_n": 3,
+    "first_author_n": 0,
+    "middle_n": 0,
+    "sole_listed_n": 0,
+    "total_appearances": 3,
+    "identity_ambiguity": "high",
+    "confidence": "low",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Michael V. Mirkin",
+    "author_id": "mirkin|michael",
+    "watch_tier": 2,
+    "last_author_n": 3,
+    "first_author_n": 0,
+    "middle_n": 0,
+    "sole_listed_n": 0,
+    "total_appearances": 3,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Tianyou Zhai",
+    "author_id": "zhai|tianyou",
+    "watch_tier": 2,
+    "last_author_n": 3,
+    "first_author_n": 0,
+    "middle_n": 0,
+    "sole_listed_n": 0,
+    "total_appearances": 3,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Yanguang Li",
+    "author_id": "li|yanguang",
+    "watch_tier": 2,
+    "last_author_n": 3,
+    "first_author_n": 0,
+    "middle_n": 0,
+    "sole_listed_n": 0,
+    "total_appearances": 3,
+    "identity_ambiguity": "high",
+    "confidence": "low",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Yi Cui",
+    "author_id": "cui|yi",
+    "watch_tier": 2,
+    "last_author_n": 3,
+    "first_author_n": 0,
+    "middle_n": 0,
+    "sole_listed_n": 0,
+    "total_appearances": 3,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Adam Z. Weber",
+    "author_id": "weber|adam",
+    "watch_tier": 2,
+    "last_author_n": 2,
+    "first_author_n": 0,
+    "middle_n": 3,
+    "sole_listed_n": 0,
+    "total_appearances": 5,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Lei Wang",
+    "author_id": "wang|lei",
+    "watch_tier": 2,
+    "last_author_n": 1,
+    "first_author_n": 0,
+    "middle_n": 4,
+    "sole_listed_n": 0,
+    "total_appearances": 5,
+    "identity_ambiguity": "high",
+    "confidence": "low",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Simon Thiele",
+    "author_id": "thiele|simon",
+    "watch_tier": 2,
+    "last_author_n": 1,
+    "first_author_n": 0,
+    "middle_n": 4,
+    "sole_listed_n": 0,
+    "total_appearances": 5,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Wenjie Li",
+    "author_id": "li|wenjie",
+    "watch_tier": 2,
+    "last_author_n": 1,
+    "first_author_n": 1,
+    "middle_n": 1,
+    "sole_listed_n": 1,
+    "total_appearances": 4,
+    "identity_ambiguity": "high",
+    "confidence": "low",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Christopher Hahn",
+    "author_id": "hahn|christopher",
+    "watch_tier": 2,
+    "last_author_n": 1,
+    "first_author_n": 0,
+    "middle_n": 3,
+    "sole_listed_n": 0,
+    "total_appearances": 4,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Ivan P. Parkin",
+    "author_id": "parkin|ivan",
+    "watch_tier": 2,
+    "last_author_n": 1,
+    "first_author_n": 0,
+    "middle_n": 3,
+    "sole_listed_n": 0,
+    "total_appearances": 4,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Michal Bajdich",
+    "author_id": "bajdich|michal",
+    "watch_tier": 2,
+    "last_author_n": 1,
+    "first_author_n": 0,
+    "middle_n": 3,
+    "sole_listed_n": 0,
+    "total_appearances": 4,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   },
+   {
+    "name": "Primož Jovanovič",
+    "author_id": "jovanovic|primoz",
+    "watch_tier": 2,
+    "last_author_n": 1,
+    "first_author_n": 0,
+    "middle_n": 3,
+    "sole_listed_n": 0,
+    "total_appearances": 4,
+    "identity_ambiguity": "low",
+    "confidence": "medium",
+    "basis": "observed(counts); tier=inferred",
+    "openalex_id": ""
+   }
+  ],
+  "topic_distribution": [
+   {
+    "topic": "other_unclassified",
+    "n_publications": "237",
+    "share": "0.1959",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "insufficient_text",
+    "n_publications": "180",
+    "share": "0.1488",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "battery_liquid_electrolytes_sei",
+    "n_publications": "128",
+    "share": "0.1058",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "electrode_electrolyte_interface_edl",
+    "n_publications": "112",
+    "share": "0.0926",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "membrane_electrolyzers_fuel_cells",
+    "n_publications": "102",
+    "share": "0.0843",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "materials_synthesis_nanostructures",
+    "n_publications": "82",
+    "share": "0.0678",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "operando_spectroscopy_microscopy",
+    "n_publications": "55",
+    "share": "0.0455",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "oxygen_evolution_water_oxidation",
+    "n_publications": "48",
+    "share": "0.0397",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "co2_co_reduction",
+    "n_publications": "45",
+    "share": "0.0372",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "electrocatalyst_design_active_sites",
+    "n_publications": "40",
+    "share": "0.0331",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "photoelectrochemistry_solar",
+    "n_publications": "38",
+    "share": "0.0314",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "oxygen_reduction_pt_catalysts",
+    "n_publications": "30",
+    "share": "0.0248",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "energy_systems_policy_techno_economics",
+    "n_publications": "21",
+    "share": "0.0174",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "electroanalysis_kinetics_transport",
+    "n_publications": "20",
+    "share": "0.0165",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "ceramic_ionics_proton_conductors",
+    "n_publications": "17",
+    "share": "0.014",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "solid_state_batteries_cathodes",
+    "n_publications": "16",
+    "share": "0.0132",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "theory_modeling_ml",
+    "n_publications": "12",
+    "share": "0.0099",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "molecular_surface_modification_sams",
+    "n_publications": "12",
+    "share": "0.0099",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "nitrogen_cycle_electrosynthesis",
+    "n_publications": "8",
+    "share": "0.0066",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   },
+   {
+    "topic": "hydrogen_evolution_oxidation",
+    "n_publications": "7",
+    "share": "0.0058",
+    "basis": "inferred(rule-based keyword taxonomy)"
+   }
+  ],
+  "recurring_groups": [
+   {
+    "group_lead": "Serhiy Cherevko",
+    "lead_id": "cherevko|serhiy",
+    "n_last_author_pubs": "4",
+    "top_topics": "membrane_electrolyzers_fuel_cells:2;operando_spectroscopy_microscopy:1",
+    "recurring_coauthors": "Konrad Ehelebe:4;Thomas Böhm:3;Markus Bierling:3;Simon Thiele:3;Karl J. J. Mayrhofer:3",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Daniel G. Nocera",
+    "lead_id": "nocera|daniel",
+    "n_last_author_pubs": "4",
+    "top_topics": "insufficient_text:2;other_unclassified:1",
+    "recurring_coauthors": "Samuel S. Veroneau:4;Agnes E. Thorarinsdottir:3;Alaina C. Hartnett:3;Thomas P. Keane:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Curtis P. Berlinguette",
+    "lead_id": "berlinguette|curtis",
+    "n_last_author_pubs": "4",
+    "top_topics": "other_unclassified:2;insufficient_text:2",
+    "recurring_coauthors": "Eric W. Lees:3;Zishuai Zhang:2;Justin C. Bui:2;Adam Z. Weber:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Thomas J. Schmidt",
+    "lead_id": "schmidt|thomas",
+    "n_last_author_pubs": "4",
+    "top_topics": "operando_spectroscopy_microscopy:2;theory_modeling_ml:1",
+    "recurring_coauthors": "Justus S. Diercks:2;Juan Herranz:2;Nataša Diklić:2;Adam H. Clark:2;Maarten Nachtegaal:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Shannon W. Boettcher",
+    "lead_id": "boettcher|shannon",
+    "n_last_author_pubs": "4",
+    "top_topics": "insufficient_text:2;battery_liquid_electrolytes_sei:1",
+    "recurring_coauthors": "Raina A. Krivina:2;Grace A. Lindquist:2;Meikun Shen:2;Aaron J. Kaufman:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Thomas F. Jaramillo",
+    "lead_id": "jaramillo|thomas",
+    "n_last_author_pubs": "4",
+    "top_topics": "other_unclassified:1;insufficient_text:1",
+    "recurring_coauthors": "McKenzie A. Hubert:2;Eric B. Duoss:2;Sarah E. Baker:2;Christopher Hahn:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Peter Strasser",
+    "lead_id": "strasser|peter",
+    "n_last_author_pubs": "4",
+    "top_topics": "insufficient_text:2;oxygen_evolution_water_oxidation:2",
+    "recurring_coauthors": "Fabio Dionigi:3;Thomas Merzdorf:3;Hyung-Suk Oh:2;Malte Klingenhof:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Marc T. M. Koper",
+    "lead_id": "koper|marc",
+    "n_last_author_pubs": "4",
+    "top_topics": "insufficient_text:2;electrode_electrolyte_interface_edl:1",
+    "recurring_coauthors": "Mariana C. O. Monteiro:2;Akansha Goyal:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Dirk Henkensmeier",
+    "lead_id": "henkensmeier|dirk",
+    "n_last_author_pubs": "3",
+    "top_topics": "membrane_electrolyzers_fuel_cells:3",
+    "recurring_coauthors": "Asridin Dayan:2;Kobra Azizi:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Yanguang Li",
+    "lead_id": "li|yanguang",
+    "n_last_author_pubs": "3",
+    "top_topics": "membrane_electrolyzers_fuel_cells:1;co2_co_reduction:1",
+    "recurring_coauthors": "Lin He:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Tianyou Zhai",
+    "lead_id": "zhai|tianyou",
+    "n_last_author_pubs": "3",
+    "top_topics": "operando_spectroscopy_microscopy:1;electrode_electrolyte_interface_edl:1",
+    "recurring_coauthors": "Jiakun Fang:3;Qunlei Wen:3;Danji Huang:3;Youwen Liu:3;Wenbin Wang:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Yang Shao-Horn",
+    "lead_id": "shaohorn|yang",
+    "n_last_author_pubs": "3",
+    "top_topics": "insufficient_text:1;materials_synthesis_nanostructures:1",
+    "recurring_coauthors": "Jiayu Peng:3",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Yi Cui",
+    "lead_id": "cui|yi",
+    "n_last_author_pubs": "3",
+    "top_topics": "battery_liquid_electrolytes_sei:3",
+    "recurring_coauthors": "Zhenan Bao:3;David T. Boyle:2;Yuelang Chen:2;Sang Cheol Kim:2;Rafael A. Vilá:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Michael V. Mirkin",
+    "lead_id": "mirkin|michael",
+    "n_last_author_pubs": "3",
+    "top_topics": "operando_spectroscopy_microscopy:1;insufficient_text:1",
+    "recurring_coauthors": "Gaukhar Askarova:3;Koushik Barman:3;Xiang Wang:2;Rui Jia:2;Guoxiang Hu:2",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   },
+   {
+    "group_lead": "Delia J. Milliron",
+    "lead_id": "milliron|delia",
+    "n_last_author_pubs": "3",
+    "top_topics": "insufficient_text:2;battery_liquid_electrolytes_sei:1",
+    "recurring_coauthors": "Lauren C. Reimnitz:3",
+    "institution": "",
+    "institution_basis": "not_in_source",
+    "basis": "inferred(last-author-led group)"
+   }
+  ]
+ },
+ "inferred": {
+  "topic_labels": "Rule-based keyword taxonomy applied to (mostly truncated) titles; cross-checked with unsupervised TF-IDF/KMeans (clusters_data_driven.csv).",
+  "publisher_hints": {
+   "American Chemical Society": 367,
+   "unknown": 346,
+   "Springer Nature (article-page format)": 147,
+   "Springer Nature": 142,
+   "Springer Nature (nature.com comment-box format)": 114,
+   "Royal Society of Chemistry": 49,
+   "Elsevier/ScienceDirect (RSS format)": 25,
+   "AAAS": 10,
+   "Cell Press/Elsevier": 10
+  },
+  "groups": "Research groups = recurring last authors plus their recurring co-authors. No affiliations in source.",
+  "watch_tiers": "Tier cut-offs are analyst-defined (journals: cumulative share 50%/80%; authors: last-author and total counts)."
+ },
+ "not_available": [
+  "institutions/affiliations",
+  "corresponding-author flags",
+  "full abstracts",
+  "complete author lists for single-name Springer-style cards",
+  "journal for ~54% of records",
+  "DOI for ~87% of records",
+  "who curated each item / why",
+  "full (untruncated) titles for ~74% of titled records"
+ ],
+ "confidence": {
+  "journal_ranking": "medium (observed, but resolved for only 46% of records and skewed to ACS/Nature-style feeds)",
+  "author_ranking": "medium for multi-author lists; low for single-name cards and common-surname identities",
+  "topic_clusters": "low-medium (truncated titles; 17% no usable text)",
+  "groups": "low-medium",
+  "keywords": "medium",
+  "institutions": "none (not in data)"
+ },
+ "sampling_biases": [
+  "Publisher/feed-format bias: ACS, Nature-portfolio, RSC (EES) and Joule items expose journal names; Wiley/Elsevier/other items mostly do not, so journal ranks undercount those publishers.",
+  "Author-position bias: ACS/Wiley cards list all authors; Springer-style cards list a single name, so first/last roles cannot be assigned for ~29% of records.",
+  "22% of records have no author field, concentrated in news/commentary-like items.",
+  "Feed is an automated Zapier/Feedly pipeline, not a record of what lab members read or valued; no ratings or read-state signal exists (only 1-2 \"Read later\" flags).",
+  "Items cluster by ingestion time (bursts from specific alerts); frequency may reflect alert settings more than preference.",
+  "Title truncation limits topic classification; abstract snippets are ~100 characters and mostly boilerplate.",
+  "Common-surname identities (Wang, Li, Zhang, Chen...) cannot be disambiguated without affiliations or ORCID/OpenAlex IDs.",
+  "Strong prominent-PI effect: top authors are well-known electrocatalysis/electrolysis group leaders; this may reflect alert sources rather than preference."
+ ],
+ "files": {
+  "publications": "publications.csv",
+  "journals": "journals.csv",
+  "authors": "authors.csv",
+  "groups": "groups.csv",
+  "topics": "topics.csv",
+  "keywords": "keywords_watchlist.csv",
+  "clusters": "clusters_data_driven.csv",
+  "watchlist_journals": "watchlist_journals.csv",
+  "watchlist_authors": "watchlist_authors.csv"
+ }
+}

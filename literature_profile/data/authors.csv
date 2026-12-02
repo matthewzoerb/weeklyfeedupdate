@@ -1,0 +1,4312 @@
+author_id,name,first,last,middle,sole_listed,total,score,identity_ambiguity
+cherevko|serhiy,Serhiy Cherevko,0,4,4,0,8,16,low
+koper|marc,Marc T. M. Koper,0,4,3,0,7,15,low
+jaramillo|thomas,Thomas F. Jaramillo,0,4,2,0,6,14,low
+schmidt|thomas,Thomas J. Schmidt,0,4,2,0,6,14,low
+nocera|daniel,Daniel G. Nocera,0,4,0,1,5,13,low
+berlinguette|curtis,Curtis P. Berlinguette,0,4,0,0,4,12,low
+strasser|peter,Peter Strasser,0,4,0,0,4,12,low
+boettcher|shannon,Shannon W. Boettcher,0,4,0,0,4,12,low
+milliron|delia,Delia J. Milliron,0,3,1,0,4,10,low
+sargent|edward,Edward H. Sargent,0,3,1,0,4,10,low
+shaohorn|yang,Yang Shao-Horn,0,3,1,0,4,10,low
+weber|adam,Adam Z. Weber,0,2,3,0,5,9,low
+henkensmeier|dirk,Dirk Henkensmeier,0,3,0,0,3,9,low
+chen|jun,Jun Chen,0,3,0,0,3,9,high
+mirkin|michael,Michael V. Mirkin,0,3,0,0,3,9,low
+zhai|tianyou,Tianyou Zhai,0,3,0,0,3,9,low
+li|yanguang,Yanguang Li,0,3,0,0,3,9,high
+cui|yi,Yi Cui,0,3,0,0,3,9,low
+wang|lei,Lei Wang,0,1,4,0,5,7,high
+thiele|simon,Simon Thiele,0,1,4,0,5,7,low
+dai|yuhang,Yuhang Dai,2,0,2,1,5,7,low
+ehelebe|konrad,Konrad Ehelebe,3,0,1,0,4,7,low
+li|wenjie,Wenjie Li,1,1,1,1,4,7,high
+gunkel|felix,Felix Gunkel,0,2,1,0,3,7,low
+jiao|feng,Feng Jiao,0,2,1,0,3,7,low
+mayer|james,James M. Mayer,0,2,0,1,3,7,low
+lewis|nathan,Nathan S. Lewis,0,2,1,0,3,7,low
+simon|patrice,Patrice Simon,0,2,1,0,3,7,low
+lee|young,Young Moo Lee,0,2,1,0,3,7,high
+bierling|markus,Markus Bierling,1,0,4,0,5,6,low
+zhang|wei,Wei Zhang,1,0,4,0,5,6,high
+hahn|christopher,Christopher Hahn,0,1,3,0,4,6,low
+lees|eric,Eric W. Lees,2,0,1,1,4,6,low
+parkin|ivan,Ivan P. Parkin,0,1,3,0,4,6,low
+bajdich|michal,Michal Bajdich,0,1,3,0,4,6,low
+jovanovic|primoz,Primož Jovanovič,0,1,3,0,4,6,low
+li|qiang,Qiang Li,0,1,3,0,4,6,high
+wen|qunlei,Qunlei Wen,2,0,2,0,4,6,low
+veroneau|samuel,Samuel S. Veroneau,2,0,2,0,4,6,low
+bohm|thomas,Thomas Böhm,0,1,3,0,4,6,low
+schuhmann|wolfgang,Wolfgang Schuhmann,0,1,3,0,4,6,low
+wang|xin,Xin Wang,0,1,3,0,4,6,high
+suhadolnik|luka,Luka Suhadolnik,1,1,1,0,3,6,low
+grimaud|alexis,Alexis Grimaud,0,2,0,0,2,6,low
+tokmakoff|andrei,Andrei Tokmakoff,0,2,0,0,2,6,low
+singer|andrej,Andrej Singer,0,2,0,0,2,6,low
+manthiram|arumugam,Arumugam Manthiram,0,2,0,0,2,6,low
+yu|bo,Bo Yu,0,2,0,0,2,6,high
+melot|brent,Brent C. Melot,0,2,0,0,2,6,low
+brozek|carl,Carl K. Brozek,0,2,0,0,2,6,low
+janaky|csaba,Csaba Janáky,0,2,0,0,2,6,low
+esposito|daniel,Daniel V. Esposito,0,2,0,0,2,6,low
+flaherty|david,David W. Flaherty,0,2,0,0,2,6,low
+carter|emily,Emily A. Carter,0,2,0,0,2,6,low
+lin|feng,Feng Lin,0,2,0,0,2,6,high
+yu|guihua,Guihua Yu,0,2,0,0,2,6,high
+li|haolong,Haolong Li,0,2,0,0,2,6,high
+tuller|harry,Harry L. Tuller,0,2,0,0,2,6,low
+durrant|james,James R. Durrant,0,2,0,0,2,6,low
+hou|jianhui,Jianhui Hou,0,2,0,0,2,6,low
+xu|jingjuan,Jing-Juan Xu,0,2,0,0,2,6,high
+kasnatscheew|johannes,Johannes Kasnatscheew,0,2,0,0,2,6,low
+ming|jun,Jun Ming,0,2,0,0,2,6,low
+see|kimberly,Kimberly A. See,0,2,0,0,2,6,low
+mai|liqiang,Liqiang Mai,0,2,0,0,2,6,low
+fayer|michael,Michael D. Fayer,0,2,0,0,2,6,low
+mcgehee|michael,Michael D. McGehee,0,2,0,0,2,6,low
+yan|ning,Ning Yan,0,2,0,0,2,6,low
+yu|shuhong,Shu-Hong Yu,0,2,0,0,2,6,high
+holdcroft|steven,Steven Holdcroft,0,2,0,0,2,6,low
+zhao|tianshou,Tianshou Zhao,0,2,0,0,2,6,high
+li|tong,Tong Li,0,2,0,0,2,6,high
+balland|veronique,Véronique Balland,0,2,0,0,2,6,low
+sun|xiaoming,Xiaoming Sun,0,2,0,0,2,6,high
+tang|yongbing,Yongbing Tang,0,2,0,0,2,6,high
+kim|yoonseob,Yoonseob Kim,0,2,0,0,2,6,high
+uchimoto|yoshiharu,Yoshiharu Uchimoto,0,2,0,0,2,6,low
+duoss|eric,Eric B. Duoss,0,0,5,0,5,5,low
+thorarinsdottir|agnes,Agnes E. Thorarinsdottir,1,0,2,1,4,5,low
+fleischmann|simon,Simon Fleischmann,1,0,2,1,4,5,low
+barile|christopher,Christopher J. Barile,0,1,2,0,3,5,low
+he|guanjie,Guanjie He,0,1,2,0,3,5,high
+abruna|hector,Héctor D. Abruña,0,1,2,0,3,5,low
+chorkendorff|ib,Ib Chorkendorff,0,1,2,0,3,5,low
+rossmeisl|jan,Jan Rossmeisl,0,1,2,0,3,5,low
+herranz|juan,Juan Herranz,0,1,2,0,3,5,low
+barman|koushik,Koushik Barman,2,0,1,0,3,5,low
+chen|long,Long Chen,0,1,1,1,3,5,high
+winter|martin,Martin Winter,0,1,2,0,3,5,low
+chen|nanjun,Nanjun Chen,2,0,0,1,3,5,high
+chambers|scott,Scott A. Chambers,0,1,2,0,3,5,low
+beck|victor,Victor A. Beck,0,1,2,0,3,5,low
+huang|wei,Wei Huang,0,1,1,1,3,5,high
+smith|wilson,Wilson A. Smith,0,1,2,0,3,5,low
+yan|yushan,Yushan Yan,0,1,2,0,3,5,low
+backus|ellen,Ellen H. G. Backus,1,1,0,0,2,5,low
+mom|rik,Rik V. Mom,1,1,0,0,2,5,low
+sun|wenping,Wenping Sun,1,1,0,0,2,5,high
+huang|danji,Danji Huang,0,0,4,0,4,4,high
+fang|jiakun,Jiakun Fang,0,0,4,0,4,4,low
+mayrhofer|karl,Karl J. J. Mayrhofer,0,0,4,0,4,4,low
+hodnik|nejc,Nejc Hodnik,0,0,4,0,4,4,low
+baker|sarah,Sarah E. Baker,0,0,4,0,4,4,low
+liu|youwen,Youwen Liu,0,0,4,0,4,4,high
+bao|zhenan,Zhenan Bao,0,0,4,0,4,4,low
+liu|chang,Chang Liu,1,0,2,0,3,4,high
+aili|david,David Aili,1,0,2,0,3,4,low
+dionigi|fabio,Fabio Dionigi,1,0,2,0,3,4,low
+askarova|gaukhar,Gaukhar Askarova,1,0,2,0,3,4,low
+kang|jianxin,Jianxin Kang,1,0,1,1,3,4,high
+peng|jiayu,Jiayu Peng,1,0,2,0,3,4,high
+tschulik|kristina,Kristina Tschulik,1,0,2,0,3,4,low
+wang|li,Li Wang,1,0,2,0,3,4,high
+shen|meikun,Meikun Shen,1,0,2,0,3,4,high
+rao|reshma,Reshma R. Rao,1,0,2,0,3,4,low
+wang|rui,Rui Wang,1,0,2,0,3,4,high
+lee|won,Won Hee Lee,1,0,2,0,3,4,high
+gao|xuan,Xuan Gao,1,0,2,0,3,4,high
+yang|yao,Yao Yang,1,0,0,2,3,4,high
+liu|yiyang,Yiyang Liu,1,0,2,0,3,4,high
+cowan|alexander,Alexander J. Cowan,0,1,1,0,2,4,low
+bandarenka|aliaksandr,Aliaksandr S. Bandarenka,0,1,1,0,2,4,low
+morin|arnaud,Arnaud Morin,0,1,1,0,2,4,low
+dayan|asridin,Asridin Dayan,2,0,0,0,2,4,low
+vass|adam,Ádám Vass,2,0,0,0,2,4,low
+zhang|bo,Bo Zhang,0,1,1,0,2,4,high
+dereka|bogdan,Bogdan Dereka,2,0,0,0,2,4,low
+brunschwig|bruce,Bruce S. Brunschwig,0,1,1,0,2,4,low
+luan|chenglong,Chenglong Luan,2,0,0,0,2,4,low
+wang|chunsheng,Chunsheng Wang,0,1,1,0,2,4,high
+carmalt|claire,Claire J. Carmalt,0,1,1,0,2,4,low
+dekel|dario,Dario R. Dekel,0,1,1,0,2,4,low
+sinton|david,David Sinton,0,1,1,0,2,4,low
+siegel|donald,Donald J. Siegel17,0,1,1,0,2,4,low
+maillard|frederic,Frédéric Maillard,0,1,1,0,2,4,low
+carroll|gerard,Gerard Michael Carroll,0,1,1,0,2,4,low
+henkelman|graeme,Graeme Henkelman,0,1,1,0,2,4,low
+wittstock|gunther,Gunther Wittstock,0,1,1,0,2,4,low
+zhang|hao,Hao Zhang,0,1,1,0,2,4,high
+over|herbert,Herbert Over,0,1,0,1,2,4,low
+chen|huanhuan,Huanhuan Chen,2,0,0,0,2,4,high
+zhang|hui,Hui Zhang,0,1,1,0,2,4,high
+manke|ingo,Ingo Manke,0,1,1,0,2,4,low
+zenyuk|iryna,Iryna Zenyuk9,0,1,1,0,2,4,low
+drnec|jakub,Jakub Drnec,0,1,1,0,2,4,low
+adams|jason,Jason S. Adams,2,0,0,0,2,4,low
+jensen|jens,Jens Oluf Jensen,0,1,1,0,2,4,low
+qu|jiuhui,Jiuhui Qu,0,1,1,0,2,4,low
+goodenough|john,John B. Goodenough,0,1,1,0,2,4,low
+gregoire|john,John M. Gregoire,0,1,1,0,2,4,low
+snyder|joshua,Joshua Snyder,0,1,1,0,2,4,low
+gu|jun,Jun Gu,0,1,0,1,2,4,low
+cao|junwen,Junwen Cao,2,0,0,0,2,4,high
+friedrich|k,K. Andreas Friedrich,0,1,1,0,2,4,medium
+rosso|kevin,Kevin M. Rosso,0,1,1,0,2,4,low
+liu|limin,Li-Min Liu,0,1,1,0,2,4,high
+wu|liang,Liang Wu,0,1,1,0,2,4,high
+sun|licheng,Licheng Sun,0,1,1,0,2,4,high
+guo|lin,Lin Guo,0,1,1,0,2,4,high
+yu|lin,Lin Yu,0,1,1,0,2,4,high
+stolz|lukas,Lukas Stolz,2,0,0,0,2,4,low
+fontecave|marc,Marc Fontecave,0,1,1,0,2,4,low
+rose|marcandre,Marc-André Rose,2,0,0,0,2,4,low
+monteiro|mariana,Mariana C. O. Monteiro,2,0,0,0,2,4,low
+rose|michael,Michael Rose,0,1,0,1,2,4,low
+zhang|mingtian,Ming-Tian Zhang,0,1,1,0,2,4,high
+bonn|mischa,Mischa Bonn,0,1,1,0,2,4,low
+makivic|nikolina,Nikolina Makivić,2,0,0,0,2,4,low
+mukherjee|partha,Partha P. Mukherjee,0,1,1,0,2,4,low
+kenis|paul,Paul J. A. Kenis,0,1,1,0,2,4,low
+pang|quanquan,Quanquan Pang,0,1,0,1,2,4,low
+duninborkowski|rafal,Rafal E. Dunin-Borkowski,0,1,1,0,2,4,low
+hankerauschenbach|richard,Richard Hanke-Rauschenbach,0,1,1,0,2,4,low
+tilley|s,S. David Tilley,0,1,0,1,2,4,medium
+kuppan|saravanan,Saravanan Kuppan,0,1,1,0,2,4,low
+roget|sean,Sean A. Roget,2,0,0,0,2,4,low
+vierrath|severin,Severin Vierrath,0,1,1,0,2,4,low
+dai|sheng,Sheng Dai,0,1,1,0,2,4,low
+xu|tongwen,Tongwen Xu,0,1,1,0,2,4,high
+alexandrov|vitaly,Vitaly Alexandrov,0,1,1,0,2,4,low
+thompson|ward,Ward H. Thompson,0,1,1,0,2,4,low
+you|wei,Wei You,0,1,1,0,2,4,low
+chen|wen,Wen Chen,0,1,1,0,2,4,high
+zheng|xiaolin,Xiaolin Zheng,0,1,1,0,2,4,high
+hou|xudong,Xudong Hou,0,1,1,0,2,4,low
+kim|yu,Yu Seung Kim,0,1,1,0,2,4,high
+shao|yuanhua,Yuanhua Shao,0,1,1,0,2,4,low
+romanleshkov|yuriy,Yuriy Román-Leshkov,0,1,1,0,2,4,low
+ye|yusheng,Yusheng Ye,0,1,1,0,2,4,high
+liu|zhi,Zhi Liu,0,1,1,0,2,4,high
+hartnett|alaina,Alaina C. Hartnett,0,0,3,0,3,3,low
+gago|aldo,Aldo S. Gago,0,0,3,0,3,3,low
+selloni|annabella,Annabella Selloni,0,0,3,0,3,3,low
+mayerhofer|britta,Britta Mayerhöfer,0,0,3,0,3,3,low
+li|cheng,Cheng Li,0,0,3,0,3,3,high
+hu|chuan,Chuan Hu,0,0,3,0,3,3,high
+lindquist|grace,Grace A. Lindquist,0,0,2,1,3,3,low
+hu|guoxiang,Guoxiang Hu,0,0,3,0,3,3,high
+kovac|janez,Janez Kovač,0,0,3,0,3,3,low
+tarascon|jeanmarie,Jean-Marie Tarascon,0,0,3,0,3,3,low
+wang|jiaou,Jiaou Wang,0,0,3,0,3,3,high
+zhu|jiexin,Jiexin Zhu,0,0,3,0,3,3,high
+bui|justin,Justin C. Bui,0,0,2,1,3,3,low
+reimnitz|lauren,Lauren C. Reimnitz,0,0,3,0,3,3,low
+zhang|liang,Liang Zhang,0,0,3,0,3,3,high
+gu|lin,Lin Gu,0,0,3,0,3,3,low
+nachtegaal|maarten,Maarten Nachtegaal,0,0,3,0,3,3,low
+bele|marjan,Marjan Bele,0,0,3,0,3,3,low
+salanne|mathieu,Mathieu Salanne,0,0,3,0,3,3,low
+taberna|pierrelouis,Pierre-Louis Taberna,0,0,3,0,3,3,low
+wang|qing,Qing Wang,0,0,3,0,3,3,high
+chen|ruwei,Ruwei Chen,0,0,3,0,3,3,high
+merzdorf|thomas,Thomas Merzdorf,0,0,3,0,3,3,low
+zong|wei,Wei Zong,0,0,3,0,3,3,low
+li|xiang,Xiang Li,0,0,2,1,3,3,high
+wang|xiang,Xiang Wang,0,0,2,1,3,3,high
+li|youyong,Youyong Li,0,0,3,0,3,3,high
+zhang|zishuai,Zishuai Zhang,0,0,2,1,3,3,high
+kaufman|aaron,Aaron J. Kaufman,1,0,1,0,2,3,low
+martin|agate,Agate Martin,1,0,1,0,2,3,low
+goyal|akansha,Akansha Goyal,1,0,1,0,2,3,low
+zagalskaya|alexandra,Alexandra Zagalskaya,1,0,1,0,2,3,low
+yeang|andrew,Andrew L. Yeang,1,0,1,0,2,3,low
+marshall|checkers,Checkers R. Marshall,1,0,1,0,2,3,low
+liu|chen,Chen Liu,1,0,1,0,2,3,high
+pei|chunlei,Chunlei Pei,1,0,1,0,2,3,low
+weinstock|daniel,Daniel Weinstock,1,0,1,0,2,3,low
+wang|fei,Fei Wang,1,0,1,0,2,3,high
+podborsek|gorazd,Gorazd Koderman Podboršek,1,0,1,0,2,3,low
+cheng|haoran,Haoran Cheng,1,0,1,0,2,3,high
+huang|jason,Jason J. Huang,1,0,1,0,2,3,high
+liao|jianhua,Jianhua Liao,1,0,1,0,2,3,low
+zhang|jianjun,Jianjun Zhang,1,0,1,0,2,3,high
+huang|jiawei,Jiawei Huang,1,0,1,0,2,3,high
+zhang|jie,Jie Zhang,1,0,1,0,2,3,high
+wu|jingyi,Jingyi Wu,1,0,1,0,2,3,high
+diercks|justus,Justus S. Diercks,1,0,1,0,2,3,low
+ni|kun,Kun Ni,1,0,1,0,2,3,low
+jin|lei,Lei Jin,1,0,1,0,2,3,low
+li|leilei,Leilei Li,1,0,1,0,2,3,high
+zhai|liang,Liang Zhai,1,0,1,0,2,3,low
+bai|lichen,Lichen Bai,1,0,0,1,2,3,low
+wei|lingze,Lingze Wei,1,0,1,0,2,3,high
+blommaert|marijn,Marijn A. Blommaert,1,0,1,0,2,3,low
+beatty|marissa,Marissa E. S. Beatty,1,0,1,0,2,3,low
+hubert|mckenzie,McKenzie A. Hubert,1,0,1,0,2,3,low
+kreider|melissa,Melissa E. Kreider,1,0,1,0,2,3,low
+besli|munir,Münir M. Besli,1,0,1,0,2,3,low
+diklic|natasa,Nataša Diklić,1,0,1,0,2,3,low
+hu|qi,Qi Hu,1,0,1,0,2,3,high
+xu|qiucheng,Qiucheng Xu,1,0,0,1,2,3,high
+krivina|raina,Raina A. Krivina,1,0,1,0,2,3,low
+kim|sang,Sang Cheol Kim,1,0,1,0,2,3,high
+chai|shengchao,Shengchao Chai,1,0,1,0,2,3,low
+steinmann|stephan,Stephan N. Steinmann,1,0,0,1,2,3,low
+hersbach|thomas,Thomas J. P. Hersbach,1,0,1,0,2,3,low
+moore|thomas,Thomas Moore,1,0,1,0,2,3,low
+keane|thomas,Thomas P. Keane,1,0,1,0,2,3,low
+saveleva|viktoriia,Viktoriia A. Saveleva,1,0,1,0,2,3,low
+yu|weisheng,Weisheng Yu,1,0,1,0,2,3,high
+li|wen,Wen Jing Li,1,0,1,0,2,3,high
+liu|yang,Yang Liu,1,0,1,0,2,3,high
+wang|yang,Yang Wang,1,0,1,0,2,3,high
+pan|yanlin,Yanlin Pan,1,0,1,0,2,3,high
+wu|yihchyng,Yih-Chyng Wu,1,0,1,0,2,3,high
+lin|yu,Yu Lin,1,0,1,0,2,3,high
+huang|yucheng,Yu-Cheng Huang,1,0,1,0,2,3,high
+hou|yunpeng,Yunpeng Hou,1,0,1,0,2,3,low
+wen|yunzhou,Yunzhou Wen,1,0,0,1,2,3,low
+ifkovits|zachary,Zachary P. Ifkovits,1,0,1,0,2,3,low
+ju|zhengyu,Zhengyu Ju,1,0,1,0,2,3,low
+zhang|zisheng,Zisheng Zhang,1,0,1,0,2,3,high
+uysal|ahmet,Ahmet Uysal,0,1,0,0,1,3,low
+chen|aicheng,Aicheng Chen,0,1,0,0,1,3,high
+albrecht|s,"Albrecht, S.",0,1,0,0,1,3,medium
+simonov|alexandr,Alexandr Nikolaevich Simonov,0,1,0,0,1,3,low
+navrotsky|alexandra,Alexandra Navrotsky,0,1,0,0,1,3,low
+vlad|alexandru,Alexandru Vlad,0,1,0,0,1,3,low
+alexandrova|anastassia,Anastassia N. Alexandrova,0,1,0,0,1,3,low
+rappe|andrew,Andrew M. Rappe,0,1,0,0,1,3,low
+cuesta|angel,Angel Cuesta,0,1,0,0,1,3,low
+omullane|anthony,Anthony Peter O'Mullane,0,1,0,0,1,3,low
+kucernak|anthony,Anthony R. J. Kucernak,0,1,0,0,1,3,low
+llobet|antoni,Antoni Llobet,0,1,0,0,1,3,low
+chaparro|antonio,Antonio M. Chaparro,0,1,0,0,1,3,low
+xia|bao,Bao Yu Xia,0,1,0,0,1,3,low
+wang|baoguo,Baoguo Wang,0,1,0,0,1,3,high
+xu|baomin,Baomin Xu,0,1,0,0,1,3,high
+grzybowski|bartosz,Bartosz A. Grzybowski,0,1,0,0,1,3,low
+cuenya|beatriz,Beatriz Roldan Cuenya,0,1,0,0,1,3,low
+doughty|benjamin,Benjamin Doughty,0,1,0,0,1,3,low
+cui|bianxiao,Bianxiao Cui,0,1,0,0,1,3,low
+liu|bilu,Bilu Liu,0,1,0,0,1,3,high
+bagchi|biman,Biman Bagchi,0,1,0,0,1,3,low
+yeo|boon,Boon Siang Yeo,0,1,0,0,1,3,low
+sheldon|brian,Brian W. Sheldon,0,1,0,0,1,3,low
+gibb|bruce,Bruce C. Gibb,0,1,0,0,1,3,low
+koel|bruce,Bruce E. Koel,0,1,0,0,1,3,low
+li|can,Can Li,0,1,0,0,1,3,high
+michel|carine,Carine Michel,0,1,0,0,1,3,low
+korzeniewski|carol,Carol Korzeniewski,0,1,0,0,1,3,low
+streb|carsten,Carsten Streb,0,1,0,0,1,3,low
+zhang|chaofeng,Chaofeng Zhang,0,1,0,0,1,3,high
+mccrory|charles,Charles C. L. McCrory,0,1,0,0,1,3,low
+huang|cheng,Cheng Zhi Huang,0,1,0,0,1,3,high
+jagadish|chennupati,Chennupati Jagadish,0,1,0,0,1,3,low
+cheng|chong,Chong Cheng,0,1,0,0,1,3,high
+sevov|christo,Christo S. Sevov,0,1,0,0,1,3,low
+zhao|chuan,Chuan Zhao,0,1,0,0,1,3,high
+jia|chunlin,Chun-Lin Jia,0,1,0,0,1,3,low
+zhi|chunyi,Chunyi Zhi,0,1,0,0,1,3,low
+zitoun|d,D. Zitoun,0,1,0,0,1,3,medium
+scherlis|damian,Damian A. Scherlis,0,1,0,0,1,3,low
+dambournet|damien,Damien Dambournet,0,1,0,0,1,3,low
+medina|dana,Dana D. Medina,0,1,0,0,1,3,low
+walsh|darren,Darren A. Walsh,0,1,0,0,1,3,low
+vermaas|david,David A. Vermaas,0,1,0,0,1,3,low
+johnson|david,David C. Johnson,0,1,0,0,1,3,low
+kaphan|david,David M. Kaphan,0,1,0,0,1,3,low
+sarlah|david,David Sarlah,0,1,0,0,1,3,low
+feng|dawei,Dawei Feng,0,1,0,0,1,3,high
+hetterscheid|dennis,Dennis G. H. Hetterscheid,0,1,0,0,1,3,low
+rappleye|devin,Devin Rappleye,0,1,0,0,1,3,low
+wang|dingsheng,Dingsheng Wang,0,1,0,0,1,3,high
+momotenko|dmitry,Dmitry Momotenko,0,1,0,0,1,3,low
+woll|dominik,Dominik Wöll,0,1,0,0,1,3,low
+guo|dongsheng,Dong-Sheng Guo,0,1,0,0,1,3,high
+kim|dongwan,Dong-Wan Kim,0,1,0,0,1,3,high
+lee|dongil,Dongil Lee,0,1,0,0,1,3,high
+jiang|donglin,Donglin Jiang,0,1,0,0,1,3,high
+aurbach|doron,Doron Aurbach,0,1,0,0,1,3,low
+ventosa|edgar,Edgar Ventosa,0,1,0,0,1,3,low
+skulason|egill,Egill Skúlason,0,1,0,0,1,3,low
+baranova|elena,Elena A. Baranova,0,1,0,0,1,3,low
+abdi|fatwa,Fatwa F. Abdi,0,1,0,0,1,3,low
+li|feng,Feng Li,0,1,0,0,1,3,high
+pan|feng,Feng Pan,0,1,0,0,1,3,high
+yan|feng,Feng Yan,0,1,0,0,1,3,low
+mulder|fokko,Fokko M. Mulder,0,1,0,0,1,3,low
+abildpedersen|frank,Frank Abild-Pedersen,0,1,0,0,1,3,low
+mugele|frieder,Frieder Mugele,0,1,0,0,1,3,low
+esch|friedrich,Friedrich Esch,0,1,0,0,1,3,low
+kanoufi|frederic,Frédéric Kanoufi,0,1,0,0,1,3,low
+han|fudong,Fudong Han,0,1,0,0,1,3,high
+matsumoto|futoshi,Futoshi Matsumoto,0,1,0,0,1,3,low
+dismukes|g,G. Charles Dismukes,0,1,0,0,1,3,medium
+richardson|g,G. Richardson,0,1,0,0,1,3,medium
+xu|gang,Gang Xu,0,1,0,0,1,3,high
+he|gaohong,Gaohong He,0,1,0,0,1,3,high
+long|gary,Gary J. Long,0,1,0,0,1,3,low
+larrazabal|gaston,Gastón O. Larrazábal,0,1,0,0,1,3,low
+zheng|gengfeng,Gengfeng Zheng,0,1,0,0,1,3,high
+waterhouse|geoffrey,Geoffrey I. N. Waterhouse,0,1,0,0,1,3,low
+coates|geoffrey,Geoffrey W. Coates,0,1,0,0,1,3,low
+meyer|gerald,Gerald J. Meyer,0,1,0,0,1,3,low
+mpourmpakis|giannis,Giannis Mpourmpakis,0,1,0,0,1,3,low
+gong|j,"Gong, J.",0,1,0,0,1,3,medium
+prieto|gonzalo,Gonzalo Prieto,0,1,0,0,1,3,low
+gautam|gopalakrishnan,Gopalakrishnan Sai Gautam,0,1,0,0,1,3,low
+wang|guangyu,Guangyu Wang,0,1,0,0,1,3,high
+larrieu|guilhem,Guilhem Larrieu,0,1,0,0,1,3,low
+wang|guoxiu,Guoxiu Wang,0,1,0,0,1,3,high
+cao|guozhong,Guozhong Cao,0,1,0,0,1,3,high
+huang|haitao,Haitao Huang,0,1,0,0,1,3,high
+wirtz|hanna,Hanna Wirtz,0,1,0,0,1,3,low
+steinruck|hansgeorg,Hans-Georg Steinrück,0,1,0,0,1,3,low
+freund|hansjoachim,Hans-Joachim Freund,0,1,0,0,1,3,low
+elsayed|hany,Hany A. El-Sayed,0,1,0,0,1,3,low
+he|j,"He, J.",0,1,0,0,1,3,high
+kim|heetak,Hee-Tak Kim,0,1,0,0,1,3,high
+hansen|heine,Heine Anton Hansen,0,1,0,0,1,3,low
+zhang|heng,Heng Zhang,0,1,0,0,1,3,high
+jiang|heqing,Heqing Jiang,0,1,0,0,1,3,high
+matsuzaki|hiroyuki,Hiroyuki Matsuzaki,0,1,0,0,1,3,low
+zhu|hong,Hong Zhu,0,1,0,0,1,3,high
+jia|hongfei,Hongfei Jia,0,1,0,0,1,3,low
+huang|hongwei,Hongwei Huang,0,1,0,0,1,3,high
+yang|hua,Hua Gui Yang,0,1,0,0,1,3,high
+zhang|huabin,Huabin Zhang,0,1,0,0,1,3,high
+yang|hui,Hui Yang,0,1,0,0,1,3,high
+bakker|huib,Huib J. Bakker,0,1,0,0,1,3,low
+alshareef|husam,Husam N. Alshareef,0,1,0,0,1,3,low
+kim|hyunjung,Hyunjung Kim,0,1,0,0,1,3,high
+yamada|ikuya,Ikuya Yamada,0,1,0,0,1,3,low
+coric|ilija,Ilija Čorić,0,1,0,0,1,3,low
+barjoseph|israel,Israel Bar-Joseph,0,1,0,0,1,3,low
+pehlivan|ilknur,İlknur Bayrak Pehlivan,0,1,0,0,1,3,low
+gooding|j,J. Justin Gooding,0,1,0,0,1,3,medium
+spendelow|jacob,Jacob S. Spendelow,0,1,0,0,1,3,low
+lee|jaebeom,Jaebeom Lee,0,1,0,0,1,3,high
+lee|jaeyoung,Jaeyoung Lee,0,1,0,0,1,3,high
+dawlaty|jahan,Jahan M. Dawlaty,0,1,0,0,1,3,low
+knudsen|jan,Jan Knudsen,0,1,0,0,1,3,low
+grunwaldt|jandierk,Jan-Dierk Grunwaldt,0,1,0,0,1,3,low
+hattricksimpers|jason,Jason Hattrick-Simpers29,0,1,0,0,1,3,low
+davis|jason,Jason J. Davis,0,1,0,0,1,3,low
+dahn|jeff,Jeff R. Dahn,0,1,0,0,1,3,low
+liu|ji,Ji Liu,0,1,0,0,1,3,high
+wang|jianjun,Jian-Jun Wang,0,1,0,0,1,3,high
+feng|jiandong,Jiandong Feng,0,1,0,0,1,3,high
+geng|jianxin,Jianxin Geng,0,1,0,0,1,3,low
+huang|jiaxing,Jiaxing Huang,0,1,0,0,1,3,high
+min|jie,Jie Min,0,1,0,0,1,3,low
+zeng|jie,Jie Zeng,0,1,0,0,1,3,high
+qiu|jieshan,Jieshan Qiu,0,1,0,0,1,3,low
+liu|jilei,Jilei Liu,0,1,0,0,1,3,high
+ge|jingjie,Jingjie Ge,0,1,0,0,1,3,low
+wang|jinlan,Jinlan Wang,0,1,0,0,1,3,high
+gong|jinlong,Jinlong Gong,0,1,0,0,1,3,low
+resasco|joaquin,Joaquin Resasco,0,1,0,0,1,3,low
+bitter|johannes,Johannes H. Bitter,0,1,0,0,1,3,low
+peters|jonas,Jonas C. Peters,0,1,0,0,1,3,low
+nitschke|jonathan,Jonathan R. Nitschke,0,1,0,0,1,3,low
+gascon|jorge,Jorge Gascon,0,1,0,0,1,3,low
+proost|joris,Joris Proost,0,1,0,0,1,3,low
+libuda|jorg,Jörg Libuda,0,1,0,0,1,3,low
+kunzeliebhauser|julia,Julia Kunze-Liebhäuser,0,1,0,0,1,3,low
+gibbs|julianne,Julianne M. Gibbs,0,1,0,0,1,3,low
+kovacs|julie,Julie A. Kovacs,0,1,0,0,1,3,low
+ding|jun,Jun Ding,0,1,0,0,1,3,high
+gao|jun,Jun Gao,0,1,0,0,1,3,high
+chu|junhao,Junhao Chu,0,1,0,0,1,3,low
+sambur|justin,Justin B. Sambur,0,1,0,0,1,3,low
+kokoh|k,K. Boniface Kokoh,0,1,0,0,1,3,medium
+jena|kailash,Kailash C. Jena,0,1,0,0,1,3,low
+chan|karen,Karen Chan,0,1,0,0,1,3,low
+laasonen|kari,Kari Laasonen,0,1,0,0,1,3,low
+friedrich|kaspar,Kaspar Andreas Friedrich,0,1,0,0,1,3,low
+teshima|katsuya,Katsuya Teshima,0,1,0,0,1,3,low
+kakinuma|katsuyoshi,Katsuyoshi Kakinuma,0,1,0,0,1,3,low
+fan|ke,Ke Fan,0,1,0,0,1,3,low
+katayama|kenji,Kenji Katayama,0,1,0,0,1,3,low
+miyatake|kenji,Kenji Miyatake,0,1,0,0,1,3,low
+lam|kevin,Kevin Lam,0,1,0,0,1,3,low
+abboud|khalil,Khalil A. Abboud,0,1,0,0,1,3,low
+yamamoto|kimihisa,Kimihisa Yamamoto,0,1,0,0,1,3,low
+jensen|kirsten,Kirsten M. Ø. Jensen,0,1,0,0,1,3,low
+jensen|klavs,Klavs F. Jensen,0,1,0,0,1,3,low
+saraswat|krishna,Krishna C. Saraswat,0,1,0,0,1,3,low
+kruczaa|krzysztof,Krzysztof Kruczaa,0,1,0,0,1,3,low
+chang|kun,Kun Chang,0,1,0,0,1,3,low
+xu|lai,Lai Xu,0,1,0,0,1,3,high
+hofler|lajos,Lajos Höfler,0,1,0,0,1,3,low
+martin|lane,Lane W. Martin,0,1,0,0,1,3,low
+chen|lang,Lang Chen,0,1,0,0,1,3,high
+marbella|lauren,Lauren E. Marbella,0,1,0,0,1,3,low
+greenlee|lauren,Lauren F. Greenlee,0,1,0,0,1,3,low
+lee|lawrence,Lawrence Yoon Suk Lee,0,1,0,0,1,3,high
+hammarstrom|leif,Leif Hammarström,0,1,0,0,1,3,low
+lercher|j,"Lercher, J.A.",0,1,0,0,1,3,medium
+chen|liang,Liang Chen,0,1,0,0,1,3,high
+huang|liang,Liang Huang,0,1,0,0,1,3,high
+gan|lin,Lin Gan,0,1,0,0,1,3,low
+zhuang|lin,Lin Zhuang,0,1,0,0,1,3,low
+nazarab|linda,Linda F. Nazar[a][b],0,1,0,0,1,3,low
+hu|linfeng,Linfeng Hu,0,1,0,0,1,3,high
+seitz|linsey,Linsey C. Seitz,0,1,0,0,1,3,low
+wen|liping,Liping Wen,0,1,0,0,1,3,low
+suo|liumin,Liumin Suo,0,1,0,0,1,3,low
+xue|lixin,Lixin Xue,0,1,0,0,1,3,low
+long|j,"Long, J.R.",0,1,0,0,1,3,medium
+berben|louise,Louise A. Berben,0,1,0,0,1,3,low
+greb|lutz,Lutz Greb,0,1,0,0,1,3,low
+emsley|lyndon,Lyndon Emsley,0,1,0,0,1,3,low
+atobe|mahito,Mahito Atobe,0,1,0,0,1,3,low
+ruizlopez|manuel,Manuel F. Ruiz-López,0,1,0,0,1,3,low
+liu|maochang,Maochang Liu,0,1,0,0,1,3,high
+armbruster|marc,Marc Armbrüster,0,1,0,0,1,3,low
+carmo|marcelo,Marcelo Carmo,0,1,0,0,1,3,low
+lozadahidalgo|marcelo,Marcelo Lozada-Hidalgo,0,1,0,0,1,3,low
+wachtler|maria,Maria Wächtler,0,1,0,0,1,3,low
+gaigeot|mariepierre,Marie-Pierre Gaigeot,0,1,0,0,1,3,low
+headgordon|martin,Martin Head-Gordon,0,1,0,0,1,3,low
+nakamura|masashi,Masashi Nakamura,0,1,0,0,1,3,low
+bianchini|matteo,Matteo Bianchini,0,1,0,0,1,3,low
+buck|matthew,Matthew R. Buck,0,1,0,0,1,3,low
+breitwieser|matthias,Matthias Breitwieser,0,1,0,0,1,3,low
+elm|matthias,Matthias T. Elm,0,1,0,0,1,3,low
+tang|maureen,Maureen H. Tang,0,1,0,0,1,3,high
+bedzyk|michael,Michael J. Bedzyk,0,1,0,0,1,3,low
+saakes|michel,Michel Saakes,0,1,0,0,1,3,low
+johannes|michelle,Michelle D. Johannes,0,1,0,0,1,3,low
+barboiu|mihail,Mihail Barboiu,0,1,0,0,1,3,low
+yamauchi|miho,Miho Yamauchi,0,1,0,0,1,3,low
+chen|miinjang,Miin-Jang Chen,0,1,0,0,1,3,high
+zhu|min,Min Zhu,0,1,0,0,1,3,high
+gong|ming,Ming Gong,0,1,0,0,1,3,low
+ma|ming,Ming Ma,0,1,0,0,1,3,high
+yang|minghui,Minghui Yang,0,1,0,0,1,3,high
+liu|mingzhen,Mingzhen Liu,0,1,0,0,1,3,high
+najafpour|mohammad,Mohammad Mahdi Najafpour,0,1,0,0,1,3,low
+bjerrum|n,N. J. Bjerrum,0,1,0,0,1,3,medium
+liu|nan,Nan Liu,0,1,0,0,1,3,high
+ginsberg|naomi,Naomi S. Ginsberg,0,1,0,0,1,3,low
+neale|nathan,Nathan R. Neale,0,1,0,0,1,3,low
+rosi|nathaniel,Nathaniel L. Rosi,0,1,0,0,1,3,low
+dasgupta|neil,Neil P. Dasgupta,0,1,0,0,1,3,low
+bao|ningzhong,Ningzhong Bao,0,1,0,0,1,3,low
+singh|nirala,Nirala Singh,0,1,0,0,1,3,low
+azzaroni|omar,Omar Azzaroni,0,1,0,0,1,3,low
+fornasiero|paolo,Paolo Fornasiero,0,1,0,0,1,3,low
+parkinson|g,"Parkinson, G.S.",0,1,0,0,1,3,medium
+unwin|patrick,Patrick Unwin,0,1,0,0,1,3,low
+kohl|paul,Paul A. Kohl,0,1,0,0,1,3,low
+mcintyre|paul,Paul C. McIntyre,0,1,0,0,1,3,low
+troshin|pavel,Pavel A. Troshin,0,1,0,0,1,3,low
+bai|peng,Peng Bai,0,1,0,0,1,3,low
+agbo|peter,Peter Agbo,0,1,0,0,1,3,low
+amann|peter,Peter Amann,0,1,0,0,1,3,low
+vesborg|peter,Peter C. K. Vesborg,0,1,0,0,1,3,low
+mortensen|peter,Peter Mølgaard Mortensen,0,1,0,0,1,3,low
+geissler|phillip,Phillip L. Geissler,0,1,0,0,1,3,low
+bauduin|pierre,Pierre Bauduin,0,1,0,0,1,3,low
+gassin|pierremarie,Pierre-Marie Gassin,0,1,0,0,1,3,low
+menezes|prashanth,Prashanth W. Menezes,0,1,0,0,1,3,low
+fang|qianrong,Qianrong Fang,0,1,0,0,1,3,low
+wang|quanming,Quan-Ming Wang,0,1,0,0,1,3,high
+muino|r,R. Díez Muiño,0,1,0,0,1,3,medium
+buonsanti|raffaella,Raffaella Buonsanti,0,1,0,0,1,3,low
+banerjee|rahul,Rahul Banerjee,0,1,0,0,1,3,low
+ramanan|rajeev,Rajeev Ramanan,0,1,0,0,1,3,low
+murugavel|ramaswamy,Ramaswamy Murugavel,0,1,0,0,1,3,low
+rapp|b,"Rapp, B.E.",0,1,0,0,1,3,medium
+garcia|ricardo,Ricardo Garcia,0,1,0,0,1,3,low
+spontak|richard,Richard J. Spontak,0,1,0,0,1,3,low
+akolkar|rohan,Rohan Akolkar,0,1,0,0,1,3,low
+schuster|rolf,Rolf Schuster,0,1,0,0,1,3,low
+pentcheva|rossitza,Rossitza Pentcheva,0,1,0,0,1,3,low
+juang|rueyshin,Ruey-Shin Juang⧫,0,1,0,0,1,3,low
+xiao|rui,Rui Xiao,0,1,0,0,1,3,high
+cao|ruiguo,Ruiguo Cao,0,1,0,0,1,3,high
+nakamura|ryuhei,Ryuhei Nakamura,0,1,0,0,1,3,low
+kikuchi|ryuji,Ryuji Kikuchi,0,1,0,0,1,3,low
+costa|remi,Rémi Costa,0,1,0,0,1,3,low
+eslava|salvador,Salvador Eslava,0,1,0,0,1,3,low
+ott|sascha,Sascha Ott,0,1,0,0,1,3,low
+heumann|saskia,Saskia Heumann,0,1,0,0,1,3,low
+horike|satoshi,Satoshi Horike,0,1,0,0,1,3,low
+barnett|scott,Scott A. Barnett,0,1,0,0,1,3,low
+zhang|sen,Sen Zhang,0,1,0,0,1,3,high
+yoo|seung,Seung Joon Yoo,0,1,0,0,1,3,low
+lu|shanfu,Shanfu Lu,0,1,0,0,1,3,high
+litster|shawn,Shawn Litster,0,1,0,0,1,3,low
+chen|shengli,Shengli Chen,0,1,0,0,1,3,high
+qiao|shizhang,Shi-Zhang Qiao,0,1,0,0,1,3,low
+sun|shigang,Shi-gang Sun,0,1,0,0,1,3,high
+tsang|shik,Shik Chi Edman Tsang,0,1,0,0,1,3,low
+andersen|shuang,Shuang Ma Andersen,0,1,0,0,1,3,low
+song|shufeng,Shufeng Song,0,1,0,0,1,3,low
+chou|shulei,Shulei Chou,0,1,0,0,1,3,low
+jiao|shuqiang,Shuqiang Jiao,0,1,0,0,1,3,low
+li|shuzhou,Shuzhou Li,0,1,0,0,1,3,high
+furini|simone,Simone Furini,0,1,0,0,1,3,low
+chen|songyan,Songyan Chen,0,1,0,0,1,3,high
+calnan|sonya,Sonya Calnan,0,1,0,0,1,3,low
+kaskel|stefan,Stefan Kaskel,0,1,0,0,1,3,low
+maldonado|stephen,Stephen Maldonado,0,1,0,0,1,3,low
+parkin|stuart,Stuart S. P. Parkin,0,1,0,0,1,3,low
+basu|suddhasatwa,Suddhasatwa Basu,0,1,0,0,1,3,low
+linic|suljo,Suljo Linic,0,1,0,0,1,3,low
+sunde|svein,Svein Sunde,0,1,0,0,1,3,low
+kondrat|svyatoslav,Svyatoslav Kondrat,0,1,0,0,1,3,low
+tilley|t,T. Don Tilley,0,1,0,0,1,3,medium
+lee|taewoo,Tae-Woo Lee,0,1,0,0,1,3,high
+tahara|tahei,Tahei Tahara,0,1,0,0,1,3,low
+yamaguchi|takeo,Takeo Yamaguchi,0,1,0,0,1,3,low
+masuda|takuya,Takuya Masuda,0,1,0,0,1,3,low
+cuk|tanja,Tanja Cuk,0,1,0,0,1,3,low
+weil|tanja,Tanja Weil,0,1,0,0,1,3,low
+paracvogt|tatjana,Tatjana N. Parac-Vogt,0,1,0,0,1,3,low
+burdyny|thomas,Thomas Burdyny,0,1,0,0,1,3,low
+mallouk|thomas,Thomas E. Mallouk,0,1,0,0,1,3,low
+palberg|thomas,Thomas Palberg,0,1,0,0,1,3,low
+jackson|timothy,Timothy A. Jackson,0,1,0,0,1,3,low
+li|tongtao,Tongtao Li,0,1,0,0,1,3,high
+jones|travis,Travis E. Jones,0,1,0,0,1,3,low
+le|truong,Truong Giang Le,0,1,0,0,1,3,low
+aschauer|ulrich,Ulrich Aschauer,0,1,0,0,1,3,low
+mirsaidov|utkur,Utkur Mirsaidov,0,1,0,0,1,3,low
+varmus|h,"Varmus, H.",0,1,0,0,1,3,medium
+augustyn|veronica,Veronica Augustyn,0,1,0,0,1,3,low
+artero|vincent,Vincent Artero,0,1,0,0,1,3,low
+wang|w,"Wang, W.",0,1,0,0,1,3,high
+ma|wei,Wei Ma,0,1,0,0,1,3,high
+wen|wei,Wei Wen,0,1,0,0,1,3,low
+he|weidong,Weidong He,0,1,0,0,1,3,high
+zheng|weitao,Weitao Zheng,0,1,0,0,1,3,high
+li|wencui,Wen-Cui Li,0,1,0,0,1,3,high
+hu|wenbin,Wenbin Hu,0,1,0,0,1,3,high
+zhang|wenjun,Wenjun Zhang,0,1,0,0,1,3,high
+paxton|william,William A. Paxton,0,1,0,0,1,3,low
+schmickler|wolfgang,Wolfgang Schmickler,0,1,0,0,1,3,low
+chi|won,Won Seok Chi,0,1,0,0,1,3,low
+kim|woong,Woong Kim,0,1,0,0,1,3,high
+xu|wu,Wu Xu,0,1,0,0,1,3,high
+chou|wuching,Wu-Ching Chou,0,1,0,0,1,3,low
+roy|xavier,Xavier Roy,0,1,0,0,1,3,low
+xing|xianran,Xianran Xing,0,1,0,0,1,3,low
+zhang|xianxi,Xianxi Zhang,0,1,0,0,1,3,high
+zhou|xiaochun,Xiaochun Zhou,0,1,0,0,1,3,high
+feng|xiaofeng,Xiaofeng Feng,0,1,0,0,1,3,high
+zhang|xiaogang,Xiaogang Zhang,0,1,0,0,1,3,high
+zhang|xiaohong,Xiaohong Zhang,0,1,0,0,1,3,high
+an|xiaoqiang,Xiaoqiang An,0,1,0,0,1,3,low
+xu|xiaoyong,Xiaoyong Xu,0,1,0,0,1,3,high
+hu|xile,Xile Hu,0,1,0,0,1,3,high
+zhong|xinhua,Xinhua Zhong,0,1,0,0,1,3,low
+feng|xinliang,Xinliang Feng,0,1,0,0,1,3,high
+zhang|xinxing,Xinxing Zhang,0,1,0,0,1,3,high
+yu|xiqian,Xiqian Yu,0,1,0,0,1,3,high
+ji|xiulei,Xiulei Ji,0,1,0,0,1,3,low
+sun|xuping,Xuping Sun,0,1,0,0,1,3,high
+xia|yan,Yan Xia,0,1,0,0,1,3,low
+shirai|yasuhiro,Yasuhiro Shirai,0,1,0,0,1,3,low
+li|yat,Yat Li,0,1,0,0,1,3,high
+luo|yi,Yi Luo,0,1,0,0,1,3,high
+huang|yifan,Yi-Fan Huang,0,1,0,0,1,3,high
+lu|yingying,Yingying Lu,0,1,0,0,1,3,high
+zhao|yixin,Yixin Zhao,0,1,0,0,1,3,high
+surendranath|yogesh,Yogesh Surendranath,0,1,0,0,1,3,low
+liang|yongye,Yongye Liang,0,1,0,0,1,3,high
+kim|youn,Youn Sang Kim,0,1,0,0,1,3,high
+yun|young,Young Soo Yun,0,1,0,0,1,3,low
+kwon|youngkook,Youngkook Kwon,0,1,0,0,1,3,low
+chen|yuan,Yuan Chen,0,1,0,0,1,3,high
+liu|yuanyue,Yuanyue Liu,0,1,0,0,1,3,high
+zhang|yue,Yue Zhang,0,1,0,0,1,3,high
+yamada|yuki,Yuki Yamada,0,1,0,0,1,3,low
+guo|zaiping,Zaiping Guo,0,1,0,0,1,3,high
+peng|zhangquan,Zhangquan Peng,0,1,0,0,1,3,high
+liang|zheng,Zheng Liang,0,1,0,0,1,3,high
+luo|zhengtang,Zhengtang Luo,0,1,0,0,1,3,high
+wen|zhenhai,Zhenhai Wen,0,1,0,0,1,3,low
+zhang|zhenjie,Zhenjie Zhang,0,1,0,0,1,3,high
+zou|zhigang,Zhigang Zou,0,1,0,0,1,3,low
+niu|zhiqiang,Zhiqiang Niu,0,1,0,0,1,3,low
+tian|zhiting,Zhiting Tian,0,1,0,0,1,3,high
+jin|zhong,Zhong Jin,0,1,0,0,1,3,low
+wei|zidong,Zidong Wei,0,1,0,0,1,3,high
+lei|,… by Tianyang Lei,0,1,0,0,1,3,medium
+clark|adam,Adam H. Clark,0,0,2,0,2,2,low
+serva|alessandra,Alessandra Serva,0,0,2,0,2,2,low
+marschilok|amy,Amy C. Marschilok,0,0,2,0,2,2,low
+surca|angelja,Angelja Kjara Surca,0,0,2,0,2,2,low
+loncar|anja,Anja Lončarβ,0,0,2,0,2,2,low
+hrnjic|armin,Armin Hrnjić,0,0,2,0,2,2,low
+kormanyos|attila,Attila Kormányos,0,0,2,0,2,2,low
+endrodi|balazs,Balázs Endrődi,0,0,2,0,2,2,low
+jia|baohua,Baohua Jia,0,0,2,0,2,2,low
+limoges|benoit,Benoît Limoges,0,0,2,0,2,2,low
+li|biao,Biao Li,0,0,0,2,2,2,high
+xu|bingjun,Bingjun Xu,0,0,2,0,2,2,high
+bensmann|boris,Boris Bensmann,0,0,2,0,2,2,low
+mccloskey|bryan,Bryan D. McCloskey,0,0,2,0,2,2,low
+han|byungchan,Byungchan Han,0,0,2,0,2,2,high
+smid|bretislav,Břetislav Šmíd,0,0,2,0,2,2,low
+mesa|camilo,Camilo A. Mesa,0,0,2,0,2,2,low
+rong|chengli,Chengli Rong,0,0,1,1,2,2,low
+zhang|chengyi,Chengyi Zhang,0,0,2,0,2,2,high
+liu|chiyan,Chiyan Liu,0,0,2,0,2,2,high
+woolston|chris,Chris Woolston,0,0,0,2,2,2,low
+johnston|christina,Christina Johnston,0,0,2,0,2,2,low
+costentin|cyrille,Cyrille Costentin,0,0,2,0,2,2,low
+escaleralopez|daniel,Daniel Escalera-López,0,0,2,0,2,2,low
+starr|david,David E. Starr,0,0,2,0,2,2,low
+mueller|david,David N. Mueller,0,0,2,0,2,2,low
+boyle|david,David T. Boyle,0,0,2,0,2,2,low
+wakerley|david,David Wakerley,0,0,1,1,2,2,low
+nordlund|dennis,Dennis Nordlund,0,0,2,0,2,2,low
+teschner|detre,Detre Teschner,0,0,2,0,2,2,low
+menzel|dietrich,Dietrich Menzel,0,0,2,0,2,2,low
+sokaras|dimosthenis,Dimosthenis Sokaras,0,0,2,0,2,2,low
+lee|dong,Dong Wook Lee,0,0,2,0,2,2,high
+yang|dong,Dong Yang,0,0,2,0,2,2,high
+ertekin|elif,Elif Ertekin,0,0,2,0,2,2,low
+mcclure|eric,Eric T. McClure,0,0,2,0,2,2,low
+takeuchi|esther,Esther S. Takeuchi,0,0,2,0,2,2,low
+crumlin|ethan,Ethan J. Crumlin,0,0,2,0,2,2,low
+guo|fei,Fei Guo,0,0,2,0,2,2,high
+zhang|feng,Feng Yuan Zhang,0,0,2,0,2,2,high
+jaouen|frederic,Frédéric Jaouen,0,0,1,1,2,2,low
+geng|ga,Ga Geng,0,0,2,0,2,2,low
+wang|gang,Gang Wang,0,0,2,0,2,2,high
+lee|geonhui,Geonhui Lee,0,0,2,0,2,2,high
+drazic|goran,Goran Dražić,0,0,2,0,2,2,low
+kim|hae,Hae Min Kim,0,0,2,0,2,2,high
+wang|haiyan,Haiyan Wang,0,0,1,1,2,2,high
+du|haoyi,Hao-Yi Du,0,0,2,0,2,2,high
+fu|harold,Harold J. Fu,0,0,1,1,2,2,low
+hirsh|hayley,Hayley Hirsh,0,0,2,0,2,2,low
+bluhm|hendrik,Hendrik Bluhm,0,0,2,0,2,2,low
+heenen|hendrik,Hendrik H. Heenen,0,0,1,1,2,2,low
+wang|ho,Ho Hyun Wang,0,0,2,0,2,2,high
+chen|hongyuan,Hong-Yuan Chen,0,0,2,0,2,2,high
+shao|hui,Hui Shao,0,0,2,0,2,2,low
+li|huiqiao,Huiqiao Li,0,0,2,0,2,2,high
+oh|hyungsuk,Hyung-Suk Oh,0,0,2,0,2,2,low
+stephens|ifan,Ifan E. L. Stephens,0,0,2,0,2,2,low
+biswas|indro,Indro Biswas,0,0,2,0,2,2,low
+slipukhina|ivetta,Ivetta Slipukhina,0,0,2,0,2,2,low
+leeming|jack,Jack Leeming,0,0,0,2,2,2,low
+ruff|jacob,Jacob P. C. Ruff,0,0,2,0,2,2,low
+evans|jake,Jake M. Evans,0,0,2,0,2,2,low
+oakdale|james,James S. Oakdale,0,0,2,0,2,2,low
+schaefer|jan,Jan Schaefer,0,0,2,0,2,2,low
+vavra|jan,Jan Vavra,0,0,1,1,2,2,low
+tollefson|jeff,Jeff Tollefson,0,0,0,2,2,2,low
+wang|jiande,Jiande Wang,0,0,1,1,2,2,high
+mao|jianfeng,Jianfeng Mao,0,0,2,0,2,2,low
+li|jianwei,Jianwei Li,0,0,2,0,2,2,high
+wei|jie,Jie Wei,0,0,2,0,2,2,high
+xiao|jie,Jie Xiao,0,0,2,0,2,2,high
+xu|jijian,Jijian Xu,0,0,0,2,2,2,high
+zhang|jin,Jin Zhang,0,0,2,0,2,2,high
+xie|jing,Jing Xie,0,0,0,2,2,2,high
+li|jinghao,Jinghao Li,0,0,2,0,2,2,high
+rodriguezlopez|joaquin,Joaquín Rodríguez-López20,0,0,2,0,2,2,low
+park|jong,Jong Hyeong Park,0,0,2,0,2,2,high
+bae|joon,Joon Yong Bae,0,0,2,0,2,2,low
+gould|julie,Julie Gould,0,0,0,2,2,2,low
+knoppel|julius,Julius Knöppel,0,0,2,0,2,2,low
+li|jun,Jun Li,0,0,2,0,2,2,high
+hao|junnan,Junnan Hao,0,0,2,0,2,2,low
+cui|junyi,Junyi Cui,0,0,2,0,2,2,low
+janek|jurgen,Jürgen Janek,0,0,2,0,2,2,low
+zhang|kai,Kai Zhang,0,0,2,0,2,2,high
+zhang|kaiyu,Kaiyu Zhang,0,0,2,0,2,2,high
+ebner|kathrin,Kathrin Ebner,0,0,2,0,2,2,low
+lim|katie,Katie H. Lim,0,0,1,1,2,2,low
+seki|kazuhiko,Kazuhiko Seki,0,0,2,0,2,2,low
+domen|kazunari,Kazunari Domen,0,0,2,0,2,2,low
+stoerzinger|kelsey,Kelsey A. Stoerzinger,0,0,2,0,2,2,low
+harris|kenneth,Kenneth D. Harris,0,0,2,0,2,2,low
+takeuchi|kenneth,Kenneth J. Takeuchi,0,0,2,0,2,2,low
+kadota|kentaro,Kentaro Kadota,0,0,2,0,2,2,low
+yamamoto|kentaro,Kentaro Yamamoto,0,0,2,0,2,2,low
+bang|kitaek,Ki-Taek Bang,0,0,2,0,2,2,low
+azizi|kobra,Kobra Azizi,0,0,2,0,2,2,low
+bertens|koen,Koen Bertens,0,0,2,0,2,2,low
+dubau|laetitia,Laetitia Dubau,0,0,2,0,2,2,low
+zhou|lan,Lan Zhou,0,0,2,0,2,2,high
+jiang|lei,Lei Jiang,0,0,2,0,2,2,high
+zhang|lei,Lei Zhang,0,0,2,0,2,2,high
+song|li,Li Song,0,0,2,0,2,2,low
+twight|liam,Liam P. Twight,0,0,2,0,2,2,low
+he|lin,Lin He,0,0,2,0,2,2,high
+wang|linqin,Linqin Wang,0,0,2,0,2,2,high
+zheng|lirong,Lirong Zheng,0,0,2,0,2,2,high
+liu|s,"Liu, S.",0,0,2,0,2,2,high
+liu|y,"Liu, Y.",0,0,2,0,2,2,high
+giordano|livia,Livia Giordano,0,0,2,0,2,2,low
+wu|lixin,Lixin Wu,0,0,2,0,2,2,high
+wang|lu,Lu Wang,0,0,2,0,2,2,high
+klingenhof|malte,Malte Klingenhof,0,0,2,0,2,2,low
+corva|manuel,Manuel Corva,0,0,2,0,2,2,low
+heidelmann|markus,Markus Heidelmann,0,0,2,0,2,2,low
+sala|martin,Martin Šala,0,0,2,0,2,2,low
+capdevilacortada|marcal,Marçal Capdevila-Cortada,0,0,0,2,2,2,low
+arenz|matthias,Matthias Arenz×,0,0,2,0,2,2,low
+andra|michael,Michael Andrä,0,0,2,0,2,2,low
+metzger|michael,Michael Metzger,0,0,2,0,2,2,low
+stevens|michaela,Michaela Burke Stevens,0,0,2,0,2,2,low
+kraglund|mikkel,Mikkel Rykær Kraglund,0,0,2,0,2,2,low
+zhang|minghao,Minghao Zhang,0,0,2,0,2,2,high
+shao|minhua,Minhua Shao,0,0,2,0,2,2,low
+gaberscek|miran,Miran Gaberšček,0,0,2,0,2,2,low
+vorokhta|mykhailo,Mykhailo Vorokhta,0,0,2,0,2,2,low
+kulyk|nadiia,Nadiia Kulyk,0,0,2,0,2,2,low
+grundish|nicholas,Nicholas S. Grundish,0,0,2,0,2,2,low
+gorobtsov|oleg,Oleg Yu. Gorobtsov,0,0,2,0,2,2,low
+krysiak|olga,Olga Krysiak,0,0,2,0,2,2,low
+trinke|patrick,Patrick Trinke,0,0,2,0,2,2,low
+gazdzicki|pawel,Pawel Gazdzicki,0,0,2,0,2,2,low
+li|peng,Peng Li,0,0,1,1,2,2,high
+wang|pengfei,Pengfei Wang,0,0,2,0,2,2,high
+mardle|peter,Peter Mardle,0,0,2,0,2,2,low
+hosseini|pouya,Pouya Hosseini,0,0,2,0,2,2,low
+adiga|prajwal,Prajwal P. Adiga,0,0,2,0,2,2,low
+liu|qi,Qi Liu,0,0,2,0,2,2,high
+li|qian,Qian Li,0,0,2,0,2,2,high
+yu|qiangmin,Qiangmin Yu,0,0,2,0,2,2,high
+zhang|qinghua,Qinghua Zhang,0,0,2,0,2,2,high
+an|qinyou,Qinyou An,0,0,2,0,2,2,low
+vila|rafael,Rafael A. Vilá,0,0,2,0,2,2,low
+tao|ran,Ran Tao,0,0,2,0,2,2,low
+chattot|raphael,Raphaël Chattot,0,0,2,0,2,2,low
+dittmann|regina,Regina Dittmann,0,0,2,0,2,2,low
+schlogl|robert,Robert Schlögl,0,0,2,0,2,2,low
+vandekrol|roel,Roel van de Krol,0,0,2,0,2,2,low
+bliem|roland,Roland Bliem,0,0,2,0,2,2,low
+golnak|ronny,Ronny Golnak,0,0,2,0,2,2,low
+harder|ross,Ross Harder,0,0,2,0,2,2,low
+delima|roxanna,Roxanna S. Delima,0,0,1,1,2,2,low
+jia|rui,Rui Jia,0,0,2,0,2,2,low
+miao|rui,Rui Kai Miao,0,0,2,0,2,2,low
+schlatmann|rutger,Rutger Schlatmann,0,0,2,0,2,2,low
+bouck|ryan,Ryan Bouck,0,0,2,0,2,2,low
+intikhab|saad,Saad Intikhab,0,0,2,0,2,2,low
+yazdi|sadegh,Sadegh Yazdi,0,0,2,0,2,2,low
+lyonnard|sandrine,Sandrine Lyonnard,0,0,2,0,2,2,low
+lee|seunghwa,Seunghwa Lee,0,0,1,1,2,2,high
+zheng|shibing,Shibing Zheng,0,0,2,0,2,2,high
+xi|shibo,Shibo Xi,0,0,2,0,2,2,low
+zhang|shilin,Shilin Zhang,0,0,2,0,2,2,high
+li|shuang,Shuang Li,0,0,2,0,2,2,high
+chen|shuangming,Shuangming Chen,0,0,2,0,2,2,high
+wang|shubo,Shubo Wang,0,0,2,0,2,2,high
+liang|siwei,Siwei Liang,0,0,2,0,2,2,high
+jin|song,Song Jin,0,0,2,0,2,2,low
+kim|sun,Sun Pyo Kim,0,0,2,0,2,2,high
+wang|tao,Tao Wang,0,0,2,0,2,2,high
+ma|tianyi,Tianyi Ma,0,0,2,0,2,2,high
+zhang|tierui,Tierui Zhang,0,0,2,0,2,2,high
+jacob|timo,Timo Jacob,0,0,2,0,2,2,low
+binninger|tobias,Tobias Binninger,0,0,1,1,2,2,low
+uchiyama|tomoki,Tomoki Uchiyama,0,0,2,0,2,2,low
+duchon|tomas,Tomáš Duchoň,0,0,2,0,2,2,low
+watanabe|toshiki,Toshiki Watanabe,0,0,2,0,2,2,low
+sun|tulai,Tulai Sun,0,0,2,0,2,2,high
+hagemann|ulrich,Ulrich Hagemann,0,0,2,0,2,2,low
+srinivasan|venkat,Venkat Srinivasan,0,0,2,0,2,2,low
+nandal|vikas,Vikas Nandal,0,0,2,0,2,2,low
+guo|wei,Wei Guo,0,0,2,0,2,2,high
+luo|wei,Wei Luo,0,0,2,0,2,2,high
+wang|wenbin,Wenbin Wang,0,0,2,0,2,2,high
+zhang|wenqiang,Wenqiang Zhang,0,0,2,0,2,2,high
+li|wenzheng,Wenzheng Li,0,0,1,1,2,2,high
+iii|william,William A. Goddard III,0,0,2,0,2,2,low
+cha|wonsuk,Wonsuk Cha,0,0,2,0,2,2,low
+liang|xian,Xian Liang,0,0,2,0,2,2,high
+qin|xiangfu,Xiangfu Qin,0,0,2,0,2,2,low
+zhang|xiao,Xiao Zhang,0,0,2,0,2,2,high
+ge|xiaolin,Xiaolin Ge,0,0,2,0,2,2,low
+hao|xiaotao,Xiaotao Hao,0,0,2,0,2,2,low
+chen|xin,Xin Chen,0,0,2,0,2,2,high
+mao|xinnan,Xinnan Mao,0,0,2,0,2,2,low
+zheng|xueli,Xueli Zheng,0,0,1,1,2,2,high
+hong|xufeng,Xufeng Hong,0,0,2,0,2,2,low
+meng|y,Y. Shirley Meng,0,0,2,0,2,2,medium
+lum|yanwei,Yanwei Lum,0,0,1,1,2,2,low
+xiao|yao,Yao Xiao,0,0,2,0,2,2,high
+wang|yi,Yi Wang,0,0,2,0,2,2,high
+li|yifeng,Yifeng Li,0,0,2,0,2,2,high
+han|yong,Yong Han,0,0,2,0,2,2,high
+han|yu,Yu Han,0,0,2,0,2,2,high
+shan|yu,Yu Shan,0,0,1,1,2,2,low
+peng|yuanjun,Yuanjun Peng,0,0,2,0,2,2,high
+chen|yuelang,Yuelang Chen,0,0,2,0,2,2,high
+xue|yufeng,Yufeng Xue,0,0,2,0,2,2,low
+kuang|yun,Yun Kuang,0,0,2,0,2,2,low
+zheng|yun,Yun Zheng,0,0,2,0,2,2,high
+zu|yunfei,Yunfei Zu,0,0,2,0,2,2,low
+wu|yuping,Yuping Wu,0,0,2,0,2,2,high
+tao|zhanliang,Zhanliang Tao,0,0,2,0,2,2,low
+li|zhen,Zhen Li,0,0,2,0,2,2,high
+li|zheng,Zheng Li,0,0,1,1,2,2,high
+ma|zheng,Zheng Ma,0,0,2,0,2,2,high
+zhao|zhijian,Zhi-Jian Zhao,0,0,1,1,2,2,high
+yu|zhiao,Zhiao Yu,0,0,1,1,2,2,high
+xu|ziang,Ziang Xu,0,0,1,1,2,2,high
+du|zijuan,Zijuan Du,0,0,2,0,2,2,high
+shao|zongping,Zongping Shao,0,0,2,0,2,2,low
+marinko|ziva,Živa Marinko,0,0,2,0,2,2,low
+rodriguezfernandez|a,A. Rodríguez-Fernández,1,0,0,0,1,2,medium
+vijayakumar|a,A. Usha Vijayakumar,1,0,0,0,1,2,medium
+mistry|aashutosh,Aashutosh Mistry,1,0,0,0,1,2,low
+biacchi|adam,Adam J. Biacchi,1,0,0,0,1,2,low
+opalade|adedamola,Adedamola A. Opalade,1,0,0,0,1,2,low
+nolan|adelaide,Adelaide M. Nolan,1,0,0,0,1,2,low
+heinritz|adrian,Adrian Heinritz,1,0,0,0,1,2,low
+babadi|aein,Aein Babadi,1,0,0,0,1,2,low
+mahmoud|ahmed,Ahmed Mohamed Ahmed Mahmoud,1,0,0,0,1,2,low
+alashouri|a,"Al-Ashouri, A.",1,0,0,0,1,2,medium
+faid|alaa,Alaa Y. Faid,1,0,0,0,1,2,low
+voskanyan|albert,Albert A. Voskanyan,1,0,0,0,1,2,low
+perazio|alessandro,Alessandro Perazio,1,0,0,0,1,2,low
+khechfe|alexander,Alexander A. Khechfe,1,0,0,0,1,2,low
+chapovetsky|alon,Alon Chapovetsky,1,0,0,0,1,2,low
+masias|alvaro,Alvaro Masias,1,0,0,0,1,2,low
+bhardwaj|amar,Amar A. Bhardwaj,1,0,0,0,1,2,low
+metlay|amy,Amy S. Metlay,1,0,0,0,1,2,low
+rajan|ananth,Ananth Govind Rajan,1,0,0,0,1,2,low
+badalbayli|anar,Anar Badalbayli,1,0,0,0,1,2,low
+mahringer|andre,Andre Mähringer,1,0,0,0,1,2,low
+auer|andrea,Andrea Auer,1,0,0,0,1,2,low
+zahrt|andrew,Andrew F. Zahrt,1,0,0,0,1,2,low
+gayle|andrew,Andrew J. Gayle,1,0,0,0,1,2,low
+anker|andy,Andy S. Anker,1,0,0,0,1,2,low
+dutta|animesh,Animesh Dutta,1,0,0,0,1,2,low
+venugopal|anirudh,Anirudh Venugopal,1,0,0,0,1,2,low
+pennathur|anuj,Anuj K. Pennathur,1,0,0,0,1,2,low
+das|anusheela,Anusheela Das,1,0,0,0,1,2,low
+huang|aoxue,Aoxue Huang,1,0,0,0,1,2,high
+thevenon|arnaud,Arnaud Thevenon,1,0,0,0,1,2,low
+castner|ashleigh,Ashleigh T. Castner,1,0,0,0,1,2,low
+mahato|ashok,Ashok Kumar Mahato,1,0,0,0,1,2,low
+nilsenmoe|astrid,Astrid Nilsen-Moe,1,0,0,0,1,2,low
+antalicz|balazs,Balázs Antalicz,1,0,0,0,1,2,low
+nguyen|baonguyen,Bao-Nguyen T. Nguyen,1,0,0,0,1,2,low
+krueger|bastian,Bastian Krueger,1,0,0,0,1,2,low
+mowbray|benjamin,Benjamin A. W. Mowbray,1,0,0,0,1,2,low
+rehl|benjamin,Benjamin Rehl,1,0,0,0,1,2,low
+reuillard|bertrand,Bertrand Reuillard,1,0,0,0,1,2,low
+siritanaratkul|bhavin,Bhavin Siritanaratkul,1,0,0,0,1,2,low
+rana|bhawna,Bhawna Rana,1,0,0,0,1,2,low
+binbinchen|,Bin Bin Chen,1,0,0,0,1,2,medium
+binliu|,Bin Liu,1,0,0,0,1,2,medium
+zhou|binary,Binary… by Yipeng Zhou,1,0,0,0,1,2,high
+liu|binghang,Binghang Liu,1,0,0,0,1,2,high
+chen|binyu,Binyu Chen,1,0,0,0,1,2,high
+gicha|birhanu,Birhanu Bayissa Gicha,1,0,0,0,1,2,low
+de|biswajit,Biswajit S. De,1,0,0,0,1,2,low
+xu|biyi,Biyi Xu,1,0,0,0,1,2,high
+hasa|bjorn,Bjorn Hasa,1,0,0,0,1,2,low
+shao|bowen,Bowen Shao,1,0,0,0,1,2,low
+liu|boyan,Boyan Liu,1,0,0,0,1,2,high
+dasilva|camila,Camila Daiane Ferreira da Silva,1,0,0,0,1,2,low
+russo|camilla,Camilla Russo,1,0,0,0,1,2,low
+inocencio|carlos,Carlos V. M. Inocêncio,1,0,0,0,1,2,low
+bozalginesta|carlota,Carlota Bozal-Ginesta,1,0,0,0,1,2,low
+domene|carmen,Carmen Domene,1,0,0,0,1,2,low
+beall|casey,Casey E. Beall,1,0,0,0,1,2,low
+liab|chang,Chang Li[a][b],1,0,0,0,1,2,low
+chen|chao,Chao Chen,1,0,0,0,1,2,high
+geng|chao,Chao Geng,1,0,0,0,1,2,low
+li|chen,Chen Li,1,0,0,0,1,2,high
+cheng|cheng,Cheng Cheng,1,0,0,0,1,2,high
+lu|chenghai,Chenghai Lu,1,0,0,0,1,2,high
+peltier|cheyenne,Cheyenne R. Peltier,1,0,0,0,1,2,low
+hsieh|chiente,Chien-Te Hsieh,1,0,0,0,1,2,low
+chou|chunyi,Chun-Yi Chou,1,0,0,0,1,2,low
+kuai|chunguang,Chunguang Kuai,1,0,0,0,1,2,low
+dahlman|clayton,Clayton J. Dahlman,1,0,0,0,1,2,low
+nicollet|clement,Clement Nicollet,1,0,0,0,1,2,low
+obrien|colin,Colin P. O’Brien,1,0,0,0,1,2,low
+jackson|colleen,Colleen Jackson,1,0,0,0,1,2,low
+liu|cuilian,Cui-Lian Liu,1,0,0,0,1,2,high
+wong|curt,Curt M. Wong,1,0,0,0,1,2,low
+denboer|daan,Daan den Boer,1,0,0,0,1,2,low
+zheng|daniel,Daniel J. Zheng,1,0,0,0,1,2,high
+martinyerga|daniel,Daniel Martín-Yerga,1,0,0,0,1,2,low
+leonard|daniel,Daniel P. Leonard,1,0,0,0,1,2,low
+simondson|darcy,Darcy Simondson,1,0,0,0,1,2,low
+rambabu|darsi,Darsi Rambabu,1,0,0,0,1,2,low
+koshy|david,David M. Koshy,1,0,0,0,1,2,low
+ripepi|davide,Davide Ripepi,1,0,0,0,1,2,low
+harraz|deiaa,Deiaa M. Harraz,1,0,0,0,1,2,low
+song|dekui,Dekui Song,1,0,0,0,1,2,low
+tekliye|dereje,Dereje Bekele Tekliye,1,0,0,0,1,2,low
+zhang|dewei,Dewei Zhang,1,0,0,0,1,2,high
+murthy|dharmapura,Dharmapura H. K. Murthy,1,0,0,0,1,2,low
+zhou|dinghua,Dinghua Zhou,1,0,0,0,1,2,high
+yan|dong,Dong Yan,1,0,0,0,1,2,low
+zhang|dongmei,Dongmei Zhang,1,0,0,0,1,2,high
+chen|duan,Duan Chen,1,0,0,0,1,2,high
+abbas|dunia,Dunia Abbas,1,0,0,0,1,2,low
+bardgett|dylan,Dylan Bardgett,1,0,0,0,1,2,low
+christensen|e,E. Christensen,1,0,0,0,1,2,medium
+|electronic,Electronic… Feb 14,1,0,0,0,1,2,low
+santos|elizabeth,Elizabeth Santos,1,0,0,0,1,2,low
+aldhubhani|emad,Emad Al-Dhubhani,1,0,0,0,1,2,low
+cossar|emily,Emily Cossar,1,0,0,0,1,2,low
+balogun|emmanuel,Emmanuel Balogun,1,0,0,0,1,2,low
+menamorcillo|emmanuel,Emmanuel Mena-Morcillo,1,0,0,0,1,2,low
+zhang|en,En Zhang,1,0,0,0,1,2,high
+doud|evan,Evan A. Doud,1,0,0,0,1,2,low
+miu|evan,Evan V. Miu,1,0,0,0,1,2,low
+wang|fan,Fan Wang,1,0,0,0,1,2,high
+chen|fang,Fang Chen,1,0,0,0,1,2,high
+zhao|fang,Fang Zhao,1,0,0,0,1,2,high
+wang|fanghui,Fanghui Wang,1,0,0,0,1,2,high
+xue|fei,Fei Xue||,1,0,0,0,1,2,low
+ye|fei,Fei Ye,1,0,0,0,1,2,high
+han|feng,Feng Han,1,0,0,0,1,2,high
+shao|feng,Feng Shao,1,0,0,0,1,2,low
+wei|feng,Feng Wei,1,0,0,0,1,2,high
+feng|r,"Feng, R.",1,0,0,0,1,2,high
+zheng|fengshan,Fengshan Zheng,1,0,0,0,1,2,high
+grandjean|fernande,Fernande Grandjean,1,0,0,0,1,2,low
+rocha|fernando,Fernando Rocha,1,0,0,0,1,2,low
+chabot|florian,Florian Chabot,1,0,0,0,1,2,low
+dorchies|florian,Florian Dorchies,1,0,0,0,1,2,low
+karcher|franziska,Franziska Karcher,1,0,0,0,1,2,low
+li|fumin,Fu-Min Li,1,0,0,0,1,2,high
+ando|fuma,Fuma Ando,1,0,0,0,1,2,low
+bao|fuxi,Fuxi Bao,1,0,0,0,1,2,low
+mcandrews|gabriel,Gabriel R. McAndrews,1,0,0,0,1,2,low
+martingassin|gaelle,Gaelle Martin-Gassin,1,0,0,0,1,2,low
+simon|georg,Georg H. Simon,1,0,0,0,1,2,low
+kastlunger|georg,Georg Kastlunger,1,0,0,0,1,2,low
+christou|george,George Christou,1,0,0,0,1,2,low
+doo|gisu,Gisu Doo,1,0,0,0,1,2,low
+laucirica|gregorio,Gregorio Laucirica,1,0,0,0,1,2,low
+he|guanghu,Guanghu He,1,0,0,0,1,2,high
+ryu|gun,Gun Young Ryu,1,0,0,0,1,2,low
+zhao|guoqiang,Guoqiang Zhao,1,0,0,0,1,2,high
+shi|guoyu,Guoyu Shi,1,0,0,0,1,2,low
+shalem|guy,Guy Shalem,1,0,0,0,1,2,low
+go|gyeongtak,Gyeong-Tak Go,1,0,0,0,1,2,low
+lee|gyu,Gyu Rac Lee,1,0,0,0,1,2,high
+qin|haigang,Hai-Gang Qin,1,0,0,0,1,2,low
+wu|haiping,Haiping Wu,1,0,0,0,1,2,high
+qian|haitao,Haitao Qian,1,0,0,0,1,2,low
+zhang|haixia,Haixia Zhang,1,0,0,0,1,2,high
+li|han,Han Li,1,0,0,0,1,2,high
+song|han,Han Song,1,0,0,0,1,2,low
+wu|han,Han Wu,1,0,0,0,1,2,high
+lyle|hanna,Hanna Lyle,1,0,0,0,1,2,low
+trzesniowski|hanna,Hanna Trzesniowski,1,0,0,0,1,2,low
+pan|hanqing,Hanqing Pan,1,0,0,0,1,2,high
+lin|hao,Hao Yang Lin,1,0,0,0,1,2,high
+guo|haocheng,Haocheng Guo,1,0,0,0,1,2,high
+zhang|haode,Haode Zhang,1,0,0,0,1,2,high
+mar|harrison,Harrison Mar,1,0,0,0,1,2,low
+agarwal|harsh,Harsh Agarwal,1,0,0,0,1,2,low
+song|hee,Hee Jo Song,1,0,0,0,1,2,low
+zhu|heng,Heng Zhu,1,0,0,0,1,2,high
+haspel|henrik,Henrik Haspel,1,0,0,0,1,2,low
+ooka|hideshi,Hideshi Ooka,1,0,0,0,1,2,low
+nguyen|hien,Hien Nguyen,1,0,0,0,1,2,low
+andrews|highvalence,High-Valence Doping: Effect of Tantalum… by Jessica L. Andrews,1,0,0,0,1,2,low
+tran|hoang,Hoang Phi Tran,1,0,0,0,1,2,low
+seong|hoeun,Hoeun Seong,1,0,0,0,1,2,low
+lai|holden,Holden W. H. Lai,1,0,0,0,1,2,high
+zhang|hongtao,Hong-Tao Zhang,1,0,0,0,1,2,high
+lin|honghong,Honghong Lin,1,0,0,0,1,2,high
+jin|hongrun,Hongrun Jin,1,0,0,0,1,2,low
+wang|hsinyi,Hsin-Yi Wang,1,0,0,0,1,2,high
+huang|j,"Huang, J.E.",1,0,0,0,1,2,high
+jhong|hueiru,Huei-Ru “Molly” Jhong,1,0,0,0,1,2,low
+tee|hui,Hui Min Tee,1,0,0,0,1,2,low
+li|huimin,Huimin Li,1,0,0,0,1,2,high
+zhang|huimin,Huimin Zhang,1,0,0,0,1,2,high
+hulva|j,"Hulva, J.",1,0,0,0,1,2,medium
+han|hyeon,Hyeon Han,1,0,0,0,1,2,high
+cechanaviciute|ieva,Ieva A. Cechanaviciute,1,0,0,0,1,2,low
+hutskalov|illia,Illia Hutskalov,1,0,0,0,1,2,low
+muguet|ines,Ines Muguet,1,0,0,0,1,2,low
+boucher|ion,Ion- Adsorption at… by Dylan G. Boucher,1,0,0,0,1,2,low
+martens|isaac,Isaac Martens,1,0,0,0,1,2,low
+lopezluque|ivan,Iván López-Luque,1,0,0,0,1,2,low
+foster|j,J. M. Foster,1,0,0,0,1,2,medium
+hausmann|j,J. Niklas W. Hausmann,1,0,0,0,1,2,medium
+pedersen|jack,Jack Kirk Pedersen,1,0,0,0,1,2,low
+jordan|jack,Jack W. Jordan,1,0,0,0,1,2,low
+lunger|jaclyn,Jaclyn R. Lunger,1,0,0,0,1,2,low
+waelder|jacob,Jacob Waelder,1,0,0,0,1,2,low
+jordan|jacobs,Jacobs H. Jordan,1,0,0,0,1,2,low
+utterback|james,James K. Utterback,1,0,0,0,1,2,low
+edgington|jane,Jane Edgington,1,0,0,0,1,2,low
+amtawong|jaruwan,Jaruwan Amtawong,1,0,0,0,1,2,low
+bender|jay,Jay T. Bender,1,0,0,0,1,2,low
+crawford|jessica,Jessica Crawford,1,0,0,0,1,2,low
+lv|jiaqi,Jia-Qi Lv,1,0,0,0,1,2,high
+xu|jiahe,Jiahe Xu,1,0,0,0,1,2,high
+zhang|jiahui,Jiahui Zhang,1,0,0,0,1,2,high
+zhang|jiajun,Jiajun Zhang,1,0,0,0,1,2,high
+liu|jian,Jian Liu,1,0,0,0,1,2,high
+li|jiang,Jiang Li,1,0,0,0,1,2,high
+jiang|b,"Jiang, B.",1,0,0,0,1,2,high
+wang|jianqiu,Jianqiu Wang,1,0,0,0,1,2,high
+wei|jiaqi,Jiaqi Wei,1,0,0,0,1,2,high
+he|jiarui,Jiarui He,1,0,0,0,1,2,high
+liang|jie,Jie Liang,1,0,0,0,1,2,high
+mao|jie,Jie Mao,1,0,0,0,1,2,low
+shan|jieqiong,Jieqiong Shan,1,0,0,0,1,2,low
+zhang|jifang,Jifang Zhang,1,0,0,0,1,2,high
+byeon|jinhwan,Jinhwan Byeon,1,0,0,0,1,2,low
+yang|jinmei,Jinmei Yang,1,0,0,0,1,2,high
+wang|jinsong,Jinsong Wang,1,0,0,0,1,2,high
+park|jinwoo,Jinwoo Park,1,0,0,0,1,2,high
+disch|joey,Joey Disch,1,0,0,0,1,2,low
+ehlers|johan,Johan C. Ehlers,1,0,0,0,1,2,low
+wordsworth|johanna,Johanna Wordsworth,1,0,0,0,1,2,low
+hunger|johannes,Johannes Hunger,1,0,0,0,1,2,low
+hemmerling|john,John R. Hemmerling,1,0,0,0,1,2,low
+cabana|jordi,Jordi Cabana,1,0,0,0,1,2,low
+zak|joshua,Joshua J. Zak,1,0,0,0,1,2,low
+wicks|joshua,Joshua Wicks,1,0,0,0,1,2,low
+hestenes|julia,Julia C. Hestenes,1,0,0,0,1,2,low
+hengsteler|julian,Julian Hengsteler,1,0,0,0,1,2,low
+conde|julio,Julio J. Conde,1,0,0,0,1,2,low
+zhao|jun,Jun Zhao,1,0,0,0,1,2,high
+cai|junhao,Junhao Cai,1,0,0,0,1,2,high
+huang|junheng,Junheng Huang,1,0,0,0,1,2,high
+chen|junsheng,Junsheng Chen,1,0,0,0,1,2,high
+talbot|justin,Justin J. Talbot,1,0,0,0,1,2,low
+sun|kai,Kai Sun,1,0,0,0,1,2,high
+yang|kai,Kai Yang,1,0,0,0,1,2,high
+yang|kailun,Kailun Yang,1,0,0,0,1,2,high
+huang|kangsheng,Kangsheng Huang,1,0,0,0,1,2,high
+calvinho|karin,Karin U. D. Calvinho,1,0,0,0,1,2,low
+gopakumar|karthik,Karthik Gopakumar,1,0,0,0,1,2,low
+rao|karun,Karun K. Rao,1,0,0,0,1,2,low
+khedekar|kaustubh,Kaustubh Khedekar,1,0,0,0,1,2,low
+hansen|kentaro,Kentaro U. Hansen,1,0,0,0,1,2,low
+scanlan|kevin,Kevin Scanlan,1,0,0,0,1,2,low
+kim|kihoon,Kihoon Kim,1,0,0,0,1,2,high
+nazif|koosha,Koosha Nassiri Nazif,1,0,0,0,1,2,low
+kim|kwangnam,Kwangnam Kim,1,0,0,0,1,2,high
+perezmartinez|laura,Laura Pérez-Martínez,1,0,0,0,1,2,low
+lewang|,Le Wang°,1,0,0,0,1,2,medium
+bai|lei,Lei Bai,1,0,0,0,1,2,low
+katzenmeier|leon,Leon Katzenmeier,1,0,0,0,1,2,low
+moriau|leonard,Leonard Moriau,1,0,0,0,1,2,low
+li|lesheng,Lesheng Li,1,0,0,0,1,2,high
+droguet|lea,Léa Droguet,1,0,0,0,1,2,low
+huang|libo,Li-Bo Huang,1,0,0,0,1,2,high
+wu|liwen,Li-Wen Wu,1,0,0,0,1,2,high
+amirav|lilac,Lilac Amirav,1,0,0,0,1,2,low
+mao|lin,Lin Mao,1,0,0,0,1,2,low
+shen|linfan,Lin-fan Shen,1,0,0,0,1,2,high
+zhang|lingjie,Lingjie Zhang,1,0,0,0,1,2,high
+mu|linqin,Linqin Mu,1,0,0,0,1,2,low
+yin|liqiang,Liqiang Yin,1,0,0,0,1,2,low
+peng|lishan,Lishan Peng,1,0,0,0,1,2,high
+xue|liwei,Liwei Xue,1,0,0,0,1,2,low
+su|lixin,Lixin Su,1,0,0,0,1,2,high
+godeffroy|louis,Louis Godeffroy,1,0,0,0,1,2,low
+lin|lu,Lu Lin,1,0,0,0,1,2,high
+wang|luxuan,Lu-Xuan Wang,1,0,0,0,1,2,high
+metzroth|lucy,Lucy J. T. Metzroth,1,0,0,0,1,2,low
+rebollar|luis,Luis Rebollar,1,0,0,0,1,2,low
+salzer|luke,Luke D. Salzer,1,0,0,0,1,2,low
+frolova|lyubov,Lyubov A. Frolova,1,0,0,0,1,2,low
+mader|m,"Mader, M.",1,0,0,0,1,2,medium
+milosevic|maja,Maja Milosevic,1,0,0,0,1,2,low
+hiraoka|maki,Maki Hiraoka,1,0,0,0,1,2,low
+dedushko|maksym,Maksym A. Dedushko,1,0,0,0,1,2,low
+uhlig|manuel,Manuel R. Uhlig,1,0,0,0,1,2,low
+pang|maobin,Maobin Pang,1,0,0,0,1,2,low
+martinezibanez|maria,Maria Martinez-Ibañez,1,0,0,0,1,2,low
+duffiet|marie,Marie Duffiet,1,0,0,0,1,2,low
+martinscosta|marilia,Marilia T. C. Martins-Costa,1,0,0,0,1,2,low
+sandru|marius,Marius Sandru,1,0,0,0,1,2,low
+havenithnewen|martina,Martina Havenith-Newen,1,0,0,0,1,2,low
+richter|matthias,Matthias H. Richter,1,0,0,0,1,2,low
+ham|matthijs,Matthijs P. J. M. Ham,1,0,0,0,1,2,low
+prieto|mauricio,Mauricio J. Prieto,1,0,0,0,1,2,low
+hohenschutz|max,Max Hohenschutz,1,0,0,0,1,2,low
+hulsey|max,Max J. Hülsey,1,0,0,0,1,2,low
+schulze|maxwell,Maxwell C. Schulze,1,0,0,0,1,2,low
+li|meichen,Meichen Li,1,0,0,0,1,2,high
+paulisch|melanie,Melanie Cornelia Paulisch,1,0,0,0,1,2,low
+liu|mengjie,Mengjie Liu,1,0,0,0,1,2,high
+guo|mengting,Mengting Guo,1,0,0,0,1,2,high
+li|mengting,Mengting Li,1,0,0,0,1,2,high
+he|mengxue,Mengxue He,1,0,0,0,1,2,high
+maazallahi|meysam,Meysam Maazallahi,1,0,0,0,1,2,low
+wang|miao,Miao Wang,1,0,0,0,1,2,high
+kovacs|miklos,Miklós Márton Kovács,1,0,0,0,1,2,low
+chen|mingming,Ming-Ming Chen,1,0,0,0,1,2,high
+sun|mingxu,Mingxu Sun,1,0,0,0,1,2,high
+wang|mingyong,Mingyong Wang,1,0,0,0,1,2,high
+kim|minju,Minju Kim,1,0,0,0,1,2,high
+walawalkar|mrinalini,Mrinalini G. Walawalkar,1,0,0,0,1,2,low
+ikhsan|muhammad,Muhammad Mara Ikhsan,1,0,0,0,1,2,low
+delley|murielle,Murielle F. Delley,1,0,0,0,1,2,low
+lahiri|nabajit,Nabajit Lahiri,1,0,0,0,1,2,low
+vonruti|nathalie,Nathalie Vonrüti,1,0,0,0,1,2,low
+odendahl|nathan,Nathan L. Odendahl,1,0,0,0,1,2,low
+ma|nattapol,Nattapol Ma,1,0,0,0,1,2,high
+bashian|nicholas,Nicholas H. Bashian,1,0,0,0,1,2,low
+sagui|nicole,Nicole A. Saguì,1,0,0,0,1,2,low
+keller|niklas,Niklas D. Keller,1,0,0,0,1,2,low
+trogisch|niklas,Niklas Trogisch,1,0,0,0,1,2,low
+brummel|olaf,Olaf Brummel,1,0,0,0,1,2,low
+committee|on,On behalf of the organizing committee,1,0,0,0,1,2,low
+buabthong|pakpoom,Pakpoom Buabthong,1,0,0,0,1,2,low
+he|pan,Pan He,1,0,0,0,1,2,high
+thangavel|pandiarajan,Pandiarajan Thangavel,1,0,0,0,1,2,low
+zhang|panpan,Panpan Zhang,1,0,0,0,1,2,high
+schnell|patrick,Patrick Schnell,1,0,0,0,1,2,low
+sullivan|patrick,Patrick T. Sullivan,1,0,0,0,1,2,low
+neupane|pauf,Pauf Neupane,1,0,0,0,1,2,low
+choi|paul,Paul Choi,1,0,0,0,1,2,high
+jaumaux|pauline,Pauline Jaumaux,1,0,0,0,1,2,low
+godbold|perrin,Perrin Godbold,1,0,0,0,1,2,low
+vogel|peter,Peter Vogel,1,0,0,0,1,2,low
+laan|petrus,Petrus C. M. Laan,1,0,0,0,1,2,low
+pfriem|n,"Pfriem, N.",1,0,0,0,1,2,medium
+sayavong|philaphon,Philaphon Sayavong,1,0,0,0,1,2,low
+erdmann|philipp,Philipp Erdmann,1,0,0,0,1,2,low
+moutzouri|pinelopi,Pinelopi Moutzouri,1,0,0,0,1,2,low
+acharya|prashant,Prashant Acharya,1,0,0,0,1,2,low
+goyal|priyamvada,Priyamvada Goyal,1,0,0,0,1,2,low
+chen|qingxia,Qing-Xia Chen,1,0,0,0,1,2,high
+li|qinghao,Qinghao Li,1,0,0,0,1,2,high
+zhao|qinghe,Qinghe Zhao,1,0,0,0,1,2,high
+nian|qingshun,Qingshun Nian,1,0,0,0,1,2,low
+ren|qiu,Qiu Ren,1,0,0,0,1,2,high
+zhang|qiu,Qiu Zhang,1,0,0,0,1,2,high
+guo|qiubo,Qiubo Guo,1,0,0,0,1,2,high
+zong|quan,Quan Zong,1,0,0,0,1,2,low
+zou|quan,Quan Zou,1,0,0,0,1,2,low
+siegel|rachel,Rachel E. Siegel,1,0,0,0,1,2,low
+sharma|raghunandan,Raghunandan Sharma,1,0,0,0,1,2,low
+negi|rajendra,Rajendra S. Negi,1,0,0,0,1,2,low
+gao|ran,Ran Gao,1,0,0,0,1,2,high
+fuller|ranon,Ranon Fuller,1,0,0,0,1,2,low
+kronberg|rasmus,Rasmus Kronberg,1,0,0,0,1,2,low
+nielsen|rasmus,Rasmus Nielsen,1,0,0,0,1,2,low
+beswick|rebecca,Rebecca R. Beswick,1,0,0,0,1,2,low
+zerdoumi|ridha,Ridha Zerdoumi,1,0,0,0,1,2,low
+agarwal|rishi,Rishi G. Agarwal,1,0,0,0,1,2,low
+soni|roby,Roby Soni,1,0,0,0,1,2,low
+sun|rui,Rui Sun,1,0,0,0,1,2,high
+zheng|rui,Rui Zheng,1,0,0,0,1,2,high
+wang|ruocun,Ruocun Wang,1,0,0,0,1,2,high
+chen|ruotian,Ruotian Chen,1,0,0,0,1,2,high
+bhargava|saket,Saket S. Bhargava,1,0,0,0,1,2,low
+michaud|samuel,Samuel E. Michaud,1,0,0,0,1,2,low
+sathasivam|sanjayan,Sanjayan Sathasivam,1,0,0,0,1,2,low
+jana|sankar,Sankar Jana,1,0,0,0,1,2,low
+willdorfcohen|sapir,Sapir Willdorf-Cohen,1,0,0,0,1,2,low
+berlinger|sarah,Sarah A. Berlinger,1,0,0,0,1,2,low
+lamaison|sarah,Sarah Lamaison,1,0,0,0,1,2,low
+mondal|sayantan,Sayantan Mondal,1,0,0,0,1,2,low
+kaiser|sebastian,Sebastian Kaiser,1,0,0,0,1,2,low
+wismann|sebastian,Sebastian Thor Wismann,1,0,0,0,1,2,low
+moon|seongbak,Seongbak Moon,1,0,0,0,1,2,low
+kang|seongkoo,Seongkoo Kang,1,0,0,0,1,2,high
+tao|shanshan,Shanshan Tao,1,0,0,0,1,2,low
+su|shaoqiang,Shaoqiang Su,1,0,0,0,1,2,high
+bublil|shaul,Shaul Bublil,1,0,0,0,1,2,low
+tada|shohei,Shohei Tada,1,0,0,0,1,2,low
+zuo|shouwei,Shouwei Zuo,1,0,0,0,1,2,low
+dong|shu,Shu Dong,1,0,0,0,1,2,high
+chang|shuai,Shuai Chang,1,0,0,0,1,2,low
+agrawal|shubham,Shubham Agrawal,1,0,0,0,1,2,low
+wu|shuilin,Shuilin Wu,1,0,0,0,1,2,high
+gong|shuyan,Shuyan Gong,1,0,0,0,1,2,low
+babu|siddharth,Siddharth Komini Babu,1,0,0,0,1,2,low
+wu|simson,Simson Wu,1,0,0,0,1,2,high
+kang|sinwoo,Sinwoo Kang,1,0,0,0,1,2,high
+dipino|solana,Solana Di Pino,1,0,0,0,1,2,low
+hu|songbai,Songbai Hu,1,0,0,0,1,2,high
+patrick|sophie,Sophie C. Patrick,1,0,0,0,1,2,low
+dresp|soren,Sören Dresp,1,0,0,0,1,2,low
+nayak|srikanth,Srikanth Nayak,1,0,0,0,1,2,low
+czioska|steffen,Steffen Czioska,1,0,0,0,1,2,low
+choi|sungwook,Sungwook Choi,1,0,0,0,1,2,high
+peng|suppressing,Suppressing Lattice Oxygen… by Yuman Peng,1,0,0,0,1,2,high
+sarkar|susmita,Susmita Sarkar,1,0,0,0,1,2,low
+stiber|svenja,Svenja Stiber,1,0,0,0,1,2,low
+chatterjee|swarnendu,Swarnendu Chatterjee,1,0,0,0,1,2,low
+tanaka|syunnosuke,Syunnosuke Tanaka,1,0,0,0,1,2,low
+wierzbicki|szymon,Szymon Wierzbicki,1,0,0,0,1,2,low
+ma|tao,Tao Ma,1,0,0,0,1,2,high
+verkholyak|taras,Taras Verkholyak,1,0,0,0,1,2,low
+ma|tengfei,Tengfei Ma,1,0,0,0,1,2,high
+paez|teresa,Teresa Páez,1,0,0,0,1,2,low
+mai|thi,Thi Thanh Thuy Mai,1,0,0,0,1,2,low
+gill|thomas,Thomas Mark Gill,1,0,0,0,1,2,low
+schmidt|thorsten,Thorsten O. Schmidt,1,0,0,0,1,2,low
+ma|tian,Tian Ma,1,0,0,0,1,2,high
+zhang|tianhao,Tianhao Zhang,1,0,0,0,1,2,high
+tilghman|s,"Tilghman, S.",1,0,0,0,1,2,medium
+weber|tim,Tim Weber,1,0,0,0,1,2,low
+jin|ting,Ting Jin,1,0,0,0,1,2,low
+ye|tingyan,Tingyan Ye,1,0,0,0,1,2,high
+kistler|tobias,Tobias A. Kistler,1,0,0,0,1,2,low
+sudare|tomohito,Tomohito Sudare,1,0,0,0,1,2,low
+schmauss|travis,Travis A. Schmauss,1,0,0,0,1,2,low
+uliana|a,"Uliana, A.A.",1,0,0,0,1,2,medium
+okatenko|valery,Valery Okatenko,1,0,0,0,1,2,low
+raj|vidur,Vidur Raj,1,0,0,0,1,2,low
+boix|virginia,Virginia Boix,1,0,0,0,1,2,low
+endo|weakly,Weakly Solvating Powe… by Raimu Endo,1,0,0,0,1,2,low
+liu|wei,Wei Liu,1,0,0,0,1,2,high
+wang|wenhui,Wenhui Wang,1,0,0,0,1,2,high
+han|wenqian,Wenqian Han,1,0,0,0,1,2,high
+yang|wooseok,Wooseok Yang,1,0,0,0,1,2,high
+wan|xiankai,Xian-Kai Wan,1,0,0,0,1,2,low
+zhang|xianhao,Xianhao Zhang,1,0,0,0,1,2,high
+zhou|xianyong,Xianyong Zhou,1,0,0,0,1,2,high
+zeng|xiaohui,Xiaohui Zeng,1,0,0,0,1,2,high
+wang|xiaoli,Xiaoli Wang,1,0,0,0,1,2,high
+yan|xiaoli,Xiaoli Yan,1,0,0,0,1,2,low
+xiong|xiaosong,Xiaosong Xiong,1,0,0,0,1,2,low
+tong|xiaoyu,Xiaoyu Tong,1,0,0,0,1,2,low
+gao|xin,Xin Gao,1,0,0,0,1,2,high
+hu|xinyue,Xin-Yue Hu,1,0,0,0,1,2,high
+shi|xinjian,Xinjian Shi,1,0,0,0,1,2,low
+yu|xiuqin,Xiuqin Yu,1,0,0,0,1,2,high
+zou|xiuyang,Xiuyang Zou,1,0,0,0,1,2,low
+song|xiwen,Xiwen Song,1,0,0,0,1,2,low
+xu|x,"Xu, X.",1,0,0,0,1,2,high
+qin|xueping,Xueping Qin,1,0,0,0,1,2,low
+zhao|xunhua,Xunhua Zhao,1,0,0,0,1,2,high
+ren|yadan,Yadan Ren,1,0,0,0,1,2,high
+qin|yalei,Yalei Qin,1,0,0,0,1,2,low
+hao|yaming,Yaming Hao,1,0,0,0,1,2,low
+yang|yan,Yan Yang,1,0,0,0,1,2,high
+zhai|yanfang,Yanfang Zhai,1,0,0,0,1,2,low
+huang|yang,Yang Huang,1,0,0,0,1,2,high
+yang|yang,Yang Yang,1,0,0,0,1,2,high
+lin|yangming,Yangming Lin,1,0,0,0,1,2,high
+zhang|yangyang,Yangyang Zhang,1,0,0,0,1,2,high
+qin|yao,Yao Qin,1,0,0,0,1,2,low
+wang|yao,Yao Wang,1,0,0,0,1,2,high
+kondo|yasuyuki,Yasuyuki Kondo,1,0,0,0,1,2,low
+han|yi,Yi Han,1,0,0,0,1,2,high
+yang|yi,Yi Yang,1,0,0,0,1,2,high
+guo|ying,Ying Guo,1,0,0,0,1,2,high
+wu|yingke,Yingke Wu,1,0,0,0,1,2,high
+zhao|yingxia,Yingxia Zhao,1,0,0,0,1,2,high
+cui|yong,Yong Cui,1,0,0,0,1,2,low
+qian|yongchao,Yongchao Qian,1,0,0,0,1,2,low
+sun|yu,Yu Sun,1,0,0,0,1,2,high
+xiong|yu,Yu Xiong,1,0,0,0,1,2,low
+zhou|yuecheng,Yuecheng Zhou,1,0,0,0,1,2,high
+shimizu|yugo,Yugo Shimizu,1,0,0,0,1,2,low
+okazaki|yuichi,Yuichi Okazaki,1,0,0,0,1,2,low
+li|yuyin,Yuyin Li,1,0,0,0,1,2,high
+chen|yuzhu,Yuzhu Chen,1,0,0,0,1,2,high
+liu|yuzhu,Yuzhu Liu,1,0,0,0,1,2,high
+iton|zachery,Zachery W. B. Iton,1,0,0,0,1,2,low
+huang|zequan,Zequan Huang,1,0,0,0,1,2,high
+wu|zexing,Zexing Wu,1,0,0,0,1,2,high
+zhu|zexuan,Zexuan Zhu,1,0,0,0,1,2,high
+shen|zeyu,Zeyu Shen,1,0,0,0,1,2,high
+lin|zezhou,Zezhou Lin,1,0,0,0,1,2,high
+jiang|zhan,Zhan Jiang,1,0,0,0,1,2,high
+yin|zhaohua,Zhao-Hua Yin,1,0,0,0,1,2,low
+jiang|zhen,Zhen Jiang,1,0,0,0,1,2,high
+liu|zhengzheng,Zhengzheng Liu,1,0,0,0,1,2,high
+pan|zhenhua,Zhenhua Pan,1,0,0,0,1,2,high
+wang|zhenxing,Zhenxing Wang,1,0,0,0,1,2,high
+zhao|zhiming,Zhiming Zhao,1,0,0,0,1,2,high
+liu|zhipeng,Zhipeng Liu,1,0,0,0,1,2,high
+zhang|zhirong,Zhirong Zhang,1,0,0,0,1,2,high
+duan|zhiyao,Zhiyao Duan,1,0,0,0,1,2,low
+xing|zhuo,Zhuo Xing,1,0,0,0,1,2,low
+yu|ziyou,Zi-You Yu,1,0,0,0,1,2,high
+lu|ziheng,Ziheng Lu,1,0,0,0,1,2,high
+yu|zikang,Zikang Yu,1,0,0,0,1,2,high
+siddiqi|zohaib,Zohaib Siddiqi,1,0,0,0,1,2,low
+vereshchuk|density,density functional theory… Top-Level Design Strategy to Construct an Advanced High- Entropy Co–Cu… by Nataliia Vereshchuk,1,0,0,0,1,2,low
+terms|our,our Terms,1,0,0,0,1,2,low
+|replacing,replacing polyethylene terephthalate… Sep 24,1,0,0,0,1,2,low
+dearaujo|,2021 by Jorge Ferreira de Araújo,0,0,1,0,1,1,medium
+adamson|,2023 Abstract : About this article Cite this article Adamson,0,0,1,0,1,1,medium
+luo|,2023 by Linshan Luo,0,0,1,0,1,1,high
+a|,A,0,0,1,0,1,1,medium
+kropf|a,A. Jeremy Kropf,0,0,1,0,1,1,medium
+inge|a,A. Ken Inge,0,0,1,0,1,1,medium
+mathur|aarti,Aarti Mathur,0,0,1,0,1,1,low
+abate|a,"Abate, A.",0,0,1,0,1,1,medium
+alherz|abdulaziz,Abdulaziz W. Alherz,0,0,1,0,1,1,low
+yilmaz|abdurrahman,Abdurrahman Yilmaz,0,0,1,0,1,1,low
+fernandez|abel,Abel Fernandez,0,0,1,0,1,1,low
+shyamsunderab|abhinandan,Abhinandan Shyamsunder[a][b],0,0,1,0,1,1,low
+nielander|adam,Adam C. Nielander,0,0,1,0,1,1,low
+holewinski|adam,Adam Holewinski,0,0,0,1,1,1,low
+hoffman|adam,Adam S. Hoffman,0,0,1,0,1,1,low
+shugar|adam,Adam Shugar,0,0,1,0,1,1,low
+couet|adrien,Adrien Couet28,0,0,1,0,1,1,low
+poulain|agnieszka,Agnieszka Poulain,0,0,1,0,1,1,low
+irshad|ahamed,Ahamed Irshad,0,0,1,0,1,1,low
+tayyebi|ahmad,Ahmad Tayyebi,0,0,1,0,1,1,low
+alatas|ahmet,Ahmet Alatas,0,0,1,0,1,1,low
+kusoglu|ahmet,Ahmet Kusoglu,0,0,1,0,1,1,low
+lim|ahyoun,Ahyoun Lim,0,0,1,0,1,1,low
+wu|aiqian,Ai-Qian Wu,0,0,1,0,1,1,high
+stone|aidan,Aidan Stone,0,0,1,0,1,1,low
+du|aijun,Aijun Du,0,0,1,0,1,1,high
+luo|aileen,Aileen Luo,0,0,1,0,1,1,high
+li|ailong,Ailong Li,0,0,0,1,1,1,high
+bazylak|aimy,Aimy Bazylak,0,0,1,0,1,1,low
+aitbekova|aisulu,Aisulu Aitbekova,0,0,0,1,1,1,low
+obi|akachukwu,Akachukwu D. Obi,0,0,1,0,1,1,low
+tashvigh|akbar,Akbar Asadi Tashvigh,0,0,1,0,1,1,low
+furube|akihiro,Akihiro Furube,0,0,1,0,1,1,low
+iiyama|akihiro,Akihiro Iiyama,0,0,1,0,1,1,low
+tani|akinori,Akinori Tani,0,0,1,0,1,1,low
+matsushita|akio,Akio Matsushita,0,0,1,0,1,1,low
+kuzume|akiyoshi,Akiyoshi Kuzume,0,0,1,0,1,1,low
+lakraychi|alae,Alae Eddine Lakraychi,0,0,1,0,1,1,low
+west|alan,Alan C. West,0,0,1,0,1,1,low
+coelho|alan,Alan Coelho,0,0,1,0,1,1,low
+savan|alan,Alan Savan,0,0,1,0,1,1,low
+bucci|alberto,Alberto Bucci,0,0,1,0,1,1,low
+morgante|alberto,Alberto Morgante,0,0,1,0,1,1,low
+alberts|b,"Alberts, B.",0,0,1,0,1,1,medium
+barnett|alejandro,Alejandro Oyarce Barnett,0,0,1,0,1,1,low
+zeradjanin|aleksandar,Aleksandar R. Zeradjanin,0,0,0,1,1,1,low
+mijailovic|aleksandar,Aleksandar S. Mijailovic,0,0,1,0,1,1,low
+staykov|aleksandar,Aleksandar Staykov,0,0,1,0,1,1,low
+prominski|aleksander,Aleksander Prominski,0,0,0,1,1,1,low
+vojvodic|aleksandra,Aleksandra Vojvodic11,0,0,1,0,1,1,low
+gallo|alessandro,Alessandro Gallo,0,0,1,0,1,1,low
+mattoni|alessandro,Alessandro Mattoni,0,0,1,0,1,1,low
+siria|alessandro,Alessandro Siria,0,0,1,0,1,1,low
+troglia|alessandro,Alessandro Troglia,0,0,1,0,1,1,low
+king|alex,Alex J. King,0,0,1,0,1,1,low
+herreros|alex,Alex M. Fontani Herreros,0,0,1,0,1,1,low
+baker|alexander,Alexander A. Baker,0,0,1,0,1,1,low
+brady|alexander,Alexander Brady,0,0,1,0,1,1,low
+eychmuller|alexander,Alexander Eychmüller,0,0,1,0,1,1,low
+hill|alexander,Alexander J. Hill,0,0,1,0,1,1,low
+parastaev|alexander,Alexander Parastaev,0,0,0,1,1,1,low
+ivanov|alexander,Alexander S. Ivanov,0,0,1,0,1,1,low
+simanenko|alexander,Alexander Simanenko,0,0,1,0,1,1,low
+beard|alexandra,Alexandra Beard,0,0,1,0,1,1,low
+overland|alexandra,Alexandra E. Overland,0,0,1,0,1,1,low
+macbeth|alexandra,Alexandra J. Macbeth,0,0,1,0,1,1,low
+oliveira|alexandra,Alexandra M. Oliveira,0,0,1,0,1,1,low
+downing|alexandra,Alexandra N. Downing,0,0,1,0,1,1,low
+patru|alexandra,Alexandra Patru,0,0,1,0,1,1,low
+furstenberg|alexandre,Alexandre Fürstenberg,0,0,1,0,1,1,low
+katsaounis|alexandros,Alexandros Katsaounis,0,0,1,0,1,1,low
+kornyshev|alexei,Alexei A. Kornyshev,0,0,1,0,1,1,low
+boubnov|alexey,Alexey Boubnov,0,0,1,0,1,1,low
+scida|alexis,Alexis M. Scida,0,0,1,0,1,1,low
+haley|alexis,Alexis T. Haley,0,0,1,0,1,1,low
+larsson|alfred,Alfred Larsson,0,0,1,0,1,1,low
+ludwig|alfred,Alfred Ludwig,0,0,1,0,1,1,low
+spormann|alfred,Alfred M. Spormann,0,0,1,0,1,1,low
+schirmacher|alfred,Alfred Schirmacher,0,0,1,0,1,1,low
+hassanali|ali,Ali Hassanali,0,0,1,0,1,1,low
+maziz|ali,Ali Maziz,0,0,1,0,1,1,low
+popejoy|alice,Alice B. Popejoy,0,0,0,1,1,1,low
+merryweather|alice,Alice J. Merryweather,0,0,0,1,1,1,low
+lapotin|alina,Alina LaPotin,0,0,0,1,1,1,low
+katsnelson|alla,Alla Katsnelson,0,0,0,1,1,1,low
+rosashernandez|alonso,Alonso Rosas-Hernández,0,0,1,0,1,1,low
+liu|alyssa,Alyssa Liu,0,0,1,0,1,1,high
+garcia|amanda,Amanda C. Garcia,0,0,1,0,1,1,low
+baxter|amanda,Amanda F. Baxter,0,0,1,0,1,1,low
+cook|amanda,Amanda K. Cook,0,0,1,0,1,1,low
+petersen|amanda,Amanda S. Petersen,0,0,1,0,1,1,low
+bhargav|amruth,Amruth Bhargav,0,0,1,0,1,1,low
+prieto|amy,Amy L. Prieto,0,0,1,0,1,1,low
+gutierrez|ana,Ana Gabriela Porras Gutierrez,0,0,1,0,1,1,low
+biancolli|ana,Ana Laura G. Biancolli,0,0,1,0,1,1,low
+kamsek|ana,Ana Rebeka Kamšek,0,0,1,0,1,1,low
+subbaraman|anantharaman,Anantharaman Subbaraman,0,0,1,0,1,1,low
+andreeva|anastasia,Anastasia B. Andreeva,0,0,1,0,1,1,low
+elias|anastasia,Anastasia Elias,0,0,1,0,1,1,low
+voevodin|anastasia,Anastasia Voevodin,0,0,1,0,1,1,low
+voronova|anastasiia,Anastasiia Voronova,0,0,0,1,1,1,low
+feidenhansl|anders,Anders A. Feidenhans’l,0,0,1,0,1,1,low
+laursen|anders,Anders B. Laursen,0,0,1,0,1,1,low
+nilsson|anders,Anders Nilsson,0,0,1,0,1,1,low
+jensen|anders,Anders W. Jensen,0,0,1,0,1,1,low
+geim|andre,Andre K. Geim,0,0,1,0,1,1,low
+crovetto|andrea,Andrea Crovetto,0,0,1,0,1,1,low
+perego|andrea,Andrea Perego,0,0,1,0,1,1,low
+rosichini|andrea,Andrea Rosichini,0,0,1,0,1,1,low
+zitolo|andrea,Andrea Zitolo,0,0,1,0,1,1,low
+everwand|andreas,Andreas Everwand,0,0,1,0,1,1,low
+hutzler|andreas,Andreas Hutzler,0,0,1,0,1,1,low
+korner|andreas,Andreas Körner,0,0,1,0,1,1,low
+stierle|andreas,Andreas Stierle,0,0,1,0,1,1,low
+dolocan|andrei,Andrei Dolocan,0,0,1,0,1,1,low
+khlobystov|andrei,Andrei N. Khlobystov,0,0,1,0,1,1,low
+lenert|andrej,Andrej Lenert,0,0,1,0,1,1,low
+gewirth|andrew,Andrew A. Gewirth,0,0,1,0,1,1,low
+norman|andrew,Andrew G. Norman,0,0,1,0,1,1,low
+mills|andrew,Andrew Mills,0,0,1,0,1,1,low
+akbashev|andrew,Andrew R. Akbashev,0,0,0,1,1,1,low
+ulvestad|andrew,Andrew Ulvestad,0,0,1,0,1,1,low
+shavorskiy|andrey,Andrey Shavorskiy,0,0,1,0,1,1,low
+hilger|andre,André Hilger,0,0,1,0,1,1,low
+kuzmak|andrij,Andrij Kuzmak,0,0,1,0,1,1,low
+wark|andre,André Wark,0,0,1,0,1,1,low
+nguyen|andy,Andy I. Nguyen,0,0,1,0,1,1,low
+dong|angang,Angang Dong,0,0,1,0,1,1,high
+grommet|angela,Angela B. Grommet,0,0,1,0,1,1,low
+walker|angela,Angela R. Hight Walker,0,0,1,0,1,1,low
+thosar|aniket,Aniket U. Thosar,0,0,0,1,1,1,low
+han|anjun,Anjun Han,0,0,1,0,1,1,high
+sharma|ankit,Ankit K. Sharma,0,0,1,0,1,1,low
+kumar|ankit,Ankit Kumar,0,0,1,0,1,1,low
+katiyar|ankita,Ankita Katiyar,0,0,1,0,1,1,low
+nie|anmin,Anmin Nie,0,0,1,0,1,1,low
+ermakova|anna,Anna Ermakova,0,0,1,0,1,1,low
+loiudice|anna,Anna Loiudice,0,0,1,0,1,1,low
+esposito|anne,Anne Marie Esposito,0,0,1,0,1,1,low
+zhang|anran,Anran Zhang,0,0,1,0,1,1,high
+cozzolino|anthony,Anthony F. Cozzolino,0,0,1,0,1,1,low
+hatswell|anthony,Anthony Hatswell,0,0,0,1,1,1,low
+linden|anthony,Anthony Linden,0,0,1,0,1,1,low
+robb|anthony,Anthony Robb,0,0,1,0,1,1,low
+hall|anthony,Anthony Shoji Hall,0,0,0,1,1,1,low
+kokalj|anton,Anton Kokalj,0,0,1,0,1,1,low
+vanderven|anton,Anton Van der Ven,0,0,1,0,1,1,low
+iadecola|antonella,Antonella Iadecola,0,0,1,0,1,1,low
+tricoli|antonio,Antonio Tricoli,0,0,1,0,1,1,low
+vamvakeros|antonis,Antonis Vamvakeros,0,0,1,0,1,1,low
+adamson|anu,Anu Adamson,0,0,0,1,1,1,low
+zhou|anxing,Anxing Zhou,0,0,1,0,1,1,high
+hu|anyang,Anyang Hu,0,0,1,0,1,1,high
+xu|aoni,Aoni Xu,0,0,0,1,1,1,high
+song|aoye,Aoye Song,0,0,1,0,1,1,low
+kumar|aravindh,Aravindh Kumar,0,0,1,0,1,1,low
+remmel|ariana,Ariana Remmel,0,0,0,1,1,1,low
+vanderlee|arie,Arie van der Lee,0,0,1,0,1,1,low
+krishnan|arjun,Arjun Bala Krishnan,0,0,1,0,1,1,low
+gilles|arnaud,Arnaud Gilles,0,0,1,0,1,1,low
+weck|arnaud,Arnaud Weck,0,0,1,0,1,1,low
+sharma|arpit,Arpit Sharma,0,0,1,0,1,1,low
+iddya|arpita,Arpita Iddya,0,0,0,1,1,1,low
+fink|arthur,Arthur G. Fink,0,0,1,0,1,1,low
+hardiagon|arthur,Arthur Hardiagon,0,0,1,0,1,1,low
+onno|arthur,Arthur Onno,0,0,0,1,1,1,low
+rudola|ashish,Ashish Rudola,0,0,0,1,1,1,low
+sweet|ashley,Ashley B. Sweet,0,0,1,0,1,1,low
+robinson|ashley,Ashley M. Robinson,0,0,1,0,1,1,low
+mapile|ashley,Ashley N. Mapile,0,0,1,0,1,1,low
+bielinski|ashley,Ashley R. Bielinski,0,0,1,0,1,1,low
+wierhake|astrid,Astrid Wierhake,0,0,1,0,1,1,low
+fukazawa|atsushi,Atsushi Fukazawa,0,0,1,0,1,1,low
+bowden|audrey,Audrey K. Bowden,0,0,0,1,1,1,low
+davenport|audrey,Audrey M. Davenport,0,0,1,0,1,1,low
+clemens|auston,Auston L. Clemens,0,0,1,0,1,1,low
+shragai|avi,Avi Shragai□,0,0,1,0,1,1,low
+zhegurkhais|avital,Avital Zhegur-Khais,0,0,1,0,1,1,low
+knopgericke|axel,Axel Knop-Gericke,0,0,1,0,1,1,low
+buckley|aya,Aya K. Buckley,0,0,0,1,1,1,low
+carim|azhar,Azhar I. Carim,0,0,1,0,1,1,low
+balog|adam,Ádám Balog,0,0,1,0,1,1,low
+ramshaw|b,B. J. Ramshaw□,0,0,1,0,1,1,medium
+venton|b,B. Jill Venton21,0,0,1,0,1,1,medium
+reejajayan|b,B. Reeja-Jayan,0,0,1,0,1,1,medium
+bai|s,"Bai, S.",0,0,1,0,1,1,medium
+vishnugopi|bairav,Bairav Sabarish Vishnugopi,0,0,1,0,1,1,low
+ma|baiwen,Baiwen Ma,0,0,1,0,1,1,high
+lu|bangan,Bang-an Lu,0,0,1,0,1,1,high
+ye|bangjiao,Bangjiao Ye,0,0,1,0,1,1,high
+zhang|bangmin,Bangmin Zhang,0,0,1,0,1,1,high
+zhang|bao,Bao Zhang,0,0,1,0,1,1,high
+sun|baoquan,Baoquan Sun,0,0,1,0,1,1,high
+barath|e,"Barath, E.",0,0,1,0,1,1,medium
+lechner|barbara,Barbara A. J. Lechner,0,0,1,0,1,1,low
+ellendorff|barbara,Barbara Ellendorff,0,0,1,0,1,1,low
+spagnolo|barbara,Barbara Spagnolo,0,0,0,1,1,1,low
+mandal|barnik,Barnik Mandal,0,0,1,0,1,1,low
+boshuizen|bart,Bart Boshuizen,0,0,1,0,1,1,low
+kurt|bars,Barış Kurt,0,0,1,0,1,1,low
+debruin|bas,Bas de Bruin,0,0,1,0,1,1,low
+etzold|bastian,Bastian Etzold,0,0,1,0,1,1,low
+mei|bastian,Bastian Mei,0,0,1,0,1,1,low
+bashir|beenish,Beenish Bashir,0,0,1,0,1,1,low
+qi|bei,Bei Qi,0,0,1,0,1,1,low
+zhao|beibei,Beibei Zhao,0,0,0,1,1,1,high
+johnson|ben,Ben A. Johnson,0,0,1,0,1,1,low
+xin|benhao,Benhao Xin,0,0,1,0,1,1,low
+snyder|benjamin,Benjamin E. R. Snyder,0,0,0,1,1,1,low
+paul|benjamin,Benjamin Paul,0,0,1,0,1,1,low
+thompson|benjamin,Benjamin Thompson,0,0,0,1,1,1,low
+liebchen|benno,Benno Liebchen,0,0,1,0,1,1,low
+xu|bentian,Bentian Xu,0,0,1,0,1,1,high
+mundet|bernat,Bernat Mundet,0,0,1,0,1,1,low
+gallant|betar,Betar M. Gallant,0,0,1,0,1,1,low
+mortiboy|beth,Beth Mortiboy,0,0,1,0,1,1,low
+matthews|bethany,Bethany E. Matthews,0,0,1,0,1,1,low
+tandon|bharat,Bharat Tandon,0,0,1,0,1,1,low
+parimalam|bharathy,Bharathy S. Parimalam,0,0,1,0,1,1,low
+nogrady|bianca,Bianca Nogrady,0,0,0,1,1,1,low
+hong|biao,Biao Hong,0,0,1,0,1,1,low
+sarkar|bidushi,Bidushi Sarkar,0,0,1,0,1,1,low
+bieker|p,"Bieker, P.",0,0,1,0,1,1,medium
+mallick|bikash,Bikash Chandra Mallick,0,0,1,0,1,1,low
+binchen|,Bin Chen,0,0,1,0,1,1,medium
+binkang|,Bin Kang,0,0,1,0,1,1,medium
+bintian|,Bin Tian,0,0,1,0,1,1,medium
+binwang|,Bin Wang,0,0,1,0,1,1,medium
+binxiao|,Bin Xiao,0,0,1,0,1,1,medium
+binyuan|,Bin Yuan,0,0,1,0,1,1,medium
+pan|binbin,Binbin Pan,0,0,1,0,1,1,high
+yang|bingbing,Bingbing Yang,0,0,0,1,1,1,high
+sun|binhan,Binhan Sun,0,0,0,1,1,1,high
+su|bizhe,Bizhe Su,0,0,1,0,1,1,high
+shaffer|blake,Blake Shaffer,0,0,0,1,1,1,low
+chen|bo,Bo Chen,0,0,1,0,1,1,high
+tang|bo,Bo Tang,0,0,1,0,1,1,high
+wen|bo,Bo Wen&,0,0,1,0,1,1,low
+yang|bo,Bo Yang,0,0,1,0,1,1,high
+zhao|bohang,Bo-Hang Zhao,0,0,0,1,1,1,high
+ju|bobae,Bobae Ju,0,0,1,0,1,1,low
+huang|bolong,Bolong Huang,0,0,1,0,1,1,high
+li|boran,Boran Li,0,0,1,0,1,1,high
+lee|boreum,Boreum Lee,0,0,0,1,1,1,high
+wu|bowen,Bowen Wu,0,0,1,0,1,1,high
+bowman|j,"Bowman, J.M.",0,0,1,0,1,1,medium
+min|boya,Boya Min,0,0,1,0,1,1,low
+rogers|bradley,Bradley A. Rogers,0,0,0,1,1,1,low
+chmelka|bradley,Bradley F. Chmelka,0,0,1,0,1,1,low
+russellwebster|bradley,Bradley Russell-Webster,0,0,1,0,1,1,low
+chyi|brandon,Brandon Chyi,0,0,1,0,1,1,low
+korgel|brian,Brian A. Korgel,0,0,1,0,1,1,low
+benicewicz|brian,Brian C. Benicewicz,0,0,1,0,1,1,low
+diamond|brian,Brian Diamond,0,0,1,0,1,1,low
+gilles|bruno,Bruno Gilles,0,0,1,0,1,1,low
+dealmeida|bruno,Bruno Simões de Almeida,0,0,1,0,1,1,low
+pivovar|bryan,Bryan Pivovar,0,0,1,0,1,1,low
+goldsmith|bryan,Bryan R. Goldsmith,0,0,1,0,1,1,low
+tang|bryan,Bryan Y. Tang,0,0,0,1,1,1,high
+bui|n,"Bui, N.T.",0,0,1,0,1,1,medium
+ulgut|burak,Burak Ülgüt,0,0,1,0,1,1,low
+ko|byung,Byung Hee Ko,0,0,1,0,1,1,low
+collier|c,C. Patrick Collier,0,0,1,0,1,1,medium
+jin|cai,Cai Jin,0,0,1,0,1,1,low
+li|caiju,Caiju Li,0,0,1,0,1,1,high
+chen|cailing,Cailing Chen,0,0,1,0,1,1,high
+haynes|cally,Cally J. E. Haynes,0,0,0,1,1,1,low
+cabezas|camila,Camila A. Saez Cabezas,0,0,1,0,1,1,low
+usubelli|camille,Camille Usubelli,0,0,1,0,1,1,low
+he|can,Can He,0,0,1,0,1,1,high
+lei|can,Can Lei,0,0,1,0,1,1,low
+dinh|cao,Cao Thang Dinh,0,0,1,0,1,1,low
+dinh|caothang,Cao-Thang Dinh,0,0,1,0,1,1,low
+diao|caozheng,Caozheng Diao,0,0,1,0,1,1,low
+caprioglio|p,"Caprioglio, P.",0,0,1,0,1,1,medium
+marini|carlo,Carlo Marini,0,0,1,0,1,1,low
+carbonell|carlos,Carlos Carbonell,0,0,1,0,1,1,low
+rodellar|carlos,Carlos G. Rodellar,0,0,0,1,1,1,low
+mejia|carlos,Carlos Mejia,0,0,1,0,1,1,low
+klose|carolin,Carolin Klose,0,0,1,0,1,1,low
+carpenter|w,"Carpenter, W.B.",0,0,1,0,1,1,medium
+arnold|carrie,Carrie Arnold,0,0,0,1,1,1,low
+vannisselroy|cathelijn,Cathelijn van Nisselroy,0,0,1,0,1,1,low
+price|celsey,Celsey Price,0,0,1,0,1,1,low
+yang|chaeyeon,Chaeyeon Yang,0,0,1,0,1,1,high
+he|chang,Chang He,0,0,1,0,1,1,high
+im|changbin,Changbin Im,0,0,1,0,1,1,low
+ke|changchun,Changchun Ke▽,0,0,1,0,1,1,low
+shi|changmin,Changmin Shi,0,0,1,0,1,1,low
+wang|changping,Changping Wang,0,0,1,0,1,1,high
+chen|changshun,Changshun Chen,0,0,0,1,1,1,high
+kim|chanyeon,Chanyeon Kim,0,0,0,1,1,1,high
+liu|chao,Chao Liu,0,0,1,0,1,1,high
+shen|chao,Chao Shen,0,0,1,0,1,1,high
+sun|chao,Chao Sun,0,0,1,0,1,1,high
+yan|chao,Chao Yan,0,0,1,0,1,1,low
+yang|chao,Chao Yang,0,0,1,0,1,1,high
+ye|chao,Chao Ye,0,0,1,0,1,1,high
+lan|chaofei,Chaofei Lan,0,0,1,0,1,1,low
+liu|chaofeng,Chaofeng Liu,0,0,1,0,1,1,high
+li|chaojiang,Chaojiang Li,0,0,1,0,1,1,high
+li|chaoran,Chaoran Li,0,0,1,0,1,1,high
+goodall|charles,Charles A. I. Goodall,0,0,1,0,1,1,low
+musgrave|charles,Charles B. Musgrave,0,0,1,0,1,1,low
+iii|charles,Charles B. Musgrave III,0,0,1,0,1,1,low
+creissen|charles,Charles E. Creissen,0,0,1,0,1,1,low
+diesendruck|charles,Charles E. Diesendruck,0,0,1,0,1,1,low
+radford|chase,Chase L. Radford,0,0,1,0,1,1,low
+chemburkar|a,"Chemburkar, A.",0,0,1,0,1,1,medium
+feng|chen,Chen Feng,0,0,1,0,1,1,high
+ling|chen,Chen Ling,0,0,1,0,1,1,low
+chen|j,"Chen, J.",0,0,1,0,1,1,high
+chen|l,"Chen, L.",0,0,1,0,1,1,high
+chen|y,"Chen, Y.",0,0,1,0,1,1,high
+yu|chenchen,Chenchen Yu,0,0,1,0,1,1,high
+zhang|cheng,Cheng Zhang,0,0,1,0,1,1,high
+zhu|cheng,Cheng Zhu,0,0,1,0,1,1,high
+hou|chenghung,Cheng-Hung Hou,0,0,1,0,1,1,low
+sun|chengjun,Cheng-Jun Sun,0,0,1,0,1,1,high
+xiao|chengcan,Chengcan Xiao,0,0,1,0,1,1,high
+cai|chengcheng,Chengcheng Cai,0,0,1,0,1,1,high
+fang|chengcheng,Chengcheng Fang,0,0,0,1,1,1,low
+yang|chengdong,Chengdong Yang,0,0,1,0,1,1,high
+sun|chenghua,Chenghua Sun,0,0,1,0,1,1,high
+lu|chengjie,Chengjie Lu,0,0,1,0,1,1,high
+he|chengliang,Chengliang He,0,0,0,1,1,1,high
+wei|chengpeng,Chengpeng Wei,0,0,1,0,1,1,high
+yang|chengsheng,Chengsheng Yang,0,0,1,0,1,1,high
+zhao|chengyan,Chengyan Zhao,0,0,1,0,1,1,high
+xu|chengyang,Chengyang Xu,0,0,1,0,1,1,high
+yu|chengyi,Chengyi Yu,0,0,1,0,1,1,high
+hu|chengzhi,Chengzhi Hu,0,0,1,0,1,1,high
+gan|chenjie,Chenjie Gan,0,0,1,0,1,1,low
+han|chenshuai,Chenshuai Han,0,0,1,0,1,1,high
+wei|chenxi,Chenxi Wei,0,0,1,0,1,1,high
+wei|chenyang,Chenyang Wei,0,0,1,0,1,1,high
+su|cherngyuh,Cherng-Yuh Su,0,0,1,0,1,1,high
+chen|chi,Chi Chen,0,0,1,0,1,1,high
+jiao|chi,Chi Jiao,0,0,1,0,1,1,low
+chen|chiliang,Chi-Liang Chen,0,0,1,0,1,1,high
+chao|chiahung,Chia-Hung Chao,0,0,1,0,1,1,low
+chen|chiente,Chien-Te Chen,0,0,1,0,1,1,high
+chuu|chihpiao,Chih-Piao Chuu,0,0,1,0,1,1,low
+chu|chiheng,Chiheng Chu,0,0,1,0,1,1,low
+wang|chinwei,Chin-Wei Wang,0,0,1,0,1,1,high
+arata|chisato,Chisato Arata,0,0,1,0,1,1,low
+zhou|chongjian,Chongjian Zhou,0,0,0,1,1,1,high
+wang|chongmin,Chongmin Wang,0,0,1,0,1,1,high
+zhu|chongzhi,Chongzhi Zhu,0,0,1,0,1,1,high
+korner|chris,Chris Körner,0,0,1,0,1,1,low
+sturm|chris,Chris Sturm,0,0,1,0,1,1,low
+beauger|christian,Christian Beauger,0,0,1,0,1,1,low
+geipel|christian,Christian Geipel,0,0,1,0,1,1,low
+pichler|christian,Christian M. Pichler,0,0,1,0,1,1,low
+clausen|christian,Christian Møgelberg Clausen,0,0,1,0,1,1,low
+schary|christian,Christian Schary,0,0,1,0,1,1,low
+walter|christian,Christian Walter,0,0,1,0,1,1,low
+roth|christina,Christina Roth,0,0,1,0,1,1,low
+trautmann|christina,Christina Trautmann,0,0,1,0,1,1,low
+gabardo|christine,Christine M. Gabardo,0,0,1,0,1,1,low
+spiegel|christoph,Christoph A. Spiegel,0,0,0,1,1,1,low
+csoklich|christoph,Christoph Csoklich,0,0,0,1,1,1,low
+griesser|christoph,Christoph Griesser,0,0,1,0,1,1,low
+gruber|christoph,Christoph Gruber,0,0,1,0,1,1,low
+rau|christoph,Christoph Rau,0,0,1,0,1,1,low
+schlueter|christoph,Christoph Schlueter,0,0,1,0,1,1,low
+ballif|christophe,Christophe Ballif,0,0,0,1,1,1,low
+legein|christophe,Christophe Legein,0,0,1,0,1,1,low
+lethien|christophe,Christophe Lethien,0,0,1,0,1,1,low
+cadigan|christopher,Christopher A. Cadigan,0,0,1,0,1,1,low
+blackman|christopher,Christopher Blackman,0,0,1,0,1,1,low
+tully|christopher,Christopher G. Tully,0,0,1,0,1,1,low
+hendon|christopher,Christopher H. Hendon,0,0,1,0,1,1,low
+johnson|christopher,Christopher Johnson,0,0,1,0,1,1,low
+orourke|christopher,Christopher O’Rourke,0,0,1,0,1,1,low
+kley|christopher,Christopher S. Kley,0,0,1,0,1,1,low
+bielawski|christopher,Christopher W. Bielawski,0,0,1,0,1,1,low
+georgiadis|christos,Christos Georgiadis,0,0,1,0,1,1,low
+haynes|christy,Christy L. Haynes18,0,0,1,0,1,1,low
+gong|chu,Chu Gong,0,0,1,0,1,1,low
+liu|chuangwei,Chuangwei Liu,0,0,1,0,1,1,high
+bae|chulsung,Chulsung Bae,0,0,1,0,1,1,low
+ye|chumei,Chumei Ye,0,0,1,0,1,1,high
+tang|chun,Chun Wai Tang,0,0,1,0,1,1,high
+ong|chun,Chun Yee Aaron Ong,0,0,1,0,1,1,low
+lee|chun,Chun- Sing Lee,0,0,1,0,1,1,high
+fu|chunchieh,Chun-Chieh Fu,0,0,1,0,1,1,low
+chang|chungchueh,Chung-Chueh Chang,0,0,1,0,1,1,low
+dong|chungli,Chung-Li Dong,0,0,1,0,1,1,high
+yang|chunlei,Chunlei Yang,0,0,1,0,1,1,high
+ye|chunmiao,Chunmiao Ye,0,0,1,0,1,1,high
+lu|chunming,Chunming Lu,0,0,1,0,1,1,high
+sun|chunsheng,Chunsheng Sun,0,0,1,0,1,1,high
+liu|chunxiao,Chunxiao Liu,0,0,1,0,1,1,high
+zhao|chunxiao,Chunxiao Zhao,0,0,1,0,1,1,high
+zhang|chunyan,Chunyan Zhang,0,0,1,0,1,1,high
+cui|chunyu,Chunyu Cui,0,0,1,0,1,1,low
+zheng|chunyue,Chunyue Joey Zheng,0,0,1,0,1,1,high
+li|chunzhong,Chunzhong Li,0,0,1,0,1,1,high
+ayalaorozco|ciceron,Ciceron Ayala-Orozco,0,0,0,1,1,1,low
+tseng|cindy,Cindy Tseng,0,0,1,0,1,1,low
+sanchezperez|clara,Clara Sanchez-Perez,0,0,1,0,1,1,low
+cazorla|claudio,Claudio Cazorla,0,0,1,0,1,1,low
+morais|claudia,Cláudia Morais,0,0,1,0,1,1,low
+atlan|clement,Clément Atlan,0,0,0,1,1,1,low
+ritt|cody,Cody L. Ritt,0,0,1,0,1,1,low
+parkyn|colin,Colin T. E. Parkyn,0,0,1,0,1,1,low
+colonramos|d,"Colon-Ramos, D.",0,0,1,0,1,1,medium
+|communi,Communi… On the limitations in assessing stability of oxygen evolution catalysts using… Evidence of Mars-Van- Krevelen Mechanism in the… Apr 8,0,0,1,0,1,1,low
+liu|cong,Cong Liu,0,0,1,0,1,1,high
+xi|cong,Cong Xi,0,0,1,0,1,1,low
+xu|conghui,Cong-Hui Xu,0,0,1,0,1,1,high
+gao|congjie,Congjie Gao,0,0,1,0,1,1,high
+ye|congwang,Congwang Ye,0,0,1,0,1,1,high
+mcclellan|connor,Connor J. McClellan,0,0,1,0,1,1,low
+vayenas|constantinos,Constantinos G. Vayenas,0,0,1,0,1,1,low
+moularas|constantinos,Constantinos Moularas,0,0,1,0,1,1,low
+efaw|corey,Corey M. Efaw,0,0,0,1,1,1,low
+staller|corey,Corey M. Staller,0,0,1,0,1,1,low
+bouillet|corinne,Corinne Bouillet,0,0,1,0,1,1,low
+pernia|cristina,Cristina Lopez Pernia,0,0,1,0,1,1,low
+jegu|cristinaalexandra,Cristina-Alexandra Jegu,0,0,1,0,1,1,low
+li|cuiyan,Cuiyan Li,0,0,1,0,1,1,high
+dong|cunku,Cun-Ku Dong,0,0,1,0,1,1,high
+fujimoto|cy,Cy Fujimoto,0,0,1,0,1,1,low
+jenks|cynthia,Cynthia J. Jenks,0,0,1,0,1,1,low
+kiaku|cyrille,Cyrille Kiaku,0,0,1,0,1,1,low
+kim|da,Da Hye Kim,0,0,1,0,1,1,high
+li|dawei,Da-Wei Li,0,0,1,0,1,1,high
+seo|daegyo,Dae-Gyo Seo,0,0,1,0,1,1,low
+wang|daiwei,Daiwei Wang,0,0,0,1,1,1,high
+tao|daiwen,Daiwen Tao,0,0,1,0,1,1,low
+goonetilleke|damian,Damian Goonetilleke,0,0,1,0,1,1,low
+alloyeau|damien,Damien Alloyeau,0,0,1,0,1,1,low
+bizzotto|dan,Dan Bizzotto,0,0,1,0,1,1,low
+sorescu|dan,Dan C. Sorescu,0,0,1,0,1,1,low
+brett|dan,Dan J. L. Brett,0,0,1,0,1,1,low
+steingart|daniel,Daniel A. Steingart78,0,0,1,0,1,1,low
+azmoodeh|daniel,Daniel Azmoodeh,0,0,1,0,1,1,low
+eascaleralopez|daniel,Daniel Eascalera-López,0,0,1,0,1,1,low
+he|daniel,Daniel He,0,0,1,0,1,1,high
+slotcavage|daniel,Daniel J. Slotcavage,0,0,1,0,1,1,low
+klose|daniel,Daniel Klose,0,0,1,0,1,1,low
+gottlob|daniel,Daniel M. Gottlob,0,0,1,0,1,1,low
+loh|daniel,Daniel M. Loh,0,0,1,0,1,1,low
+meier|daniel,Daniel M. Meier,0,0,1,0,1,1,low
+erdosy|daniel,Daniel P. Erdosy,0,0,0,1,1,1,low
+pert|daniel,Daniel Pert,0,0,1,0,1,1,low
+gamelin|daniel,Daniel R. Gamelin,0,0,1,0,1,1,low
+winkler|daniel,Daniel Winkler,0,0,1,0,1,1,low
+hamann|danielle,Danielle M. Hamann,0,0,1,0,1,1,low
+zhu|danyi,Danyi Zhu,0,0,1,0,1,1,high
+zhou|daojin,Daojin Zhou,0,0,1,0,1,1,high
+guan|daqin,Daqin Guan,0,0,1,0,1,1,low
+torodii|daria,Daria Torodii,0,0,1,0,1,1,low
+schlom|darrell,Darrell G. Schlom,0,0,1,0,1,1,low
+poole|darren,Darren L. Poole,0,0,1,0,1,1,low
+wickramaratne|darshana,Darshana Wickramaratne,0,0,1,0,1,1,low
+song|datong,Datong Song,0,0,1,0,1,1,low
+muller|david,David A. Muller,0,0,1,0,1,1,low
+adam|david,David Adam,0,0,0,1,1,1,low
+mitzi|david,David B. Mitzi,0,0,1,0,1,1,low
+grills|david,David C. Grills,0,0,1,0,1,1,low
+milan|david,David C. Milan,0,0,1,0,1,1,low
+degerman|david,David Degerman,0,0,1,0,1,1,low
+marcano|david,David E. Salazar Marcano,0,0,1,0,1,1,low
+franzen|david,David Franzen,0,0,1,0,1,1,low
+dvorak|david,David J. Dvorak,0,0,1,0,1,1,low
+fairhurst|david,David J. Fairhurst,0,0,1,0,1,1,low
+jacobson|david,David L. Jacobson,0,0,1,0,1,1,low
+bartels|david,David M. Bartels,0,0,1,0,1,1,low
+larson|david,David M. Larson,0,0,1,0,1,1,low
+mclaughlin|david,David McLaughlin,0,0,1,0,1,1,low
+scanlon|david,David O. Scanlon,0,0,1,0,1,1,low
+wilkinson|david,David P. Wilkinson,0,0,1,0,1,1,low
+pesquera|david,David Pesquera,0,0,1,0,1,1,low
+wang|dawei,Dawei Wang,0,0,1,0,1,1,high
+xi|dawei,Dawei Xi,0,0,0,1,1,1,low
+jiang|deen,De-en Jiang,0,0,1,0,1,1,high
+volcanjk|dea,Dea Fackovic Volcanjk,0,0,1,0,1,1,low
+cvetko|dean,Dean Cvetko,0,0,1,0,1,1,low
+chatterjee|debanjali,Debanjali Chatterjee,0,0,1,0,1,1,low
+myers|deborah,Deborah J. Myers,0,0,1,0,1,1,low
+jones|deborah,Deborah Jones,0,0,1,0,1,1,low
+rolison|debra,Debra R. Rolison23,0,0,1,0,1,1,low
+gupta|deepak,Deepak Gupta,0,0,1,0,1,1,low
+ding|defang,Defang Ding,0,0,1,0,1,1,high
+antipin|denis,Denis Antipin,0,0,1,0,1,1,low
+usvyat|denis,Denis Usvyat,0,0,1,0,1,1,low
+yu|denis,Denis Y. W. Yu,0,0,1,0,1,1,high
+roberts|dennice,Dennice M. Roberts,0,0,1,0,1,1,low
+liu|depei,Depei Liu,0,0,1,0,1,1,high
+cao|deqing,Deqing Cao,0,0,0,1,1,1,high
+choudhury|devika,Devika Choudhury,0,0,1,0,1,1,low
+zhang|deyun,Deyun Zhang,0,0,1,0,1,1,high
+mahalu|diana,Diana Mahalu,0,0,1,0,1,1,low
+diebold|u,"Diebold, U.",0,0,1,0,1,1,medium
+schmeier|dieter,Dieter Schmeißer,0,0,1,0,1,1,low
+hoogeveen|dijon,Dijon A. Hoogeveen,0,0,1,0,1,1,low
+zagoraios|dimitrios,Dimitrios Zagoraios,0,0,1,0,1,1,low
+ye|dingding,Ding-Ding Ye,0,0,1,0,1,1,high
+kuo|dingyuan,Ding-Yuan Kuo,0,0,1,0,1,1,low
+deng|dingfei,Dingfei Deng,0,0,1,0,1,1,high
+dinh|c,"Dinh, C.-T.",0,0,1,0,1,1,medium
+aegerter|dino,Dino Aegerter,0,0,1,0,1,1,low
+henkensmeierg|dirk,Dirk Henkensmeierg,0,0,1,0,1,1,low
+denende|dirk,Dirk den Ende,0,0,1,0,1,1,low
+polyansky|dmitry,Dmitry E. Polyansky,0,0,1,0,1,1,low
+serhiichuk|dmytro,Dmytro Serhiichuk,0,0,1,0,1,1,low
+moritz|dominik,Dominik C. Moritz,0,0,1,0,1,1,low
+fehn|dominik,Dominik Fehn,0,0,1,0,1,1,low
+tryk|donald,Donald A. Tryk,0,0,1,0,1,1,low
+wang|dong,Dong Wang,0,0,1,0,1,1,high
+zhou|dong,Dong Zhou,0,0,1,0,1,1,high
+huang|dongmei,Dong-Mei Huang,0,0,1,0,1,1,high
+shin|dongmyeong,Dong-Myeong Shin,0,0,1,0,1,1,low
+wang|dongqi,Dong-Qi Wang,0,0,1,0,1,1,high
+lee|donghyun,DongHyun Lee,0,0,1,0,1,1,high
+lin|dongcheng,Dongcheng Lin,0,0,1,0,1,1,high
+wang|dongdi,Dongdi Wang,0,0,1,0,1,1,high
+zhang|dongdong,Dongdong Zhang,0,0,0,1,1,1,high
+li|dongfeng,Dongfeng Li,0,0,1,0,1,1,high
+eum|donggun,Donggun Eum,0,0,0,1,1,1,low
+zhang|donghui,Donghui Zhang,0,0,1,0,1,1,high
+chen|dongjiang,Dongjiang Chen,0,0,1,0,1,1,high
+kim|dongjin,Dongjin Kim,0,0,1,0,1,1,high
+roh|dongkyu,Dongkyu Roh,0,0,1,0,1,1,low
+ren|dongsheng,Dongsheng Ren,0,0,1,0,1,1,high
+xia|dongsheng,Dongsheng Xia,0,0,1,0,1,1,low
+chen|dongxiao,Dongxiao Chen,0,0,0,1,1,1,high
+sunwaterhouse|dongxiao,Dongxiao Sun-Waterhouse,0,0,1,0,1,1,low
+yu|dongxu,Dongxu Yu,0,0,1,0,1,1,high
+lyu|dongxun,Dongxun Lyu,0,0,0,1,1,1,low
+wu|dongzheng,Dongzheng Wu,0,0,1,0,1,1,high
+barry|donnchadh,Donnchadh Barry,0,0,1,0,1,1,low
+crevel|dorian,Dorian Crevel,0,0,1,0,1,1,low
+dorn|a,"Dorn, A.",0,0,1,0,1,1,medium
+ravnsbk|dorthe,Dorthe Bomholdt Ravnsbæk,0,0,1,0,1,1,low
+macfarlane|douglas,Douglas R. MacFarlane,0,0,1,0,1,1,low
+bonthuis|douwe,Douwe Jan Bonthuis,0,0,1,0,1,1,low
+kim|dowon,Dowon Kim,0,0,1,0,1,1,high
+stoian|dragos,Dragos Constantin Stoian,0,0,1,0,1,1,low
+lin|dun,Dun Lin,0,0,1,0,1,1,high
+howe|duncan,Duncan J. Howe,0,0,1,0,1,1,low
+song|duo,Duo Song,0,0,1,0,1,1,low
+zhang|duo,Duo Zhang,0,0,1,0,1,1,high
+dzirasa|k,"Dzirasa, K.",0,0,1,0,1,1,medium
+gowd|e,E. Bhoje Gowd,0,0,1,0,1,1,medium
+dickinson|e,E. J. F. Dickinson,0,0,1,0,1,1,medium
+eckstein|s,"Eckstein, S.",0,0,1,0,1,1,medium
+sanchezdiez|eduardo,Eduardo Sanchez-Diez,0,0,1,0,1,1,low
+lundgren|edvin,Edvin Lundgren,0,0,1,0,1,1,low
+maginn|edward,Edward J. Maginn,0,0,1,0,1,1,low
+mercado|edward,Edward Mercado,0,0,1,0,1,1,low
+elsawy|ehab,Ehab N. El Sawy,0,0,1,0,1,1,low
+yu|eileen,Eileen H. Yu,0,0,1,0,1,1,high
+abraham|eldho,Eldho Abraham,0,0,1,0,1,1,low
+gillette|eleanor,Eleanor I. Gillette,0,0,1,0,1,1,low
+magnano|elena,Elena Magnano,0,0,1,0,1,1,low
+marelli|elena,Elena Marelli,0,0,1,0,1,1,low
+savinova|elena,Elena R. Savinova,0,0,1,0,1,1,low
+baltic|eli,Eli Baltic,0,0,1,0,1,1,low
+miller|elisa,Elisa M. Miller,0,0,1,0,1,1,low
+fisher|elizabeth,Elizabeth A. Fisher,0,0,1,0,1,1,low
+adams|ellen,Ellen M Adams,0,0,1,0,1,1,low
+keulen|ellis,Ellis Keulen,0,0,1,0,1,1,low
+cluff|eloise,Eloise Cluff,0,0,1,0,1,1,low
+kjr|emil,Emil T. S. Kjær,0,0,1,0,1,1,low
+fabbri|emiliana,Emiliana Fabbri,0,0,1,0,1,1,low
+cofell|emiliana,Emiliana R. Cofell,0,0,1,0,1,1,low
+ma|emily,Emily Ma,0,0,1,0,1,1,high
+dewaltkerian|emma,Emma L. DeWalt-Kerian,0,0,1,0,1,1,low
+wilson|emma,Emma M. Wilson,0,0,1,0,1,1,low
+tetteh|emmanuel,Emmanuel Batsa Tetteh,0,0,1,0,1,1,low
+lambert|emmanuelle,Emmanuelle Lambert,0,0,1,0,1,1,low
+montes|enrique,Enrique Montes,0,0,1,0,1,1,low
+griffin|eoin,Eoin Griffin,0,0,1,0,1,1,low
+guo|erjia,Er-Jia Guo,0,0,1,0,1,1,high
+piechota|eric,Eric J. Piechota,0,0,0,1,1,1,low
+cal|eric,Eric M. Cal,0,0,1,0,1,1,low
+pop|eric,Eric Pop,0,0,1,0,1,1,low
+siemes|eric,Eric Siemes,0,0,1,0,1,1,low
+liu|erica,Erica Liu,0,0,1,0,1,1,high
+brok|erik,Erik Brok,0,0,1,0,1,1,low
+grape|erik,Erik Svensson Grape,0,0,1,0,1,1,low
+service|erin,Erin Service,0,0,1,0,1,1,low
+saraci|erisa,Erisa Saraçi,0,0,1,0,1,1,low
+kemppainen|erno,Erno Kemppainen,0,0,1,0,1,1,low
+kurmaev|ernst,Ernst Z. Kurmaev,0,0,1,0,1,1,low
+paineau|erwan,Erwan Paineau,0,0,1,0,1,1,low
+heid|esther,Esther Heid,0,0,1,0,1,1,low
+sandru|eugenia,Eugenia M. Sandru,0,0,1,0,1,1,low
+kim|eunjeong,Eunjeong Kim,0,0,1,0,1,1,high
+oh|euntaek,Euntaek Oh,0,0,1,0,1,1,low
+nichols|eva,Eva M. Nichols,0,0,1,0,1,1,low
+wegener|evan,Evan C. Wegener,0,0,1,0,1,1,low
+claudel|fabien,Fabien Claudel,0,0,1,0,1,1,low
+delima|fabio,Fabio Henrique Barros de Lima,0,0,1,0,1,1,low
+sterpone|fabio,Fabio Sterpone,0,0,1,0,1,1,low
+mathieu|fabrice,Fabrice Mathieu,0,0,1,0,1,1,low
+micoud|fabrice,Fabrice Micoud,0,0,1,0,1,1,low
+foglia|fabrizia,Fabrizia Foglia,0,0,0,1,1,1,low
+chen|fadong,Fadong Chen,0,0,0,1,1,1,high
+khaliq|faiqa,Faiqa Khaliq,0,0,1,0,1,1,low
+li|faming,Faming Li,0,0,1,0,1,1,high
+fang|fan,Fan Fang,0,0,1,0,1,1,low
+li|fan,Fan Li,0,0,1,0,1,1,high
+liu|fan,Fan Liu,0,0,0,1,1,1,high
+yang|fan,Fan Yang,0,0,1,0,1,1,high
+ning|fandi,Fandi Ning,0,0,1,0,1,1,low
+chen|fanfan,Fanfan Chen,0,0,1,0,1,1,high
+liu|fang,Fang Liu,0,0,0,1,1,1,high
+zhao|fangjia,Fangjia Zhao,0,0,1,0,1,1,high
+meng|fanteng,Fanteng Meng,0,0,0,1,1,1,low
+xi|fanxing,Fanxing Xi,0,0,1,0,1,1,low
+meng|fanying,Fanying Meng,0,0,1,0,1,1,low
+maleki|farahnaz,Farahnaz Maleki,0,0,1,0,1,1,low
+safaei|farshad,Farshad Ramezan Pour Safaei,0,0,1,0,1,1,low
+wang|faxing,Faxing Wang,0,0,1,0,1,1,high
+bondino|federica,Federica Bondino,0,0,1,0,1,1,low
+dattila|federico,Federico Dattila,0,0,1,0,1,1,low
+jelezko|fedor,Fedor Jelezko,0,0,1,0,1,1,low
+huang|fei,Fei Huang,0,0,1,0,1,1,high
+miao|fei,Fei Miao,0,0,1,0,1,1,low
+tang|fei,Fei Tang,0,0,1,0,1,1,high
+xiao|fei,Fei Xiao,0,0,0,1,1,1,high
+xu|fei,Fei Xu,0,0,1,0,1,1,high
+yang|fei,Fei Yang,0,0,1,0,1,1,high
+zhao|fei,Fei Zhao,0,0,1,0,1,1,high
+gao|feiyue,Fei-Yue Gao,0,0,0,1,1,1,high
+zhang|feifei,FeiFei Zhang,0,0,1,0,1,1,high
+song|feihong,Feihong Song,0,0,1,0,1,1,low
+wang|feiran,Feiran Wang,0,0,1,0,1,1,high
+dezwart|felix,Felix J. de Zwart,0,0,1,0,1,1,low
+kramer|felix,Felix Krämer,0,0,1,0,1,1,low
+pfeiffer|felix,Felix Pfeiffer,0,0,1,0,1,1,low
+haase|felix,Felix T. Haase,0,0,0,1,1,1,low
+zheng|fenghua,Fenghua Zheng,0,0,1,0,1,1,high
+jiang|fengjing,Fengjing Jiang,0,0,1,0,1,1,high
+luo|fengming,Fengming Luo,0,0,1,0,1,1,high
+zhang|fengru,Fengru Zhang,0,0,1,0,1,1,high
+xu|fengrui,Fengrui Xu,0,0,1,0,1,1,high
+fan|fengtao,Fengtao Fan,0,0,1,0,1,1,low
+zhang|fengxiang,Fengxiang Zhang,0,0,1,0,1,1,high
+urias|fernando,Fernando Urias,0,0,1,0,1,1,low
+cavalca|filippo,Filippo Cavalca,0,0,1,0,1,1,low
+graham|flora,Flora Graham,0,0,0,1,1,1,low
+vandenberghe|florent,Florent Vandenberghe,0,0,1,0,1,1,low
+wirkert|florian,Florian Josef Wirkert,0,0,1,0,1,1,low
+laskowski|forrest,Forrest A. L. Laskowski,0,0,1,0,1,1,low
+greenwell|francesca,Francesca Greenwell,0,0,1,0,1,1,low
+benedetti|francesco,Francesco M. Benedetti,0,0,1,0,1,1,low
+franchini|c,"Franchini, C.",0,0,1,0,1,1,medium
+disalvo|francis,Francis J. DiSalvo,0,0,1,0,1,1,low
+sarabia|francisco,Francisco J. Sarabia,0,0,1,0,1,1,low
+ruizzepeda|francisco,Francisco Ruiz-Zepeda,0,0,1,0,1,1,low
+fayon|franck,Franck Fayon,0,0,1,0,1,1,low
+beauchaud|francois,Francois Beauchaud,0,0,1,0,1,1,low
+peeters|francois,Francois. M. Peeters,0,0,1,0,1,1,low
+fauth|francois,François Fauth,0,0,1,0,1,1,low
+breher|frank,Frank Breher,0,0,1,0,1,1,low
+osterloh|frank,Frank E. Osterloh,0,0,1,0,1,1,low
+geiger|franz,Franz M. Geiger,0,0,1,0,1,1,low
+schmidt|franz,Franz Schmidt,0,0,1,0,1,1,low
+parlane|fraser,Fraser G. L. Parlane,0,0,1,0,1,1,low
+kracke|frauke,Frauke Kracke,0,0,1,0,1,1,low
+stergaard|frederik,Frederik C. Østergaard,0,0,1,0,1,1,low
+hage|fredrik,Fredrik S. Hage,0,0,0,1,1,1,low
+hrabowski|freeman,Freeman A. Hrabowski,0,0,0,1,1,1,low
+foudaonana|frederic,Frédéric Fouda-Onana,0,0,1,0,1,1,low
+murphy|frederic,Frédéric Murphy,0,0,1,0,1,1,low
+seland|frode,Frode Seland,0,0,1,0,1,1,low
+li|fuzhi,Fu-Zhi Li,0,0,1,0,1,1,high
+qi|fulai,Fulai Qi,0,0,1,0,1,1,low
+yang|fulin,Fulin Yang,0,0,1,0,1,1,high
+dogan|fulya,Fulya Dogan,0,0,1,0,1,1,low
+hayashi|fumitaka,Fumitaka Hayashi,0,0,1,0,1,1,low
+otsuka|fumito,Fumito Otsuka,0,0,1,0,1,1,low
+li|fusheng,Fusheng Li,0,0,1,0,1,1,high
+liu|fusheng,Fusheng Liu,0,0,1,0,1,1,high
+you|futian,Futian You,0,0,1,0,1,1,low
+liu|fuxi,Fuxi Liu,0,0,1,0,1,1,high
+offer|g,G. Offer,0,0,1,0,1,1,medium
+rahamim|g,G. Rahamim,0,0,1,0,1,1,medium
+phun|gabriel,Gabriel S. Phun,0,0,0,1,1,1,low
+velarde|gabriel,Gabriel Velarde,0,0,1,0,1,1,low
+bein|gabriella,Gabriella P. Bein,0,0,1,0,1,1,low
+rothenberg|gadi,Gadi Rothenberg,0,0,1,0,1,1,low
+liu|gang,Gang Liu,0,0,1,0,1,1,high
+wang|gangli,Gangli Wang,0,0,1,0,1,1,high
+chen|gao,Gao Chen,0,0,1,0,1,1,high
+cheng|gao,Gao Cheng,0,0,1,0,1,1,high
+gao|p,"Gao, P.",0,0,1,0,1,1,high
+zhu|gaohua,Gaohua Zhu,0,0,1,0,1,1,high
+cao|gaoping,Gaoping Cao,0,0,1,0,1,1,high
+garciadearquer|f,"Garcia de Arquer, F.P.",0,0,1,0,1,1,medium
+ong|gary,Gary K. Ong,0,0,1,0,1,1,low
+harlow|gary,Gary S. Harlow,0,0,1,0,1,1,low
+kamat|gaurav,Gaurav A. Kamat,0,0,1,0,1,1,low
+peta|gayathri,Gayathri Peta,0,0,1,0,1,1,low
+wen|gehua,Ge-Hua Wen,0,0,1,0,1,1,low
+geise|g,"Geise, G.M.",0,0,0,1,1,1,medium
+lau|genevieve,Genevieve P. S. Lau,0,0,1,0,1,1,low
+jiang|gengping,Gengping Jiang,0,0,1,0,1,1,high
+mcconohy|geoff,Geoff McConohy,0,0,0,1,1,1,low
+woltersdorf|georg,Georg Woltersdorf,0,0,1,0,1,1,low
+sterbinsky|george,George E. Sterbinsky,0,0,1,0,1,1,low
+alexander|george,George V. Alexander,0,0,0,1,1,1,low
+crabtree|george,George W. Crabtree,0,0,1,0,1,1,low
+algarasiller|gerardo,Gerardo Algara-Siller,0,0,1,0,1,1,low
+buntkowsky|gerd,Gerd Buntkowsky,0,0,1,0,1,1,low
+samu|gergely,Gergely Ferenc Samu,0,0,1,0,1,1,low
+schneider|gerhard,Gerhard Schneider,0,0,1,0,1,1,low
+getautis|v,"Getautis, V.",0,0,1,0,1,1,medium
+chanteux|geraldine,Géraldine Chanteux,0,0,1,0,1,1,low
+gebel|gerard,Gérard Gebel,0,0,1,0,1,1,low
+pacchioni|gianfranco,Gianfranco Pacchioni,0,0,1,0,1,1,low
+park|gibeom,Gibeom Park,0,0,1,0,1,1,high
+teobaldi|gilberto,Gilberto Teobaldi,0,0,1,0,1,1,low
+agostini|giovanni,Giovanni Agostini,0,0,1,0,1,1,low
+dacunto|giulio,Giulio D’Acunto,0,0,1,0,1,1,low
+pozzi|giulio,Giulio Pozzi,0,0,1,0,1,1,low
+abbondanza|giuseppe,Giuseppe Abbondanza,0,0,1,0,1,1,low
+kalandia|givi,Givi Kalandia,0,0,1,0,1,1,low
+gollwitzer|c,"Gollwitzer, C.",0,0,1,0,1,1,medium
+wang|gongming,Gongming Wang,0,0,1,0,1,1,high
+wang|gongwei,Gongwei Wang,0,0,1,0,1,1,high
+newton|graham,Graham N. Newton,0,0,1,0,1,1,low
+johnson|grayson,Grayson Johnson,0,0,1,0,1,1,low
+kladnik|gregor,Gregor Kladnik,0,0,1,0,1,1,low
+jerkiewicz|gregory,Gregory Jerkiewicz,0,0,0,1,1,1,low
+parsons|gregory,Gregory N. Parsons,0,0,1,0,1,1,low
+smolentsev|grigory,Grigory Smolentsev,0,0,1,0,1,1,low
+grischek|m,"Grischek, M.",0,0,1,0,1,1,medium
+greczynski|grzegorz,Grzegorz Greczynski,0,0,0,1,1,1,low
+gu|p,"Gu, P.",0,0,1,0,1,1,medium
+gao|guanyin,Guan-Yin Gao,0,0,1,0,1,1,high
+feng|guang,Guang Feng,0,0,1,0,1,1,high
+li|guang,Guang Li,0,0,1,0,1,1,high
+zhang|guang,Guang Zhang,0,0,1,0,1,1,high
+chen|guangbo,Guangbo Chen,0,0,1,0,1,1,high
+xu|guangrui,Guangrui Xu,0,0,1,0,1,1,high
+feng|guangxia,Guangxia Feng,0,0,0,1,1,1,high
+bender|guido,Guido Bender,0,0,1,0,1,1,low
+mul|guido,Guido Mul,0,0,1,0,1,1,low
+zhang|guikai,Guikai Zhang,0,0,1,0,1,1,high
+ahumada|guillermo,Guillermo Ahumada,0,0,1,0,1,1,low
+wu|guixuan,Guixuan Wu,0,0,1,0,1,1,high
+ye|guo,Guo Ye,0,0,1,0,1,1,high
+jia|guochen,Guochen Jia,0,0,1,0,1,1,low
+xu|guodong,Guodong Xu,0,0,1,0,1,1,high
+ding|guoheng,Guoheng Ding,0,0,1,0,1,1,high
+wang|guoliang,Guoliang Wang,0,0,1,0,1,1,high
+zeng|guosong,Guosong Zeng,0,0,1,0,1,1,high
+yuan|guotao,Guotao Yuan,0,0,1,0,1,1,high
+li|guoxiao,Guoxiao Li,0,0,1,0,1,1,high
+sievers|gustav,Gustav Sievers,0,0,1,0,1,1,low
+hobold|gustavo,Gustavo M. Hobold,0,0,1,0,1,1,low
+hwang|gyeong,Gyeong S. Hwang,0,0,1,0,1,1,low
+park|habin,Habin Park,0,0,1,0,1,1,high
+alonyehezkel|hadas,Hadas Alon-Yehezkel,0,0,1,0,1,1,low
+jang|haeseong,Haeseong Jang,0,0,1,0,1,1,low
+park|haesun,Haesun Park,0,0,1,0,1,1,high
+lin|hai,Hai Lin,0,0,1,0,1,1,high
+ming|hai,Hai Ming,0,0,1,0,1,1,low
+xiao|hai,Hai Xiao,0,0,1,0,1,1,high
+yuan|hai,Hai Yang Yuan,0,0,1,0,1,1,high
+wang|haixu,Hai-Xu Wang,0,0,0,1,1,1,high
+he|haibo,Haibo He,0,0,1,0,1,1,high
+wang|haifei,Haifei Wang,0,0,1,0,1,1,high
+wang|haijiang,Haijiang Wang,0,0,1,0,1,1,high
+qian|haijie,Haijie Qian,0,0,1,0,1,1,low
+guo|haikun,Haikun Guo,0,0,1,0,1,1,high
+xia|hailun,Hailun Xia,0,0,1,0,1,1,low
+zhu|haiming,Haiming Zhu,0,0,1,0,1,1,high
+wang|haining,Haining Wang,0,0,1,0,1,1,high
+zou|haiyuan,Haiyuan Zou,0,0,1,0,1,1,low
+deniz|hakan,Hakan Deniz,0,0,1,0,1,1,low
+haller|g,"Haller, G.L.",0,0,1,0,1,1,medium
+hajiyani|hamidreza,Hamidreza Hajiyani,0,0,1,0,1,1,low
+seo|han,Han Gil Seo,0,0,1,0,1,1,low
+wang|han,Han Wang,0,0,1,0,1,1,high
+han|z,"Han, Z.",0,0,1,0,1,1,high
+jiao|handong,Handong Jiao,0,0,1,0,1,1,low
+zhang|hanfei,Hanfei Zhang,0,0,1,0,1,1,high
+yin|hang,Hang Yin,0,0,1,0,1,1,low
+paik|hanjong,Hanjong Paik,0,0,1,0,1,1,low
+ding|hanlin,Hanlin Ding,0,0,1,0,1,1,high
+bae|hanmin,Hanmin Bae,0,0,1,0,1,1,low
+hoche|hannah,Hannah Höche,0,0,1,0,1,1,low
+sarodnik|hannes,Hannes Sarodnik,0,0,1,0,1,1,low
+yin|hanqing,Hanqing Yin,0,0,1,0,1,1,low
+becker|hans,Hans Becker,0,0,0,1,1,1,low
+butt|hansjurgen,Hans-Jürgen Butt,0,0,1,0,1,1,low
+wang|hansen,Hansen Wang,0,0,1,0,1,1,high
+eitouni|hany,Hany B. Eitouni,0,0,1,0,1,1,low
+zhang|hanyue,Hanyue Zhang,0,0,1,0,1,1,high
+cao|hao,Hao Cao,0,0,1,0,1,1,high
+chen|hao,Hao Chen,0,0,0,1,1,1,high
+xu|hao,Hao Guan Xu,0,0,1,0,1,1,high
+jia|hao,Hao Jia,0,0,1,0,1,1,low
+jiang|hao,Hao Jiang,0,0,1,0,1,1,high
+li|hao,Hao Li,0,0,1,0,1,1,high
+lyu|hao,Hao Lyu,0,0,1,0,1,1,low
+ma|hao,Hao Ma,0,0,1,0,1,1,high
+peng|hao,Hao Peng,0,0,1,0,1,1,high
+su|hao,Hao Su,0,0,1,0,1,1,high
+wang|hao,Hao Wang,0,0,1,0,1,1,high
+yang|hao,Hao Yang,0,0,1,0,1,1,high
+zhao|hao,Hao Zhao,0,0,1,0,1,1,high
+liu|haowei,Hao-Wei Liu,0,0,1,0,1,1,high
+dong|haobo,Haobo Dong,0,0,1,0,1,1,high
+duan|haohong,Haohong Duan,0,0,1,0,1,1,low
+wang|haonan,Haonan Wang,0,0,1,0,1,1,high
+chen|haoran,Haoran Chen,0,0,1,0,1,1,high
+tang|haoran,Haoran Tang,0,0,0,1,1,1,high
+zhou|haoshen,Haoshen Zhou,0,0,0,1,1,1,high
+gao|haowen,Haowen Gao,0,0,1,0,1,1,high
+balzer|harald,Harald Balzer,0,0,1,0,1,1,low
+tan|hark,Hark Hoe Tan,0,0,1,0,1,1,low
+atwater|harry,Harry A. Atwater,0,0,1,0,1,1,low
+nakajima|haruna,Haruna Nakajima,0,0,1,0,1,1,low
+zhu|he,He Zhu,0,0,1,0,1,1,high
+heck|b,"Heck, B.",0,0,1,0,1,1,medium
+wang|hefeng,Hefeng Wang,0,0,1,0,1,1,high
+frei|heinz,Heinz Frei,0,0,0,1,1,1,low
+helmer|d,"Helmer, D.",0,0,1,0,1,1,medium
+liu|heming,Heming Liu,0,0,1,0,1,1,high
+hempel|h,"Hempel, H.",0,0,1,0,1,1,medium
+swart|hendrik,Hendrik Swart,0,0,1,0,1,1,low
+jiang|heng,Heng Jiang,0,0,1,0,1,1,high
+xu|henghui,Henghui Xu,0,0,1,0,1,1,high
+shen|hengyuan,Hengyuan Shen,0,0,1,0,1,1,high
+schmies|henrike,Henrike Schmies,0,0,1,0,1,1,low
+ashbaugh|henry,Henry S. Ashbaugh,0,0,1,0,1,1,low
+xie|heping,Heping Xie,0,0,0,1,1,1,high
+schreuders|herman,Herman Schreuders,0,0,1,0,1,1,low
+ha|heung,Heung Yong Ha,0,0,1,0,1,1,low
+vazquez|hector,Héctor Vázquez,0,0,1,0,1,1,low
+ikeno|hidekazu,Hidekazu Ikeno,0,0,1,0,1,1,low
+tanaka|hideki,Hideki Tanaka,0,0,1,0,1,1,low
+murata|hidenobu,Hidenobu Murata,0,0,1,0,1,1,low
+kuroki|hidenori,Hidenori Kuroki,0,0,1,0,1,1,low
+imai|hideto,Hideto Imai,0,0,1,0,1,1,low
+sasmal|himadri,Himadri Sekhar Sasmal,0,0,1,0,1,1,low
+hinds|b,"Hinds, B.J.",0,0,0,1,1,1,medium
+hintermeier|p,"Hintermeier, P.H.",0,0,1,0,1,1,medium
+tajiri|hiroo,Hiroo Tajiri,0,0,1,0,1,1,low
+nishiyama|hiroshi,Hiroshi Nishiyama,0,0,0,1,1,1,low
+kobayashi|hisayoshi,Hisayoshi Kobayashi,0,0,1,0,1,1,low
+lee|hojeong,Hojeong Lee,0,0,1,0,1,1,high
+barth|holger,Holger Barth,0,0,1,0,1,1,low
+muller|holger,Holger Müller,0,0,1,0,1,1,low
+hollas|a,"Hollas, A.",0,0,1,0,1,1,medium
+liu|hong,Hong Liu,0,0,1,0,1,1,high
+nong|hong,Hong Nhan Nong,0,0,1,0,1,1,low
+xu|hong,Hong Xu,0,0,1,0,1,1,high
+zou|hong,Hong Yan Zou,0,0,1,0,1,1,low
+lin|hongji,Hong-Ji Lin,0,0,1,0,1,1,high
+peng|hongjie,Hong-Jie Peng,0,0,1,0,1,1,high
+zang|hongying,Hong-Ying Zang,0,0,1,0,1,1,low
+li|hongbao,Hongbao Li,0,0,1,0,1,1,high
+xu|hongbin,Hongbin Xu,0,0,1,0,1,1,high
+zhao|hongbo,Hongbo Zhao,0,0,0,1,1,1,high
+wang|hongcai,Hongcai Wang,0,0,1,0,1,1,high
+li|hongchao,Hongchao Li,0,0,1,0,1,1,high
+du|hongchu,Hongchu Du,0,0,1,0,1,1,high
+liu|hongfang,Hongfang Liu,0,0,1,0,1,1,high
+gao|hongfei,Hongfei Gao,0,0,1,0,1,1,high
+pan|hongge,Hongge Pan,0,0,1,0,1,1,high
+liu|honghao,Honghao Liu,0,0,1,0,1,1,high
+zhang|hongjun,Hongjun Zhang,0,0,1,0,1,1,high
+zhang|honglei,Honglei Zhang,0,0,1,0,1,1,high
+yan|hongping,Hongping Yan,0,0,1,0,1,1,low
+yan|hongwei,Hongwei Yan,0,0,1,0,1,1,low
+huang|hongwen,Hongwen Huang,0,0,1,0,1,1,high
+hao|hongxia,Hongxia Hao,0,0,1,0,1,1,low
+he|hongzhen,Hongzhen He,0,0,1,0,1,1,high
+zheng|hongzhi,Hongzhi Zheng,0,0,1,0,1,1,high
+you|hoydoo,Hoydoo You,0,0,1,0,1,1,low
+wang|hsiuwen,Hsiu-Wen Wang,0,0,1,0,1,1,high
+qian|hujun,Hu-Jun Qian,0,0,1,0,1,1,low
+xie|hua,Hua Xie,0,0,0,1,1,1,high
+fu|huai,Huai Qin Fu,0,0,1,0,1,1,low
+wang|huaizhu,Huaizhu Wang,0,0,1,0,1,1,high
+li|huan,Huan Li,0,0,1,0,1,1,high
+huang|y,"Huang, Y.",0,0,1,0,1,1,high
+li|huangxu,Huangxu Li,0,0,1,0,1,1,high
+xia|huarong,Huarong Xia,0,0,1,0,1,1,low
+rao|huashang,Huashang Rao,0,0,1,0,1,1,low
+hu|huashuai,Huashuai Hu,0,0,1,0,1,1,high
+zhou|huawei,Huawei Zhou,0,0,1,0,1,1,high
+jin|huding,Huding Jin,0,0,1,0,1,1,low
+ryan|hugh,Hugh P. Ryan,0,0,1,0,1,1,low
+li|hui,Hui Li,0,0,1,0,1,1,high
+xia|hui,Hui Xia,0,0,1,0,1,1,low
+jiang|huijun,Hui-Jun Jiang,0,0,1,0,1,1,high
+cheng|huiming,Hui-Ming Cheng,0,0,1,0,1,1,high
+yang|huicong,Huicong Yang,0,0,1,0,1,1,high
+yao|huifeng,Huifeng Yao,0,0,1,0,1,1,high
+li|huihui,Huihui Li,0,0,1,0,1,1,high
+liu|huijuan,Huijuan Liu,0,0,1,0,1,1,high
+wang|huijuan,Huijuan Wang,0,0,1,0,1,1,high
+cheng|huikai,Huikai Cheng,0,0,1,0,1,1,high
+peng|huisheng,Huisheng Peng,0,0,1,0,1,1,high
+lin|huiwen,Huiwen Lin,0,0,1,0,1,1,high
+ford|hunter,Hunter O. Ford,0,0,0,1,1,1,low
+kratochvil|huong,Huong T. Kratochvil,0,0,0,1,1,1,low
+lee|husileng,Husileng Lee,0,0,1,0,1,1,high
+jin|hyoungjoon,Hyoung-Joon Jin,0,0,1,0,1,1,low
+park|hyun,Hyun S. Park,0,0,1,0,1,1,high
+kim|hyunjo,Hyun-Jo Kim,0,0,1,0,1,1,high
+lim|hyungkyu,Hyung-Kyu Lim,0,0,1,0,1,1,low
+kim|hyungjin,Hyungjin Kim,0,0,1,0,1,1,high
+yeo|hyunku,Hyunku Yeo,0,0,0,1,1,1,low
+jae|hyunmo,Hyunmo Jae,0,0,1,0,1,1,low
+yoon|hyunseok,Hyunseok Yoon,0,0,1,0,1,1,high
+kim|hyunwoo,Hyunwoo Kim,0,0,1,0,1,1,high
+korotkin|i,I. Korotkin,0,0,1,0,1,1,medium
+staffell|iain,Iain Staffell,0,0,0,1,1,1,low
+sharp|ian,Ian D. Sharp,0,0,1,0,1,1,low
+mccrum|ian,Ian T. McCrum,0,0,1,0,1,1,low
+ahmet|ibbi,Ibbi Y. Ahmet,0,0,1,0,1,1,low
+lei|iek,Iek Man Lei,0,0,1,0,1,1,low
+jimenezmorales|ignacio,Ignacio Jiménez-Morales,0,0,1,0,1,1,low
+siretanu|igor,Igor Siretanu,0,0,1,0,1,1,low
+vinogradov|ilya,Ilya Vinogradov,0,0,0,1,1,1,low
+evazzade|iman,Iman Evazzade,0,0,1,0,1,1,low
+giri|indrajit,Indrajit Giri,0,0,1,0,1,1,low
+pinnau|ingo,Ingo Pinnau,0,0,1,0,1,1,low
+ro|insoo,Insoo Ro,0,0,0,1,1,1,low
+spanos|ioannis,Ioannis Spanos,0,0,1,0,1,1,low
+santourian|irina,Irina Santourian,0,0,1,0,1,1,low
+dorbandt|iris,Iris Dorbandt,0,0,1,0,1,1,low
+fukano|isao,Isao Fukano,0,0,1,0,1,1,low
+gracia|ismael,Ismael Gracia,0,0,1,0,1,1,low
+kocsis|istvan,Istvan Kocsis,0,0,1,0,1,1,low
+leven|itai,Itai Leven,0,0,1,0,1,1,low
+konuma|itsuki,Itsuki Konuma,0,0,0,1,1,1,low
+aldalur|itziar,Itziar Aldalur,0,0,1,0,1,1,low
+erofeev|ivan,Ivan Erofeev,0,0,1,0,1,1,low
+smalyukh|ivan,Ivan I. Smalyukh,0,0,1,0,1,1,low
+zhidkov|ivan,Ivan S. Zhidkov,0,0,1,0,1,1,low
+scivetti|ivan,Ivan Scivetti,0,0,1,0,1,1,low
+matanovic|ivana,Ivana Matanovic,0,0,1,0,1,1,low
+lauermann|iver,Iver Lauermann,0,0,1,0,1,1,low
+aguilar|ivette,Ivette Aguilar,0,0,1,0,1,1,low
+huang|ivy,Ivy Huang,0,0,0,1,1,1,high
+arcon|iztok,Iztok Arčon,0,0,1,0,1,1,low
+earley|j,J. D. Earley,0,0,0,1,1,1,medium
+attfield|j,J. Paul Attfield,0,0,1,0,1,1,medium
+desouza|j,J. Pedro de Souza,0,0,0,1,1,1,medium
+tong|j,J. Tong,0,0,0,1,1,1,medium
+medlin|j,J. Will Medlin,0,0,0,1,1,1,medium
+twilton|jack,Jack Twilton,0,0,0,1,1,1,low
+florian|jacob,Jacob Florian,0,0,1,0,1,1,low
+lamanna|jacob,Jacob LaManna,0,0,1,0,1,1,low
+mckenzie|jacob,Jacob McKenzie,0,0,1,0,1,1,low
+hoffman|jacob,Jacob Y. Hoffman,0,0,1,0,1,1,low
+dowling|jacqueline,Jacqueline A. Dowling,0,0,1,0,1,1,low
+roziere|jacques,Jacques Rozière,0,0,1,0,1,1,low
+cho|jaeyoung,Jae-Young Cho,0,0,1,0,1,1,high
+avilesacosta|jaime,Jaime Aviles-Acosta,0,0,1,0,1,1,low
+acosta|jaime,Jaime E. Aviles Acosta,0,0,1,0,1,1,low
+christensen|jake,Jake Christensen,0,0,1,0,1,1,low
+kibsgaard|jakob,Jakob Kibsgaard,0,0,1,0,1,1,low
+jakub|z,"Jakub, Z.",0,0,1,0,1,1,medium
+mitchell|james,James B. Mitchell,0,0,1,0,1,1,low
+crawford|james,James Crawford,0,0,0,1,1,1,low
+hutchison|james,James E. Hutchison,0,0,1,0,1,1,low
+cahoon|james,James F. Cahoon,0,0,1,0,1,1,low
+gardiner|james,James L. Gardiner,0,0,1,0,1,1,low
+lebeau|james,James M. LeBeau,0,0,1,0,1,1,low
+marcicki|james,James Marcicki,0,0,1,0,1,1,low
+mckone|james,James R. McKone,0,0,1,0,1,1,low
+trindell|jamie,Jamie A. Trindell,0,0,1,0,1,1,low
+walsh|jamie,Jamie M. Walsh,0,0,1,0,1,1,low
+caron|jan,Jan Caron,0,0,1,0,1,1,low
+holub|jan,Jan Holub,0,0,1,0,1,1,low
+hofmann|jan,Jan P. Hofmann,0,0,1,0,1,1,low
+versluis|jan,Jan Versluis,0,0,1,0,1,1,low
+post|jan,Jan W. Post,0,0,1,0,1,1,low
+carrillo|janmichael,Jan-Michael Y. Carrillo,0,0,1,0,1,1,low
+shibuya|jani,Jani J. T. Shibuya,0,0,1,0,1,1,low
+mauzeroll|janine,Janine Mauzeroll19,0,0,1,0,1,1,low
+geppert|janis,Janis Geppert,0,0,1,0,1,1,low
+timoshenko|janis,Janis Timoshenko,0,0,0,1,1,1,low
+pusa|janne,Janne Pusa,0,0,1,0,1,1,low
+hack|jannis,Jannis Hack,0,0,1,0,1,1,low
+rohr|jason,Jason A. Röhr,0,0,1,0,1,1,low
+cooper|jason,Jason K. Cooper,0,0,1,0,1,1,low
+lee|jason,Jason Keonhag Lee,0,0,1,0,1,1,high
+pfeilsticker|jason,Jason Pfeilsticker,0,0,1,0,1,1,low
+walia|jaspreet,Jaspreet Walia,0,0,1,0,1,1,low
+safaei|javad,Javad Safaei,0,0,1,0,1,1,low
+lopeznieto|javi,Javi Lopez-Nieto,0,0,1,0,1,1,low
+badot|jeanclaude,Jean-Claude Badot,0,0,1,0,1,1,low
+dufreche|jeanfrancois,Jean-François Dufrêche,0,0,1,0,1,1,low
+lemineur|jeanfrancois,Jean-François Lemineur,0,0,1,0,1,1,low
+noel|jeanmarc,Jean-Marc Noël,0,0,1,0,1,1,low
+bolliger|jeanne,Jeanne L. Bolliger,0,0,1,0,1,1,low
+park|jeesoo,Jeesoo Park,0,0,1,0,1,1,high
+yoo|jeeyoung,Jeeyoung Yoo,0,0,1,0,1,1,low
+greeley|jeffrey,Jeffrey Greeley,0,0,1,0,1,1,low
+klein|jeffrey,Jeffrey M. Klein,0,0,1,0,1,1,low
+roth|jeffrey,Jeffrey Roth,0,0,1,0,1,1,low
+elam|jeffrey,Jeffrey W. Elam,0,0,1,0,1,1,low
+abed|jehad,Jehad Abed,0,0,1,0,1,1,low
+chang|jengkuei,Jeng-Kuei Chang,0,0,1,0,1,1,low
+chen|jenglung,Jeng-Lung Chen,0,0,1,0,1,1,high
+peron|jennifer,Jennifer Peron,0,0,1,0,1,1,low
+yang|jenny,Jenny Y. Yang12,0,0,1,0,1,1,high
+niklas|jens,Jens Niklas,0,0,1,0,1,1,low
+bau|jeremy,Jeremy A. Bau,0,0,0,1,1,1,low
+sadowski|jerzy,Jerzy T. Sadowski,0,0,1,0,1,1,low
+chamier|jessica,Jessica Chamier,0,0,1,0,1,1,low
+hubner|jessica,Jessica Hübner,0,0,1,0,1,1,low
+palma|jesus,Jesús Palma,0,0,1,0,1,1,low
+defreitas|jeremy,Jérémy De Freitas,0,0,1,0,1,1,low
+pan|ji,Ji Pan,0,0,1,0,1,1,high
+qiu|ji,Ji Qiu,0,0,1,0,1,1,low
+zhou|ji,Ji Zhou,0,0,1,0,1,1,high
+ji|x,"Ji, X.",0,0,1,0,1,1,medium
+zhang|jiguang,Ji-Guang Zhang,0,0,1,0,1,1,high
+han|jihyung,Ji-Hyung Han,0,0,0,1,1,1,high
+lee|jihoon,Ji-hoon Lee,0,0,1,0,1,1,high
+liu|jia,Jia Liu,0,0,1,0,1,1,high
+fu|jiaqi,Jia-Qi Fu,0,0,1,0,1,1,low
+wang|jiaqi,Jia-Qi Wang,0,0,1,0,1,1,high
+li|jiacheng,Jiacheng Li,0,0,1,0,1,1,high
+liu|jiahao,Jiahao Liu,0,0,1,0,1,1,high
+tao|jiahua,Jiahua Tao,0,0,1,0,1,1,low
+li|jiajun,Jiajun Li,0,0,1,0,1,1,high
+she|jiajun,Jiajun She,0,0,1,0,1,1,low
+wang|jiajun,Jiajun Wang,0,0,1,0,1,1,high
+zhao|jiajun,Jiajun Zhao,0,0,1,0,1,1,high
+zhao|jiali,Jiali Zhao,0,0,1,0,1,1,high
+zhang|jialin,Jialin Zhang,0,0,1,0,1,1,high
+du|jian,Jian Du,0,0,1,0,1,1,high
+peng|jian,Jian Peng,0,0,1,0,1,1,high
+qin|jian,Jian Qin,0,0,1,0,1,1,low
+zhou|jian,Jian Zhou,0,0,1,0,1,1,high
+liu|jianwei,Jian-Wei Liu,0,0,1,0,1,1,high
+huang|jianan,Jianan Erick Huang,0,0,1,0,1,1,high
+ge|jianbang,Jianbang Ge,0,0,1,0,1,1,low
+wan|jiandong,Jiandong Wan,0,0,1,0,1,1,low
+wu|jianfei,Jianfei Wu,0,0,1,0,1,1,high
+xu|jianfeng,Jianfeng Xu,0,0,1,0,1,1,high
+ye|jianglin,Jianglin Ye,0,0,1,0,1,1,high
+wen|jianguo,Jianguo Wen,0,0,1,0,1,1,low
+zhang|jiangwei,Jiangwei Zhang,0,0,1,0,1,1,high
+wang|jiangying,Jiangying Wang,0,0,1,0,1,1,high
+hai|jianhang,Jianhang Hai,0,0,1,0,1,1,low
+chang|jianhong,Jianhong Chang,0,0,1,0,1,1,low
+liu|jianhong,Jianhong Liu,0,0,1,0,1,1,high
+yi|jianhong,Jianhong Yi,0,0,1,0,1,1,low
+shi|jianhua,Jianhua Shi,0,0,1,0,1,1,low
+jing|jianlei,Jianlei Jing,0,0,1,0,1,1,low
+li|jianlin,Jianlin Li,0,0,1,0,1,1,high
+li|jianming,Jianming Li,0,0,1,0,1,1,high
+zhang|jianqi,Jianqi Zhang,0,0,1,0,1,1,high
+liu|jianshuang,Jianshuang Liu,0,0,1,0,1,1,high
+fan|jiantao,Jiantao Fan,0,0,1,0,1,1,low
+guo|jianwei,Jianwei Guo,0,0,1,0,1,1,high
+yu|jianwei,Jianwei Yu,0,0,1,0,1,1,high
+liu|jianwen,Jianwen Liu,0,0,1,0,1,1,high
+he|jiaqing,Jiaqing He,0,0,1,0,1,1,high
+liang|jiashun,Jiashun Liang,0,0,0,1,1,1,high
+liu|jiatu,Jiatu Liu,0,0,1,0,1,1,high
+qiao|jiawei,Jiawei Qiao,0,0,1,0,1,1,low
+zhang|jiaxun,Jiaxun Zhang,0,0,1,0,1,1,high
+liang|jiazhen,Jiazhen Liang,0,0,1,0,1,1,high
+ren|jie,Jie Ren,0,0,0,1,1,1,high
+yang|jie,Jie Yang,0,0,1,0,1,1,high
+yin|jie,Jie Yin,0,0,1,0,1,1,low
+zao|jie,Jie Zao,0,0,1,0,1,1,low
+zhang|jienan,Jie-Nan Zhang,0,0,1,0,1,1,high
+tian|jiekang,Jiekang Tian,0,0,1,0,1,1,high
+qian|jieshu,Jieshu Qian,0,0,1,0,1,1,low
+hong|jiho,Jiho Hong,0,0,1,0,1,1,low
+yoon|jiho,Jiho Yoon,0,0,1,0,1,1,high
+baek|jihyun,Jihyun Baek,0,0,1,0,1,1,low
+dempsey|jillian,Jillian L. Dempsey,0,0,1,0,1,1,low
+han|jin,Jin Han,0,0,0,1,1,1,high
+huang|jin,Jin Huang,0,0,0,1,1,1,high
+li|jin,Jin Li,0,0,1,0,1,1,high
+suntivich|jin,Jin Suntivich,0,0,1,0,1,1,low
+wang|jinlong,Jin-Long Wang,0,0,1,0,1,1,high
+wu|jinming,Jin-Ming Wu,0,0,1,0,1,1,high
+chen|jinxiu,Jin-Xiu Chen,0,0,0,1,1,1,high
+ye|jinyu,Jin-yu Ye,0,0,1,0,1,1,high
+shi|jinan,Jinan Shi,0,0,1,0,1,1,low
+zhao|jinbao,Jinbao Zhao,0,0,1,0,1,1,high
+zhang|jinfeng,Jinfeng Zhang,0,0,1,0,1,1,high
+deng|jing,Jing Deng,0,0,1,0,1,1,high
+guo|jing,Jing Guo,0,0,1,0,1,1,high
+liu|jing,Jing Liu,0,0,1,0,1,1,high
+ma|jing,Jing Ma,0,0,1,0,1,1,high
+ning|jing,Jing Ning,0,0,1,0,1,1,low
+sang|jing,Jing Sang,0,0,1,0,1,1,low
+wu|jing,Jing Wu,0,0,1,0,1,1,high
+zhang|jing,Jing Zhang,0,0,1,0,1,1,high
+zhu|jing,Jing Zhu,0,0,1,0,1,1,high
+shyue|jingjong,Jing-Jong Shyue,0,0,1,0,1,1,low
+luo|jingli,Jing-Li Luo,0,0,1,0,1,1,high
+hu|jingguo,Jingguo Hu,0,0,1,0,1,1,high
+dai|jinghang,Jinghang Dai,0,0,1,0,1,1,low
+zhang|jingji,Jingji Zhang,0,0,1,0,1,1,high
+cheng|jingjin,Jingjin Cheng,0,0,1,0,1,1,high
+li|jingkun,Jingkun Li,0,0,1,0,1,1,high
+wang|jingliang,Jingliang Wang,0,0,1,0,1,1,high
+sun|jingqiu,Jingqiu Sun,0,0,1,0,1,1,high
+shi|jingwei,Jingwei Shi,0,0,1,0,1,1,low
+chen|jingyi,Jingyi Chen,0,0,1,0,1,1,high
+qiu|jingyi,Jingyi Qiu,0,0,1,0,1,1,low
+fei|jingyuan,Jingyuan Fei,0,0,1,0,1,1,low
+ko|jinhyuck,Jinhyuck Ko,0,0,1,0,1,1,low
+jung|jinkwan,Jinkwan Jung,0,0,1,0,1,1,high
+han|jinlong,Jinlong Han,0,0,1,0,1,1,high
+yang|jinlong,Jinlong Yang,0,0,1,0,1,1,high
+yin|jinlong,Jinlong Yin,0,0,1,0,1,1,low
+li|jinmeng,Jinmeng Li,0,0,1,0,1,1,high
+yue|jinming,Jinming Yue,0,0,1,0,1,1,low
+wu|jinpeng,Jinpeng Wu•,0,0,1,0,1,1,high
+suo|jinquan,Jinquan Suo,0,0,1,0,1,1,low
+huang|jinsong,Jinsong Huang,0,0,1,0,1,1,high
+chen|jintao,Jintao Chen,0,0,1,0,1,1,high
+deng|jintao,Jintao Deng,0,0,1,0,1,1,high
+shi|jinwen,Jinwen Shi,0,0,1,0,1,1,low
+yu|jinwen,Jinwen Yu,0,0,0,1,1,1,high
+kim|jinwook,Jinwook Kim,0,0,1,0,1,1,high
+deng|jinxia,Jinxia Deng,0,0,1,0,1,1,high
+gu|jinxing,Jinxing Gu,0,0,1,0,1,1,low
+hu|jinyang,Jinyang Hu,0,0,1,0,1,1,high
+qin|jinzhao,Jinzhao Qin,0,0,1,0,1,1,low
+zhan|jirui,Jirui Zhan,0,0,1,0,1,1,low
+wu|jishan,Jishan Wu,0,0,1,0,1,1,high
+yu|jiwon,Jiwon Yu,0,0,1,0,1,1,high
+heo|jiyun,Jiyun Heo,0,0,1,0,1,1,low
+kwen|jiyun,Jiyun Kwen,0,0,1,0,1,1,low
+sauer|joachim,Joachim Sauer,0,0,1,0,1,1,low
+schnadt|joachim,Joachim Schnadt,0,0,1,0,1,1,low
+stenlid|joakim,Joakim Halldin Stenlid,0,0,1,0,1,1,low
+kallitsis|joannis,Joannis Kallitsis,0,0,1,0,1,1,low
+higham|joe,Joe I. Higham,0,0,1,0,1,1,low
+haber|joel,Joel A. Haber,0,0,1,0,1,1,low
+varley|joel,Joel B. Varley,0,0,1,0,1,1,low
+mague|joel,Joel T. Mague,0,0,1,0,1,1,low
+hjelm|johan,Johan Hjelm,0,0,1,0,1,1,low
+angona|johanna,Johanna Angona,0,0,1,0,1,1,low
+bednar|johannes,Johannes Bednar,0,0,0,1,1,1,low
+vos|johannes,Johannes G. Vos,0,0,1,0,1,1,low
+douglin|john,John C. Douglin,0,0,1,0,1,1,low
+thoburn|john,John D. Thoburn,0,0,1,0,1,1,low
+katsaras|john,John Katsaras,0,0,1,0,1,1,low
+kilner|john,John Kilner,0,0,1,0,1,1,low
+martirez|john,John Mark P. Martirez,0,0,1,0,1,1,low
+helveston|john,John Paul Helveston,0,0,0,1,1,1,low
+varcoe|john,John R. Varcoe,0,0,1,0,1,1,low
+leddy|johna,Johna Leddy,0,0,1,0,1,1,low
+keim|jonathan,Jonathan H. Keim,0,0,1,0,1,1,low
+edwards|jonathan,Jonathan P. Edwards,0,0,1,0,1,1,low
+yoo|jong,Jong Suk Yoo,0,0,1,0,1,1,low
+hyun|jonghyun,Jonghyun Hyun,0,0,1,0,1,1,low
+lee|jongmin,Jongmin Lee,0,0,1,0,1,1,high
+kim|joo,Joo Sung Kim,0,0,0,1,1,1,high
+reek|joost,Joost N. H. Reek,0,0,1,0,1,1,low
+benetbuchholz|jordi,Jordi Benet-Buchholz,0,0,1,0,1,1,low
+vandegroep|jorik,Jorik van de Groep,0,0,1,0,1,1,low
+myslivecek|josef,Josef Mysliveček,0,0,1,0,1,1,low
+papp|joseph,Joseph K. Papp,0,0,1,0,1,1,low
+mason|joseph,Joseph Mason,0,0,1,0,1,1,low
+feser|joseph,Joseph P. Feser,0,0,1,0,1,1,low
+rodriguez|jose,José A. Rodriguez,0,0,1,0,1,1,low
+zeledon|jose,José A. Zamora Zeledón,0,0,1,0,1,1,low
+delacruz|jose,José Guillermo Rivera de la Cruz,0,0,1,0,1,1,low
+dvorak|josh,Josh P. Dvorak,0,0,1,0,1,1,low
+sugar|joshua,Joshua D. Sugar,0,0,1,0,1,1,low
+ettinger|joshua,Joshua Ettinger,0,0,0,1,1,1,low
+vanderzalm|joshua,Joshua van der Zalm,0,0,1,0,1,1,low
+jost|m,"Jost, M.",0,0,1,0,1,1,medium
+jr|,Jr,0,0,1,0,1,1,medium
+allegretto|juan,Juan A. Allegretto,0,0,1,0,1,1,low
+ahumada|juan,Juan Carlos Ahumada,0,0,1,0,1,1,low
+feliu|juan,Juan M. Feliu,0,0,1,0,1,1,low
+gutierrez|juan,Juan Manuel Parrilla Gutierrez,0,0,0,1,1,1,low
+velascovelez|juanjesus,Juan-Jesús Velasco-Vélez,0,0,1,0,1,1,low
+gong|jue,Jue Gong,0,0,1,0,1,1,low
+fernandezvidal|julia,Julia Fernández-Vidal,0,0,1,0,1,1,low
+grothe|julia,Julia Grothe,0,0,1,0,1,1,low
+linnemann|julia,Julia Linnemann,0,0,1,0,1,1,low
+poncegonzalez|julia,Julia Ponce-González,0,0,1,0,1,1,low
+rotter|julian,Julian M. Rotter,0,0,1,0,1,1,low
+rousseau|julie,Julie Rousseau,0,0,1,0,1,1,low
+tournet|julie,Julie Tournet,0,0,1,0,1,1,low
+vinckeviciute|julija,Julija Vinckeviciute,0,0,1,0,1,1,low
+lloretfillol|julio,Julio Lloret-Fillol,0,0,1,0,1,1,low
+deng|jun,Jun Deng,0,0,1,0,1,1,high
+fan|jun,Jun Fan,0,0,1,0,1,1,low
+kim|jun,Jun Hyuk Kim,0,0,0,1,1,1,high
+wong|jun,Jun Kit Wong,0,0,1,0,1,1,low
+liu|jun,Jun Liu,0,0,1,0,1,1,high
+maruyama|jun,Jun Maruyama,0,0,1,0,1,1,low
+ahn|jun,Jun Myun Ahn,0,0,1,0,1,1,low
+oyama|jun,Jun Oyama,0,0,1,0,1,1,low
+wang|jun,Jun Wang,0,0,1,0,1,1,high
+zhong|jun,Jun Zhong,0,0,1,0,1,1,low
+zhou|jun,Jun Zhou,0,0,1,0,1,1,high
+zhang|junming,Jun-ming Zhang,0,0,1,0,1,1,high
+zhang|junbo,Junbo Zhang,0,0,1,0,1,1,high
+liang|junchuan,Junchuan Liang,0,0,1,0,1,1,high
+kim|jung,Jung Yoon ‘Timothy’ Kim,0,0,0,1,1,1,high
+noh|jungchul,Jungchul Noh,0,0,1,0,1,1,low
+kim|junghwa,Junghwa Kim,0,0,1,0,1,1,high
+han|junghyup,Junghyup Han,0,0,1,0,1,1,high
+qiu|junjie,Junjie Qiu,0,0,1,0,1,1,low
+tan|junjun,Junjun Tan,0,0,1,0,1,1,low
+kondo|junko,Junko N. Kondo,0,0,1,0,1,1,low
+zhang|junli,Junli Zhang,0,0,1,0,1,1,high
+song|junliang,Junliang Song,0,0,1,0,1,1,low
+du|junlin,Junlin Du,0,0,1,0,1,1,high
+wang|junling,Junling Wang,0,0,1,0,1,1,high
+fan|juntian,Juntian Fan,0,0,1,0,1,1,low
+fu|junwei,Junwei Fu,0,0,1,0,1,1,low
+chen|junxiang,Junxiang Chen,0,0,1,0,1,1,high
+wang|junyang,Junyang Wang,0,0,1,0,1,1,high
+lee|junyoung,Junyoung Lee,0,0,1,0,1,1,high
+duan|junyuan,Junyuan Duan,0,0,1,0,1,1,low
+ren|junzhen,Junzhen Ren,0,0,1,0,1,1,high
+barthel|juri,Juri Barthel,0,0,1,0,1,1,low
+harada|juri,Juri Harada,0,0,1,0,1,1,low
+park|juseong,Juseong Park,0,0,1,0,1,1,high
+enderlein|jorg,Jörg Enderlein,0,0,1,0,1,1,low
+k|,K,0,0,1,0,1,1,medium
+jayanthi|k,K. Jayanthi,0,0,1,0,1,1,medium
+brinkmann|k,K. O. Brinkmann,0,0,0,1,1,1,medium
+arul|k,K. Thanigai Arul,0,0,1,0,1,1,medium
+abiose|kabir,Kabir Abiose,0,0,1,0,1,1,low
+ham|kahyun,Kahyun Ham,0,0,1,0,1,1,low
+li|kai,Kai Li,0,0,1,0,1,1,high
+wang|kai,Kai Wang,0,0,1,0,1,1,high
+ma|kaikai,Kaikai Ma,0,0,1,0,1,1,high
+zhang|kaili,Kaili Zhang,0,0,1,0,1,1,high
+liu|kaisi,Kaisi Liu,0,0,1,0,1,1,high
+zeng|kaiyang,Kaiyang Zeng,0,0,1,0,1,1,high
+nandiwale|kakasaheb,Kakasaheb Y. Nandiwale,0,0,1,0,1,1,low
+fujiwara|kakeru,Kakeru Fujiwara,0,0,1,0,1,1,low
+kamcev|j,"Kamcev, J.",0,0,1,0,1,1,medium
+homlamai|kan,Kan Homlamai,0,0,1,0,1,1,low
+dong|kang,Kang Dong,0,0,1,0,1,1,high
+tao|kangjia,Kangjia Tao,0,0,1,0,1,1,low
+kearney|kara,Kara Kearney,0,0,1,0,1,1,low
+karim|a,"Karim, A.M.",0,0,1,0,1,1,medium
+meyer|karsten,Karsten Meyer,0,0,1,0,1,1,low
+arunagiri|karthik,Karthik Arunagiri,0,0,0,1,1,1,low
+mayilvahanan|karthik,Karthik Mayilvahanan,0,0,1,0,1,1,low
+manthiram|karthish,Karthish Manthiram,0,0,1,0,1,1,low
+ojha|kasinath,Kasinath Ojha,0,0,1,0,1,1,low
+kasparavicius|e,"Kasparavicius, E.",0,0,1,0,1,1,medium
+larsen|kasper,Kasper Emil Larsen,0,0,1,0,1,1,low
+therkildsen|kasper,Kasper T. Therkildsen,0,0,1,0,1,1,low
+sanderson|katharine,Katharine Sanderson,0,0,0,1,1,1,low
+steinberg|katherine,Katherine Steinberg,0,0,0,1,1,1,low
+rinaldi|katherine,Katherine Z. Rinaldi,0,0,1,0,1,1,low
+kennedy|kathleen,Kathleen M. Kennedy,0,0,1,0,1,1,low
+dey|kaushik,Kaushik Dey,0,0,1,0,1,1,low
+gopinathan|kaustav,Kaustav A. Gopinathan,0,0,0,1,1,1,low
+kumar|kavita,Kavita Kumar,0,0,1,0,1,1,low
+madhu|kavya,Kavya Madhu,0,0,0,1,1,1,low
+hau|kayeu,Kayeu Hau,0,0,1,0,1,1,low
+mccormack|kaylee,Kaylee McCormack,0,0,1,0,1,1,low
+kamiya|kazuhide,Kazuhide Kamiya,0,0,1,0,1,1,low
+shinohara|kazuhiko,Kazuhiko Shinohara,0,0,1,0,1,1,low
+hirono|kazuki,Kazuki Hirono,0,0,1,0,1,1,low
+takada|kazunori,Kazunori Takada,0,0,1,0,1,1,low
+iida|kazuo,Kazuo Iida,0,0,1,0,1,1,low
+yamaguchi|kazuse,Kazuse Yamaguchi,0,0,1,0,1,1,low
+an|ke,Ke An,0,0,1,0,1,1,low
+xie|ke,Ke Xie,0,0,1,0,1,1,high
+yang|ke,Ke Yang,0,0,1,0,1,1,high
+zhang|ke,Ke Zhang,0,0,1,0,1,1,high
+kegelmann|l,"Kegelmann, L.",0,0,1,0,1,1,medium
+le|kehan,Kehan Le,0,0,1,0,1,1,low
+okubo|keiichi,Keiichi Okubo,0,0,1,0,1,1,low
+obata|keisuke,Keisuke Obata,0,0,1,0,1,1,low
+stevenson|keith,Keith J. Stevenson,0,0,1,0,1,1,low
+nieto|kelly,Kelly Nieto,0,0,1,0,1,1,low
+hatzell|kelsey,Kelsey B. Hatzell,0,0,0,1,1,1,low
+tsay|ken,Ken Tsay,0,0,1,0,1,1,low
+zhang|kenan,Kenan Zhang,0,0,1,0,1,1,high
+kato|kenichi,Kenichi Kato,0,0,1,0,1,1,low
+miyano|kenjiro,Kenjiro Miyano,0,0,1,0,1,1,low
+jordan|kenneth,Kenneth D. Jordan,0,0,1,0,1,1,low
+griffith|kent,Kent J. Griffith,0,0,1,0,1,1,low
+kawaguchi|kenta,Kenta Kawaguchi,0,0,1,0,1,1,low
+yonesato|kentaro,Kentaro Yonesato,0,0,0,1,1,1,low
+volz|kerstin,Kerstin Volz,0,0,1,0,1,1,low
+chae|keun,Keun Hwa Chae,0,0,1,0,1,1,low
+kim|keunil,Keun-Il Kim,0,0,1,0,1,1,high
+cruz|kevin,Kevin E. Rivera Cruz,0,0,1,0,1,1,low
+fabrizio|kevin,Kevin Fabrizio,0,0,1,0,1,1,low
+siniard|kevin,Kevin M. Siniard,0,0,1,0,1,1,low
+sanchezrivera|kevin,Kevin Sanchez-Rivera,0,0,1,0,1,1,low
+song|kexin,Kexin Song,0,0,1,0,1,1,low
+xie|keyu,Keyu Xie,0,0,1,0,1,1,high
+kim|ki,Ki Jung Kim,0,0,1,0,1,1,high
+shin|kihyun,Kihyun Shin,0,0,1,0,1,1,low
+pham|kim,Kim H. Pham,0,0,1,0,1,1,low
+kim|s,"Kim, S.",0,0,1,0,1,1,high
+carterfenk|kimberly,Kimberly A. Carter-Fenk,0,0,1,0,1,1,low
+kimble|j,"Kimble, J.",0,0,1,0,1,1,medium
+winther|kirsten,Kirsten T. Winther,0,0,1,0,1,1,low
+nijmeijer|kitty,Kitty Nijmeijer,0,0,1,0,1,1,low
+robeyns|koen,Koen Robeyns,0,0,1,0,1,1,low
+oshima|koichiro,Koichiro Oshima,0,0,1,0,1,1,low
+rucker|konstantin,Konstantin Kimon Rücker,0,0,1,0,1,1,low
+korte|l,"Korte, L.",0,0,1,0,1,1,medium
+tsujikawa|kota,Kota Tsujikawa,0,0,0,1,1,1,low
+kotz|f,"Kotz, F.",0,0,1,0,1,1,medium
+kohnen|e,"Köhnen, E.",0,0,1,0,1,1,medium
+kraushofer|f,"Kraushofer, F.",0,0,1,0,1,1,medium
+persson|kristin,Kristin A. Persson1516,0,0,1,0,1,1,low
+perssonbde|kristin,Kristin A. Persson[b][d][e],0,0,1,0,1,1,low
+jiang|kun,Kun Jiang,0,0,1,0,1,1,high
+lin|kun,Kun Lin,0,0,1,0,1,1,high
+liu|kunhao,Kunhao Liu,0,0,1,0,1,1,high
+zhu|kunjie,Kunjie Zhu,0,0,1,0,1,1,high
+hong|kunlun,Kunlun Hong,0,0,1,0,1,1,low
+kupers|v,"Küpers, V.",0,0,1,0,1,1,medium
+kim|kwanpyo,Kwanpyo Kim,0,0,1,0,1,1,high
+reeves|kyle,Kyle G. Reeves,0,0,1,0,1,1,low
+kelley|kyle,Kyle P. Kelley,0,0,0,1,1,1,low
+yap|kyra,Kyra M. K. Yap,0,0,1,0,1,1,low
+kim|kyung,Kyung Min Kim,0,0,1,0,1,1,high
+ma|kyung,Kyung Yeol Ma,0,0,0,1,1,1,high
+min|kyungah,Kyung-Ah Min,0,0,1,0,1,1,low
+yun|kyuseok,Kyuseok Yun,0,0,1,0,1,1,low
+bonnet|l,L. Bonnet,0,0,1,0,1,1,medium
+castillaamoros|laia,Laia Castilla-Amorós,0,0,1,0,1,1,low
+zhouab|laidong,Laidong Zhou[a][b],0,0,1,0,1,1,low
+li|lainjong,Lain-Jong Li||,0,0,1,0,1,1,high
+su|laisuo,Laisuo Su,0,0,1,0,1,1,high
+chen|lan,Lan Chen,0,0,1,0,1,1,high
+wu|langyuan,Langyuan Wu,0,0,1,0,1,1,high
+he|lanlan,Lanlan He,0,0,1,0,1,1,high
+lubian|lara,Lara Lubian,0,0,1,0,1,1,low
+banko|lars,Lars Banko,0,0,1,0,1,1,low
+cleemann|lars,Lars Nilausen Cleemann,0,0,1,0,1,1,low
+venkataraman|latha,Latha Venkataraman,0,0,1,0,1,1,low
+toyos|laura,Laura M. Machado de los Toyos,0,0,1,0,1,1,low
+whalley|laura,Laura Whalley,0,0,1,0,1,1,low
+guetaz|laure,Laure Guétaz,0,0,1,0,1,1,low
+vallez|lauren,Lauren Vallez,0,0,1,0,1,1,low
+hardwick|laurence,Laurence J. Hardwick,0,0,1,0,1,1,low
+vanhoecke|laurens,Laurens Van Hoecke,0,0,0,1,1,1,low
+mazenq|laurent,Laurent Mazenq,0,0,1,0,1,1,low
+piccolo|laurent,Laurent Piccolo,0,0,1,0,1,1,low
+king|laurie,Laurie A. King,0,0,1,0,1,1,low
+gutsev|lavrenty,Lavrenty G. Gutsev,0,0,1,0,1,1,low
+kekedynagy|laszlo,László Kékedy-Nagy,0,0,1,0,1,1,low
+gasparic|lea,Lea Gašparič,0,0,1,0,1,1,low
+chen|leanne,Leanne D. Chen,0,0,0,1,1,1,high
+johnson|lee,Lee R. Johnson,0,0,1,0,1,1,low
+cheng|lei,Lei Cheng,0,0,1,0,1,1,high
+he|lei,Lei He,0,0,1,0,1,1,high
+huang|lei,Lei Huang,0,0,1,0,1,1,high
+yu|lei,Lei Yu,0,0,1,0,1,1,high
+carstensen|leif,Leif Carstensen,0,0,1,0,1,1,low
+duan|lele,Lele Duan,0,0,1,0,1,1,low
+tufa|lemma,Lemma Teshome Tufa,0,0,1,0,1,1,low
+hamerlynck|leo,Leo M. Hamerlynck,0,0,1,0,1,1,low
+pradel|leon,Leon Prädel,0,0,1,0,1,1,low
+trottenberg|leon,Leon Trottenberg,0,0,1,0,1,1,low
+roner|leonard,Leonard Rößner,0,0,1,0,1,1,low
+winkelmann|leonard,Leonard Winkelmann,0,0,1,0,1,1,low
+lewis|n,"Lewis, N.H.C.",0,0,1,0,1,1,medium
+li|li,Li Li,0,0,1,0,1,1,high
+zhou|li,Li Qin Zhou,0,0,1,0,1,1,high
+qiu|li,Li Qiu,0,0,1,0,1,1,low
+wei|li,Li Wei,0,0,1,0,1,1,high
+xiao|li,Li Xiao,0,0,1,0,1,1,high
+yang|li,Li Yang,0,0,1,0,1,1,high
+li|b,"Li, B.",0,0,1,0,1,1,high
+li|f,"Li, F.",0,0,1,0,1,1,high
+li|s,"Li, S.",0,0,1,0,1,1,high
+zheng|limin,Li-Min Zheng,0,0,1,0,1,1,high
+wang|liang,Liang Wang,0,0,1,0,1,1,high
+xu|liangcheng,Liangcheng Xu,0,0,1,0,1,1,high
+cui|lianmeng,Lianmeng Cui,0,0,1,0,1,1,low
+wang|lianzhou,Lianzhou Wang,0,0,1,0,1,1,high
+wang|lie,Lie Wang,0,0,1,0,1,1,high
+jiao|lifang,Lifang Jiao,0,0,1,0,1,1,low
+wang|liguang,Liguang Wang,0,0,1,0,1,1,high
+zhang|lihua,Lihua Zhang,0,0,1,0,1,1,high
+zhang|lijuan,Lijuan Zhang,0,0,1,0,1,1,high
+fu|lijun,Lijun Fu,0,0,1,0,1,1,low
+liu|lili,Lili Liu,0,0,1,0,1,1,high
+zhang|lilin,Lilin Zhang,0,0,1,0,1,1,high
+chen|lin,Lin Chen,0,0,1,0,1,1,high
+li|lin,Lin Li,0,0,1,0,1,1,high
+shi|lin,Lin Shi,0,0,1,0,1,1,low
+zeng|lin,Lin Zeng,0,0,1,0,1,1,high
+zhang|lin,Lin Zhang,0,0,1,0,1,1,high
+yang|linfeng,Lin-Feng Yang,0,0,1,0,1,1,high
+wangoh|linda,Linda W. Wangoh,0,0,1,0,1,1,low
+brock|lindsey,Lindsey Brock,0,0,1,0,1,1,low
+chen|lineng,Lineng Chen,0,0,1,0,1,1,high
+hong|ling,Ling Hong,0,0,1,0,1,1,low
+tang|ling,Ling Tang,0,0,1,0,1,1,high
+zhang|lingcong,Lingcong Zhang,0,0,1,0,1,1,high
+ma|lingling,Lingling Ma,0,0,1,0,1,1,high
+liu|lingmei,Lingmei Liu,0,0,1,0,1,1,high
+ni|lingmei,Lingmei Ni,0,0,1,0,1,1,low
+yu|linhui,Linhui Yu,0,0,1,0,1,1,high
+qian|linping,Linping Qian,0,0,1,0,1,1,low
+porcar|lionel,Lionel Porcar,0,0,1,0,1,1,low
+wang|liping,Liping Wang,0,0,1,0,1,1,high
+zhang|liping,Liping Zhang,0,0,1,0,1,1,high
+hao|liqin,Liqin Hao,0,0,1,0,1,1,low
+li|liqun,Liqun Li,0,0,1,0,1,1,high
+giannessi|lisa,Lisa Giannessi,0,0,1,0,1,1,low
+lin|liu,Liu Lin,0,0,1,0,1,1,high
+liu|q,"Liu, Q.",0,0,1,0,1,1,high
+liu|x,"Liu, X.",0,0,1,0,1,1,high
+belmanwells|livia,Livia Belman-Wells,0,0,1,0,1,1,low
+tanase|liviu,Liviu C. Tănase,0,0,1,0,1,1,low
+zhong|lixiang,Lixiang Zhong,0,0,1,0,1,1,low
+shi|lixue,Lixue Shi,0,0,0,1,1,1,low
+deng|liyuan,Liyuan Deng,0,0,1,0,1,1,high
+hernandez|lluis,Lluís Solà- Hernandez,0,0,1,0,1,1,low
+hessefort|logan,Logan Hessefort,0,0,1,0,1,1,low
+zhang|longhai,Longhai Zhang,0,0,1,0,1,1,high
+sun|longhua,Longhua Sun,0,0,1,0,1,1,high
+cao|longsheng,Longsheng Cao,0,0,1,0,1,1,high
+feng|longsheng,Longsheng Feng,0,0,1,0,1,1,high
+zhang|longsheng,Longsheng Zhang,0,0,1,0,1,1,high
+falling|lorenz,Lorenz J. Falling,0,0,1,0,1,1,low
+piper|louis,Louis F. J. Piper⋈,0,0,1,0,1,1,low
+sieuw|louis,Louis Sieuw,0,0,1,0,1,1,low
+han|lu,Lu Han,0,0,1,0,1,1,high
+shang|lu,Lu Shang,0,0,1,0,1,1,low
+zhang|lu,Lu Zhang,0,0,1,0,1,1,high
+lu|y,"Lu, Y.",0,0,1,0,1,1,high
+johnson|lucas,Lucas M. Johnson,0,0,1,0,1,1,low
+ye|luhan,Luhan Ye,0,0,0,1,1,1,high
+jin|lujie,Lujie Jin,0,0,1,0,1,1,low
+pan|lujin,Lujin Pan,0,0,1,0,1,1,high
+zhu|lujun,Lujun Zhu,0,0,1,0,1,1,high
+sigmund|lukas,Lukas M. Sigmund,0,0,1,0,1,1,low
+mauler|lukas,Lukas Mauler,0,0,0,1,1,1,low
+metzler|lukas,Lukas Metzler,0,0,1,0,1,1,low
+fusek|lukas,Lukáš Fusek,0,0,1,0,1,1,low
+cherniack|luke,Luke H. Cherniack,0,0,1,0,1,1,low
+barrante|luke,Luke J. Barrante,0,0,1,0,1,1,low
+wang|lulu,Lulu Wang,0,0,1,0,1,1,high
+luo|m,"Luo, M.",0,0,1,0,1,1,high
+zhang|luozheng,Luozheng Zhang,0,0,1,0,1,1,high
+shah|luqman,Luqman Ali Shah,0,0,1,0,1,1,low
+li|luxi,Luxi Li,0,0,1,0,1,1,high
+chen|luyao,Luyao Chen,0,0,1,0,1,1,high
+yang|luyi,Luyi Yang,0,0,1,0,1,1,high
+li|lv,Lv Li,0,0,1,0,1,1,high
+peeples|lynne,Lynne Peeples,0,0,0,1,1,1,low
+khan|m,M. A. Khan,0,0,0,1,1,1,medium
+whittingham|m,M. Stanley Whittingham,0,0,0,1,1,1,medium
+zysler|m,M. Zysler,0,0,1,0,1,1,medium
+almind|mads,Mads Radmer Almind,0,0,1,0,1,1,low
+ferrandon|magali,Magali Ferrandon,0,0,1,0,1,1,low
+magomedov|a,"Magomedov, A.",0,0,1,0,1,1,medium
+sani|mahnaz,Mahnaz Azimzadeh Sani,0,0,1,0,1,1,low
+uchida|makoto,Makoto Uchida,0,0,1,0,1,1,low
+thomas|malcolm,Malcolm G. Thomas,0,0,1,0,1,1,low
+okamura|malia,Malia Okamura,0,0,1,0,1,1,low
+maliekkal|v,"Maliekkal, V.",0,0,1,0,1,1,medium
+malinauskas|t,"Malinauskas, T.",0,0,1,0,1,1,medium
+kohler|malte,Malte Köhler,0,0,0,1,1,1,low
+wagner|manfred,Manfred Wagner,0,0,1,0,1,1,low
+chatti|manjunath,Manjunath Chatti,0,0,1,0,1,1,low
+gliech|manuel,Manuel Gliech,0,0,1,0,1,1,low
+schmitt|manuel,Manuel Schmitt,0,0,1,0,1,1,low
+ye|mao,Mao Ye,0,0,1,0,1,1,high
+zhang|maojie,Maojie Zhang,0,0,1,0,1,1,high
+baaden|marc,Marc Baaden,0,0,1,0,1,1,low
+tesch|marc,Marc F. Tesch,0,0,1,0,1,1,low
+robert|marc,Marc Robert,0,0,1,0,1,1,low
+doeff|marca,Marca M. Doeff,0,0,1,0,1,1,low
+herzog|marcel,Marcel J. Herzog,0,0,1,0,1,1,low
+abb|marcel,Marcel J.S. Abb,0,0,1,0,1,1,low
+rasinski|marcin,Marcin Rasinski,0,0,1,0,1,1,low
+faustini|marco,Marco Faustini,0,0,1,0,1,1,low
+favaro|marco,Marco Favaro,0,0,1,0,1,1,low
+raabe|marco,Marco Raabe,0,0,1,0,1,1,low
+radi|marco,Marco Radi,0,0,1,0,1,1,low
+gilsepulcre|marcos,Marcos Gil-Sepulcre,0,0,1,0,1,1,low
+gebhard|marcus,Marcus Gebhard,0,0,1,0,1,1,low
+weber|marcus,Marcus Weber,0,0,1,0,1,1,low
+greiner|maria,Maria B. Greiner,0,0,1,0,1,1,low
+toimilmolares|maria,Maria Eugenia Toimil-Molares,0,0,1,0,1,1,low
+blanco|maria,Maria Valeria Blanco,0,0,1,0,1,1,low
+sulpizi|marialore,Marialore Sulpizi,0,0,1,0,1,1,low
+lenharo|mariana,Mariana Lenharo,0,0,0,1,1,1,low
+giustiniano|mariateresa,Mariateresa Giustiniano,0,0,1,0,1,1,low
+strmsheim|marie,Marie Dvre Strmsheim,0,0,1,0,1,1,low
+wintzer|marie,Marie E. Wintzer,0,0,1,0,1,1,low
+lagadec|marie,Marie Francine Lagadec,0,0,1,0,1,1,low
+lezaic|marijana,Marijana Ležaić,0,0,1,0,1,1,low
+guillemin|marilys,Marilys Guillemin,0,0,0,1,1,1,low
+joost|mario,Mario Joost,0,0,1,0,1,1,low
+medarde|marisa,Marisa Medarde,0,0,1,0,1,1,low
+escuderoescribano|maria,María Escudero-Escribano,0,0,1,0,1,1,low
+lezaic|marjana,Marjana Ležaić,0,0,1,0,1,1,low
+allendorf|mark,Mark D. Allendorf,0,0,0,1,1,1,low
+bowden|mark,Mark E. Bowden,0,0,1,0,1,1,low
+carrington|mark,Mark E. Carrington,0,0,0,1,1,1,low
+forster|mark,Mark Forster,0,0,1,0,1,1,low
+brongersma|mark,Mark L. Brongersma,0,0,1,0,1,1,low
+sullivan|mark,Mark M. Sullivan,0,0,1,0,1,1,low
+schlutow|mark,Mark Schlutow,0,0,1,0,1,1,low
+swihart|mark,Mark T. Swihart,0,0,1,0,1,1,low
+doblinger|markus,Markus Döblinger,0,0,1,0,1,1,low
+osenberg|markus,Markus Osenberg,0,0,1,0,1,1,low
+schleuning|markus,Markus Schleuning,0,0,1,0,1,1,low
+soldemo|markus,Markus Soldemo,0,0,1,0,1,1,low
+marquez|j,"Marquez, J.A.",0,0,1,0,1,1,medium
+hatzell|marta,Marta C. Hatzell,0,0,1,0,1,1,low
+green|martin,Martin A. Green,0,0,0,1,1,1,low
+karlsen|martin,Martin Aaskov Karlsen,0,0,1,0,1,1,low
+kis|martin,Martin Kis,0,0,1,0,1,1,low
+muhler|martin,Martin Muhler,0,0,1,0,1,1,low
+muller|martin,Martin Müller,0,0,1,0,1,1,low
+schmiele|martin,Martin Schmiele,0,0,1,0,1,1,low
+ralaiarisoa|maryline,Maryline Ralaiarisoa,0,0,1,0,1,1,low
+haga|masaaki,Masa-aki Haga,0,0,1,0,1,1,low
+nishijima|masahiko,Masahiko Nishijima,0,0,1,0,1,1,low
+ishii|masaki,Masaki Ishii,0,0,0,1,1,1,low
+yoshida|masataka,Masataka Yoshida,0,0,1,0,1,1,low
+yanagida|masatoshi,Masatoshi Yanagida,0,0,1,0,1,1,low
+arao|masazumi,Masazumi Arao,0,0,1,0,1,1,low
+baghernejad|masoud,Masoud Baghernejad,0,0,1,0,1,1,low
+ghasemi|masoud,Masoud Ghasemi,0,0,0,1,1,1,low
+delferro|massimiliano,Massimiliano Delferro,0,0,1,0,1,1,low
+zlatar|matej,Matej Zlatar,0,0,1,0,1,1,low
+zuba|mateusz,Mateusz Zuba,0,0,1,0,1,1,low
+berasategui|matias,Matias Berasategui,0,0,1,0,1,1,low
+matic|g,"Matic, G.",0,0,1,0,1,1,medium
+masetti|matteo,Matteo Masetti,0,0,1,0,1,1,low
+leech|matthew,Matthew C. Leech,0,0,1,0,1,1,low
+chang|matthew,Matthew Chang,0,0,1,0,1,1,low
+jouny|matthew,Matthew Jouny,0,0,1,0,1,1,low
+kromer|matthew,Matthew L. Kromer,0,0,1,0,1,1,low
+driess|matthias,Matthias Driess,0,0,0,1,1,1,low
+hennemann|matthias,Matthias Hennemann,0,0,1,0,1,1,low
+kroschel|matthias,Matthias Kroschel,0,0,1,0,1,1,low
+uhl|matthias,Matthias Uhl,0,0,1,0,1,1,low
+scardamaglia|mattia,Mattia Scardamaglia,0,0,1,0,1,1,low
+rafti|matias,Matías Rafti,0,0,1,0,1,1,low
+morla|maureen,Maureen B. Morla,0,0,1,0,1,1,low
+koch|max,Max Koch,0,0,1,0,1,1,low
+siegler|maxime,Maxime A. Siegler,0,0,1,0,1,1,low
+hallot|maxime,Maxime Hallot,0,0,1,0,1,1,low
+georgi|maximilian,Maximilian Georgi,0,0,1,0,1,1,low
+kastenmeier|maximilian,Maximilian Kastenmeier,0,0,1,0,1,1,low
+pramreiter|maximilian,Maximilian Pramreiter,0,0,0,1,1,1,low
+ruttermann|maximilian,Maximilian Rüttermann,0,0,1,0,1,1,low
+ahlquist|marten,Mårten S. G. Ahlquist,0,0,1,0,1,1,low
+mccartney|m,"McCartney, M.",0,0,0,1,1,1,medium
+uddin|md,Md Aman Uddin,0,0,1,0,1,1,low
+hossain|md,Md Delowar Hossain,0,0,1,0,1,1,low
+alam|md,Md Noor A Alam,0,0,1,0,1,1,low
+rasel|md,Md. Abu Jafar Rasel,0,0,1,0,1,1,low
+rahim|md,Md. Arifur Rahim,0,0,0,1,1,1,low
+song|mee,Mee Kyung Song,0,0,1,0,1,1,low
+ellis|megan,Megan E. Ellis,0,0,1,0,1,1,low
+shen|mei,Mei Shen20,0,0,1,0,1,1,high
+meier|m,"Meier, M.",0,0,1,0,1,1,medium
+wu|meiling,Meiling Wu,0,0,0,1,1,1,high
+zhang|meiqing,Meiqing Zhang,0,0,1,0,1,1,high
+li|meisheng,Meisheng Li,0,0,1,0,1,1,high
+shviro|meital,Meital Shviro,0,0,1,0,1,1,low
+li|meixian,Meixian Li,0,0,1,0,1,1,high
+jue|melinda,Melinda L. Jue,0,0,1,0,1,1,low
+elimelech|menachem,Menachem Elimelech,0,0,1,0,1,1,low
+gu|meng,Meng Gu,0,0,1,0,1,1,low
+liu|meng,Meng Li Liu,0,0,1,0,1,1,high
+lin|meng,Meng Lin,0,0,1,0,1,1,high
+ren|meng,Meng Ren,0,0,1,0,1,1,high
+zhu|mengfei,Mengfei Zhu,0,0,1,0,1,1,high
+liu|mengjiao,Mengjiao Liu,0,0,1,0,1,1,high
+liu|mengke,Mengke Liu,0,0,1,0,1,1,high
+feng|menglei,Menglei Feng,0,0,1,0,1,1,high
+li|mengran,Mengran Li,0,0,1,0,1,1,high
+fan|mengyang,Mengyang Fan,0,0,0,1,1,1,low
+linaresmoreau|mercedes,Mercedes Linares-Moreau,0,0,1,0,1,1,low
+moussawi|mhamad,Mhamad Aly Moussawi,0,0,1,0,1,1,low
+lin|miao,Miao Yu Lin,0,0,1,0,1,1,high
+giovanniello|michael,Michael A. Giovanniello,0,0,0,1,1,1,low
+leroy|michael,Michael A. LeRoy,0,0,1,0,1,1,low
+adamski|michael,Michael Adamski,0,0,1,0,1,1,low
+rooney|michael,Michael B. Rooney,0,0,1,0,1,1,low
+braun|michael,Michael Braun,0,0,1,0,1,1,low
+brodmann|michael,Michael Brodmann,0,0,1,0,1,1,low
+coggins|michael,Michael Coggins,0,0,1,0,1,1,low
+tyka|michael,Michael D Tyka,0,0,0,1,1,1,low
+wagner|michael,Michael F. Wagner,0,0,1,0,1,1,low
+eikerling|michael,Michael H. Eikerling,0,0,1,0,1,1,low
+boyd|michael,Michael J. Boyd,0,0,1,0,1,1,low
+brady|michael,Michael J. Brady,0,0,1,0,1,1,low
+lee|michael,Michael J. Lee,0,0,0,1,1,1,high
+sear|michael,Michael J. Sear,0,0,1,0,1,1,low
+lang|michael,Michael Lang,0,0,1,0,1,1,low
+lerner|michael,Michael M. Lerner,0,0,1,0,1,1,low
+thackeray|michael,Michael M. Thackeray,0,0,0,1,1,1,low
+mehring|michael,Michael Mehring,0,0,1,0,1,1,low
+strand|michael,Michael T. Strand,0,0,1,0,1,1,low
+barber|michaela,Michaela M. Barber,0,0,1,0,1,1,low
+armand|michel,Michel Armand,0,0,1,0,1,1,low
+johnson|michel,Michel B. Johnson,0,0,1,0,1,1,low
+suermann|michel,Michel Suermann,0,0,1,0,1,1,low
+melchionna|michele,Michele Melchionna,0,0,1,0,1,1,low
+tedesco|michele,Michele Tedesco,0,0,1,0,1,1,low
+lehmann|michelle,Michelle Lehmann,0,0,1,0,1,1,low
+andersen|mie,Mie Andersen,0,0,0,1,1,1,low
+jaroniec|mietek,Mietek Jaroniec,0,0,1,0,1,1,low
+garciatecedor|miguel,Miguel García-Tecedor,0,0,1,0,1,1,low
+munoz|miguel,Miguel Ángel Muñoz,0,0,1,0,1,1,low
+cekada|miha,Miha Čekada,0,0,1,0,1,1,low
+deleanu|mihai,Mihai Deleanu,0,0,1,0,1,1,low
+yamaguchi|miho,Miho Yamaguchi,0,0,1,0,1,1,low
+sheen|mihyang,Mihyang Sheen,0,0,0,1,1,1,low
+gorlin|mikaela,Mikaela Görlin,0,0,1,0,1,1,low
+wood|mikayla,Mikayla A. Wood,0,0,1,0,1,1,low
+milakovic|l,"Milakovic, L.",0,0,1,0,1,1,medium
+gu|min,Min Gu,0,0,1,0,1,1,low
+hong|min,Min Hong,0,0,1,0,1,1,low
+liu|min,Min Liu,0,0,1,0,1,1,high
+shen|min,Min Shen,0,0,1,0,1,1,high
+wang|min,Min Wang,0,0,1,0,1,1,high
+um|min,Min Young Um,0,0,1,0,1,1,low
+zhang|min,Min Zhang,0,0,1,0,1,1,high
+zhou|min,Min Zhou,0,0,1,0,1,1,high
+gao|min,Min- Rui Gao,0,0,1,0,1,1,high
+chen|ming,Ming Chen,0,0,1,0,1,1,high
+liu|ming,Ming Liu,0,0,0,1,1,1,high
+sun|ming,Ming Sun,0,0,1,0,1,1,high
+tang|ming,Ming Tang,0,0,1,0,1,1,high
+xu|ming,Ming Xu,0,0,1,0,1,1,high
+wang|ming,Ming- Sheng Wang,0,0,1,0,1,1,high
+wang|mingchao,Mingchao Wang,0,0,1,0,1,1,high
+yu|minghao,Minghao Yu,0,0,1,0,1,1,high
+ye|minghui,Minghui Ye,0,0,1,0,1,1,high
+deng|mingming,Mingming Deng,0,0,1,0,1,1,high
+tao|mingming,Mingming Tao,0,0,1,0,1,1,low
+liu|mingtai,Mingtai Liu,0,0,1,0,1,1,high
+gao|mingxia,Mingxia Gao,0,0,1,0,1,1,high
+ruan|mingyue,Mingyue Ruan,0,0,1,0,1,1,low
+wang|mingyue,Mingyue Wang,0,0,1,0,1,1,high
+sun|mingze,Mingze Sun,0,0,1,0,1,1,high
+zhu|mingze,Mingze Zhu,0,0,1,0,1,1,high
+cai|mingzhi,Mingzhi Cai,0,0,0,1,1,1,high
+sun|mingzi,Mingzi Sun,0,0,1,0,1,1,high
+kim|minho,Minho M. Kim,0,0,1,0,1,1,high
+lee|minkyung,Minkyung Lee,0,0,0,1,1,1,high
+shan|minmin,Minmin Shan,0,0,1,0,1,1,low
+wang|minshan,Minshan Wang,0,0,1,0,1,1,high
+zhu|minshen,Minshen Zhu,0,0,1,0,1,1,high
+zeng|minxiang,Minxiang Zeng,0,0,0,1,1,1,high
+dygas|miroslaw,Miroslaw Dygas,0,0,1,0,1,1,low
+fayenagreenstein|miryam,Miryam Fayena-Greenstein,0,0,1,0,1,1,low
+naddaf|miryam,Miryam Naddaf,0,0,0,1,1,1,low
+hedhili|mohamed,Mohamed N. Hedhili,0,0,1,0,1,1,low
+eslamibidgoli|mohammad,Mohammad J. Eslamibidgoli,0,0,1,0,1,1,low
+esmaeilirad|mohammadreza,Mohammadreza Esmaeilirad,0,0,0,1,1,1,low
+tamtaji|mohsen,Mohsen Tamtaji,0,0,1,0,1,1,low
+li|molly,Molly Meng-Jung Li,0,0,1,0,1,1,high
+tipplook|mongkol,Mongkol Tipplook,0,0,1,0,1,1,low
+blum|monika,Monika Blum,0,0,1,0,1,1,low
+body|monique,Monique Body,0,0,1,0,1,1,low
+sawangphruk|montree,Montree Sawangphruk,0,0,1,0,1,1,low
+yang|moon,Moon Young Yang,0,0,1,0,1,1,high
+moralesvilches|a,"Morales Vilches, A.B.",0,0,1,0,1,1,medium
+geu|moritz,Moritz Geuß,0,0,1,0,1,1,low
+kolbach|moritz,Moritz Kölbach,0,0,1,0,1,1,low
+schreiber|moritz,Moritz W. Schreiber,0,0,1,0,1,1,low
+talarposhti|morteza,Morteza Rezaei Talarposhti,0,0,1,0,1,1,low
+harb|moussab,Moussab Harb,0,0,1,0,1,1,low
+trisno|muhammad,Muhammad Luthfi Akbar Trisno,0,0,1,0,1,1,low
+rahman|muhammad,Muhammad Mominur Rahman,0,0,1,0,1,1,low
+qaisrani|muhammad,Muhammad Nawaz Qaisrani,0,0,1,0,1,1,low
+kim|mun,Mun Sek Kim,0,0,1,0,1,1,high
+murugesan|v,"Murugesan, V.",0,0,1,0,1,1,medium
+jang|myeongjin,Myeongjin Jang,0,0,1,0,1,1,low
+chung|myungwoo,Myungwoo Chung,0,0,1,0,1,1,low
+aloni|n,N. Aloni,0,0,1,0,1,1,medium
+han|na,Na Han,0,0,1,0,1,1,high
+shu|na,Na Shu,0,0,1,0,1,1,low
+yang|na,Na Yang,0,0,1,0,1,1,high
+guignard|nadia,Nadia Guignard,0,0,1,0,1,1,low
+moller|nadir,Nadir Möller,0,0,1,0,1,1,low
+hoshi|nagahiro,Nagahiro Hoshi,0,0,1,0,1,1,low
+munich|naiara,Naiara Munich,0,0,1,0,1,1,low
+zhao|naiqin,Naiqin Zhao,0,0,1,0,1,1,high
+piao|nan,Nan Piao,0,0,1,0,1,1,low
+wu|nan,Nan Wu,0,0,1,0,1,1,high
+kariuki|nancy,Nancy N. Kariuki,0,0,1,0,1,1,low
+wang|nankai,Nankai Wang,0,0,1,0,1,1,high
+liu|nannan,Nannan Liu,0,0,1,0,1,1,high
+wu|nanzhong,Nanzhong Wu,0,0,1,0,1,1,high
+kobayashi|nao,Nao Kobayashi,0,0,1,0,1,1,low
+masuyama|naoki,Naoki Masuyama,0,0,1,0,1,1,low
+morozumi|naoki,Naoki Morozumi,0,0,1,0,1,1,low
+shida|naoki,Naoki Shida,0,0,1,0,1,1,low
+lutz|naomi,Naomi Lutz,0,0,1,0,1,1,low
+arasu|narendra,Narendra P. Arasu,0,0,1,0,1,1,low
+maticiuc|natalia,Natalia Maticiuc,0,0,1,0,1,1,low
+banerji|natalie,Natalie Banerji,0,0,0,1,1,1,low
+gilbert|natasha,Natasha Gilbert,0,0,0,1,1,1,low
+pena|nathaly,Nathaly Ortiz Peña,0,0,1,0,1,1,low
+craig|nathan,Nathan Craig,0,0,1,0,1,1,low
+szymanski|nathan,Nathan J. Szymanski,0,0,0,1,1,1,low
+hahn|nathan,Nathan T. Hahn,0,0,1,0,1,1,low
+goswami|navneet,Navneet Goswami,0,0,1,0,1,1,low
+lee|nayeun,Nayeun Lee,0,0,1,0,1,1,high
+khare|neeraj,Neeraj Khare,0,0,1,0,1,1,low
+sharma|neeraj,Neeraj Sharma,0,0,1,0,1,1,low
+neher|d,"Neher, D.",0,0,1,0,1,1,medium
+razdan|neil,Neil K. Razdan,0,0,0,1,1,1,low
+schweitzer|neil,Neil Schweitzer,0,0,1,0,1,1,low
+danilovic|nemanja,Nemanja Danilovic,0,0,1,0,1,1,low
+yu|nengfei,Nengfei Yu,0,0,1,0,1,1,high
+zaluzec|nestor,Nestor J. Zaluzec,0,0,1,0,1,1,low
+neurock|m,"Neurock, M.",0,0,1,0,1,1,medium
+yip|ngai,Ngai Yin Yip,0,0,1,0,1,1,low
+fleming|nic,Nic Fleming,0,0,0,1,1,1,low
+pavlopoulos|nicholas,Nicholas G. Pavlopoulos,0,0,1,0,1,1,low
+lewis|nicholas,Nicholas H. C. Lewis,0,0,1,0,1,1,low
+oliveira|nicholas,Nicholas J. Oliveira,0,0,1,0,1,1,low
+salmon|nicholas,Nicholas Salmon,0,0,1,0,1,1,low
+sinclair|nicholas,Nicholas Sinclair,0,0,1,0,1,1,low
+schmitt|nicolai,Nicolai Schmitt,0,0,1,0,1,1,low
+martinez|nicolas,Nicolas Martinez,0,0,1,0,1,1,low
+minafra|nicolo,Nicolò Minafra,0,0,0,1,1,1,low
+subbaraman|nidhi,Nidhi Subbaraman,0,0,0,1,1,1,low
+becknell|nigel,Nigel Becknell,0,0,1,0,1,1,low
+maselj|nik,Nik Maseljα,0,0,1,0,1,1,low
+ravi|nikhil,Nikhil Ravi,0,0,1,0,1,1,low
+kavokine|nikita,Nikita Kavokine,0,0,0,1,1,1,low
+dudukovic|nikola,Nikola A. Dudukovic,0,0,1,0,1,1,low
+kostopoulos|nikolaos,Nikolaos Kostopoulos,0,0,1,0,1,1,low
+balke|nina,Nina Balke22,0,0,1,0,1,1,low
+hu|ning,Ning Hu,0,0,1,0,1,1,high
+rui|ning,Ning Rui,0,0,1,0,1,1,low
+zhang|ning,Ning Zhang,0,0,0,1,1,1,high
+ning|s,"Ning, S.",0,0,1,0,1,1,medium
+deka|nipon,Nipon Deka,0,0,1,0,1,1,low
+balsara|nitash,Nitash P. Balsara1314,0,0,1,0,1,1,low
+govindarajan|nitish,Nitish Govindarajan,0,0,1,0,1,1,low
+lewis|noah,Noah B. Lewis,0,0,0,1,1,1,low
+bernstein|noam,Noam Bernstein,0,0,1,0,1,1,low
+tamura|nobumichi,Nobumichi Tamura,0,0,1,0,1,1,low
+ishida|nobuyuki,Nobuyuki Ishida,0,0,1,0,1,1,low
+salazar|noemi,Noemi Salazar,0,0,1,0,1,1,low
+geels|norbert,Norbert J. Geels,0,0,1,0,1,1,low
+nagata|noriyuki,Noriyuki Nagata,0,0,1,0,1,1,low
+lopez|nuria,Núria López,0,0,1,0,1,1,low
+wahab|o,O. J. Wahab,0,0,0,1,1,1,medium
+carvalho|o,O. Quinn Carvalho,0,0,1,0,1,1,medium
+jurchescu|oana,Oana D. Jurchescu,0,0,0,1,1,1,low
+matselko|oksana,Oksana Matselko,0,0,1,0,1,1,low
+borkiewicz|olaf,Olaf J. Borkiewicz,0,0,1,0,1,1,low
+hansen|ole,Ole Hansen,0,0,1,0,1,1,low
+poluektov|oleg,Oleg G. Poluektov,0,0,1,0,1,1,low
+prezhdo|oleg,Oleg V. Prezhdo,0,0,1,0,1,1,low
+voznyy|oleksandr,Oleksandr Voznyy,0,0,1,0,1,1,low
+nevskyi|oleksii,Oleksii Nevskyi,0,0,1,0,1,1,low
+kasian|olga,Olga Kasian,0,0,1,0,1,1,low
+safonova|olga,Olga V. Safonova,0,0,1,0,1,1,low
+schmidt|oliver,Oliver G. Schmidt,0,0,1,0,1,1,low
+lugier|olivier,Olivier C. M. Lugier,0,0,1,0,1,1,low
+diat|olivier,Olivier Diat,0,0,1,0,1,1,low
+dubrunfaut|olivier,Olivier Dubrunfaut,0,0,1,0,1,1,low
+fontaine|olivier,Olivier Fontaine,0,0,1,0,1,1,low
+kodra|oltion,Oltion Kodra,0,0,1,0,1,1,low
+guerra|omar,Omar J Guerra,0,0,0,1,1,1,low
+erezcohen|omer,Omer Erez-Cohen,0,0,1,0,1,1,low
+vanderheijden|onno,Onno van der Heijden,0,0,1,0,1,1,low
+raskin|ortal,Ortal Raskin,0,0,1,0,1,1,low
+sakata|osami,Osami Sakata,0,0,1,0,1,1,low
+karni|ouri,Ouri Karni,0,0,1,0,1,1,low
+ozden|a,"Ozden, A.",0,0,1,0,1,1,medium
+sel|ozlem,Ozlem Sel,0,0,1,0,1,1,low
+larregaray|p,P. Larrégaray,0,0,1,0,1,1,medium
+jimenez|pablo,Pablo Collantes Jiménez,0,0,1,0,1,1,low
+ferreiraaparicio|paloma,Paloma Ferreira-Aparicio,0,0,1,0,1,1,low
+cignoni|paolo,Paolo Cignoni,0,0,1,0,1,1,low
+ciocci|paolo,Paolo Ciocci,0,0,1,0,1,1,low
+falcaro|paolo,Paolo Falcaro,0,0,1,0,1,1,low
+shah|parin,Parin N. Shah,0,0,1,0,1,1,low
+kaiser|pascal,Pascal Kaiser,0,0,1,0,1,1,low
+telaar|pascal,Pascal Telaar,0,0,1,0,1,1,low
+launois|pascale,Pascale Launois,0,0,1,0,1,1,low
+jannasch|patric,Patric Jannasch,0,0,1,0,1,1,low
+szabo|patric,Patric Szabo,0,0,1,0,1,1,low
+scheurle|patricia,Patricia I. Scheurle,0,0,1,0,1,1,low
+lomker|patrick,Patrick Lömker,0,0,1,0,1,1,low
+ober|patrick,Patrick Ober,0,0,1,0,1,1,low
+rozier|patrick,Patrick Rozier,0,0,1,0,1,1,low
+elkhoury|patrick,Patrick Z. El-Khoury,0,0,0,1,1,1,low
+nunes|patricia,Patrícia M. Nunes,0,0,0,1,1,1,low
+kempler|paul,Paul A. Kempler,0,0,1,0,1,1,low
+beer|paul,Paul D. Beer,0,0,1,0,1,1,low
+fennell|paul,Paul Fennell,0,0,0,1,1,1,low
+hurley|paul,Paul K. Hurley,0,0,1,0,1,1,low
+cherepanov|pavel,Pavel Cherepanov,0,0,1,0,1,1,low
+juhas|pavol,Pavol Juhás,0,0,1,0,1,1,low
+kumar|pawan,Pawan Kumar,0,0,1,0,1,1,low
+paoprasert|peerasak,Peerasak Paoprasert,0,0,1,0,1,1,low
+wu|pei,Pei Wu,0,0,1,0,1,1,high
+zhang|pei,Pei Zhang,0,0,1,0,1,1,high
+jiang|peie,Peie Jiang,0,0,1,0,1,1,high
+tong|peifei,Peifei Tong,0,0,1,0,1,1,low
+chen|peining,Peining Chen,0,0,1,0,1,1,high
+zuo|peipei,Peipei Zuo,0,0,0,1,1,1,low
+xiao|peitao,Peitao Xiao,0,0,1,0,1,1,high
+hou|peiyu,Peiyu Hou,0,0,1,0,1,1,low
+cheng|peng,Peng Cheng,0,0,1,0,1,1,high
+fang|peng,Peng Fang,0,0,1,0,1,1,low
+liu|peng,Peng Fei Liu,0,0,1,0,1,1,high
+yang|peng,Peng Yang,0,0,1,0,1,1,high
+zeng|peng,Peng Zeng,0,0,1,0,1,1,high
+zhang|pengbo,Pengbo Zhang,0,0,1,0,1,1,high
+fang|pengda,Pengda Fang,0,0,1,0,1,1,low
+su|pengfei,Pengfei Su,0,0,1,0,1,1,high
+wei|pengfei,Pengfei Wei,0,0,0,1,1,1,high
+yan|pengfei,Pengfei Yan,0,0,1,0,1,1,low
+yang|pengfei,Pengfei Yang,0,0,1,0,1,1,high
+yu|pengfei,Pengfei Yu,0,0,1,0,1,1,high
+zhang|penghui,Penghui Zhang,0,0,1,0,1,1,high
+shang|pengna,Pengna Shang,0,0,1,0,1,1,low
+xie|pengpeng,Pengpeng Xie,0,0,1,0,1,1,high
+bi|pengqing,Pengqing Bi,0,0,1,0,1,1,low
+xu|pengtao,Pengtao Xu,0,0,0,1,1,1,high
+pennycook|s,"Pennycook, S.J.",0,0,1,0,1,1,medium
+stenstad|per,Per M. Stenstad,0,0,1,0,1,1,low
+morgen|per,Per Morgen,0,0,1,0,1,1,low
+zahl|percy,Percy Zahl,0,0,1,0,1,1,low
+devo|perry,Perry Devo,0,0,1,0,1,1,low
+barnes|pete,Pete Barnes,0,0,0,1,1,1,low
+aken|peter,Peter A. Aken,0,0,1,0,1,1,low
+bogdanoff|peter,Peter Bogdanoff,0,0,1,0,1,1,low
+buschbaum|peter,Peter Müller- Buschbaum,0,0,1,0,1,1,low
+pintauro|peter,Peter N. Pintauro,0,0,1,0,1,1,low
+bazianos|peter,Peter P. Bazianos,0,0,1,0,1,1,low
+sushko|peter,Peter V. Sushko,0,0,1,0,1,1,low
+zapol|peter,Peter Zapol,0,0,1,0,1,1,low
+apostol|petru,Petru Apostol,0,0,1,0,1,1,low
+strom|petter,Petter Ström,0,0,1,0,1,1,low
+deluna|phil,Phil De Luna,0,0,1,0,1,1,low
+minnmann|philip,Philip Minnmann,0,0,1,0,1,1,low
+wollburg|philip,Philip Wollburg,0,0,0,1,1,1,low
+rose|philipp,Philipp Röse,0,0,1,0,1,1,low
+sautet|philippe,Philippe Sautet,0,0,1,0,1,1,low
+lamoureux|philomena,Philomena Schlexer Lamoureux,0,0,1,0,1,1,low
+phung|n,"Phung, N.",0,0,1,0,1,1,medium
+canepa|pieremanuele,Pieremanuele Canepa,0,0,1,0,1,1,low
+vecchi|pierpaolo,Pierpaolo Vecchi,0,0,1,0,1,1,low
+florian|pierre,Pierre Florian,0,0,1,0,1,1,low
+levecque|pieter,Pieter B. J. Levecque,0,0,1,0,1,1,low
+lopes|pietro,Pietro P. Lopes,0,0,1,0,1,1,low
+lu|ping,Ping Lu,0,0,1,0,1,1,high
+sun|pingchuan,Pingchuan Sun,0,0,1,0,1,1,high
+yang|pingxiong,Pingxiong Yang,0,0,1,0,1,1,high
+rao|pinhua,Pinhua Rao,0,0,1,0,1,1,low
+clark|pip,Pip C. J. Clark,0,0,1,0,1,1,low
+chauhan|piyush,Piyush Chauhan,0,0,1,0,1,1,low
+atanassov|plamen,Plamen Atanassov,0,0,1,0,1,1,low
+chien|pohsiu,Po-Hsiu Chien,0,0,1,0,1,1,low
+patel|prajay,Prajay Patel,0,0,1,0,1,1,low
+das|prasenjit,Prasenjit Das,0,0,1,0,1,1,low
+patil|prathamesh,Prathamesh Patil,0,0,1,0,1,1,low
+bista|pravash,Pravash Bista,0,0,1,0,1,1,low
+sharma|preetam,Preetam K. Sharma,0,0,1,0,1,1,low
+moerland|pricilla,Pricilla Moerland,0,0,1,0,1,1,low
+pandey|priya,Priya Pandey,0,0,1,0,1,1,low
+priyadarshini|p,"Priyadarshini, P.",0,0,1,0,1,1,medium
+balasubramanian|priyadharshini,Priyadharshini Balasubramanian,0,0,1,0,1,1,low
+zhang|pu,Pu Zhang,0,0,1,0,1,1,high
+low|qi,Qi Hang Low,0,0,1,0,1,1,low
+li|qi,Qi Li,0,0,1,0,1,1,high
+liang|qi,Qi Liang,0,0,1,0,1,1,high
+lu|qi,Qi Lu,0,0,1,0,1,1,high
+qian|qi,Qi Qian,0,0,0,1,1,1,low
+zhang|qi,Qi Zhang,0,0,1,0,1,1,high
+chen|qifa,Qi-Fa Chen,0,0,1,0,1,1,high
+pan|qianfeng,Qianfeng Pan,0,0,1,0,1,1,high
+liu|qiang,Qiang Liu,0,0,1,0,1,1,high
+zhuang|qiang,Qiang Zhuang,0,0,1,0,1,1,low
+lan|qianqian,Qianqian Lan,0,0,1,0,1,1,low
+lan|qiao,Qiao Lan,0,0,1,0,1,1,low
+ni|qiao,Qiao Ni,0,0,1,0,1,1,low
+zhang|qiaobao,Qiaobao Zhang,0,0,1,0,1,1,high
+kang|qiaoling,Qiaoling Kang,0,0,1,0,1,1,high
+wang|qiaoran,Qiaoran Wang,0,0,1,0,1,1,high
+li|qichang,Qichang Li,0,0,1,0,1,1,high
+li|qihao,Qihao Li,0,0,1,0,1,1,high
+zhang|qilong,Qilong Zhang,0,0,1,0,1,1,high
+yang|qimeng,Qimeng Yang,0,0,1,0,1,1,high
+xu|qin,Qin Xu,0,0,1,0,1,1,high
+liang|qing,Qing Liang,0,0,1,0,1,1,high
+xu|qing,Qing Xu,0,0,1,0,1,1,high
+zhao|qing,Qing Zhao,0,0,1,0,1,1,high
+fu|qingfeng,Qingfeng Fu,0,0,1,0,1,1,low
+li|qingfeng,Qingfeng Li,0,0,1,0,1,1,high
+liu|qinghua,Qinghua Liu,0,0,1,0,1,1,high
+liao|qingliang,Qingliang Liao,0,0,1,0,1,1,low
+wen|qinglin,Qinglin Wen,0,0,1,0,1,1,low
+cheng|qingqing,Qingqing Cheng,0,0,1,0,1,1,high
+jia|qingqing,Qingqing Jia,0,0,1,0,1,1,low
+zheng|qingyuan,Qingyuan Zheng,0,0,0,1,1,1,high
+ren|qinyi,Qinyi Ren,0,0,1,0,1,1,high
+liu|qirong,Qirong Liu,0,0,1,0,1,1,high
+yan|qisheng,Qisheng Yan,0,0,1,0,1,1,low
+zhang|qiubo,Qiubo Zhang,0,0,0,1,1,1,high
+jiang|qiuhong,Qiuhong Jiang,0,0,1,0,1,1,high
+wei|qiulong,Qiulong Wei,0,0,1,0,1,1,high
+zhang|quan,Quan Zhang,0,0,1,0,1,1,high
+dai|quanbin,Quanbin Dai,0,0,0,1,1,1,low
+ma|quanwei,Quanwei Ma,0,0,1,0,1,1,high
+siberie|quentin,Quentin Siberie,0,0,1,0,1,1,low
+sun|qujiang,Qujiang Sun,0,0,1,0,1,1,high
+evans|r,R. Colby Evans,0,0,1,0,1,1,medium
+kruger|r,R. Krüger,0,0,1,0,1,1,medium
+berg|r,R. W. Berg,0,0,1,0,1,1,medium
+starr|rachel,Rachel L. Starr,0,0,1,0,1,1,low
+bors|radu,Radu Bors,0,0,1,0,1,1,low
+borkowski|rafal,Rafal E. Dunin- Borkowski,0,0,1,0,1,1,low
+mushi|rahul,Rahul Mushi,0,0,0,1,1,1,low
+islam|raisul,Raisul Islam,0,0,1,0,1,1,low
+antony|rajini,Rajini P. Antony,0,0,1,0,1,1,low
+kumal|raju,Raju R. Kumal,0,0,1,0,1,1,low
+tufa|ramato,Ramato Ashu Tufa,0,0,1,0,1,1,low
+singh|ramesh,Ramesh K. Singh,0,0,1,0,1,1,low
+li|ran,Ran Li,0,0,1,0,1,1,high
+vijayaraghavan|ratheesh,Ratheesh K Vijayaraghavan,0,0,1,0,1,1,low
+brown|rebecca,Rebecca Brown,0,0,1,0,1,1,low
+kas|recep,Recep Kas,0,0,1,0,1,1,low
+rech|b,"Rech, B.",0,0,1,0,1,1,medium
+kluge|regina,Regina M. Kluge,0,0,1,0,1,1,low
+gannon|renae,Renae N. Gannon,0,0,1,0,1,1,low
+sampaio|renato,Renato N. Sampaio,0,0,1,0,1,1,low
+delmelle|renaud,Renaud Delmelle,0,0,1,0,1,1,low
+banaresalcantara|rene,René Bañares-Alcántara,0,0,1,0,1,1,low
+dong|renhao,Renhao Dong,0,0,1,0,1,1,high
+lin|renxing,Renxing Lin,0,0,0,1,1,1,high
+ma|renzhi,Renzhi Ma,0,0,1,0,1,1,high
+shahbazianyassar|reza,Reza Shahbazian-Yassar24,0,0,1,0,1,1,low
+ocello|riccardo,Riccardo Ocello,0,0,1,0,1,1,low
+zaffaroni|riccardo,Riccardo Zaffaroni,0,0,1,0,1,1,low
+ricciardulli|t,"Ricciardulli, T.",0,0,1,0,1,1,medium
+tilley|richard,Richard D. Tilley,0,0,1,0,1,1,low
+may|richard,Richard May,0,0,1,0,1,1,low
+haid|richard,Richard W. Haid,0,0,1,0,1,1,low
+thomas|rico,Rico Thomas,0,0,1,0,1,1,low
+snitkoffsol|rifael,Rifael Z. Snitkoff-Sol,0,0,0,1,1,1,low
+risch|p,"Risch, P.",0,0,1,0,1,1,medium
+bagheri|robabeh,Robabeh Bagheri,0,0,1,0,1,1,low
+house|robert,Robert A. House,0,0,0,1,1,1,low
+crabtree|robert,Robert H. Crabtree,0,0,1,0,1,1,low
+hein|robert,Robert Hein,0,0,1,0,1,1,low
+hurt|robert,Robert Hurt,0,0,1,0,1,1,low
+gilliard|robert,Robert J. Gilliard,0,0,1,0,1,1,low
+nielsen|robert,Robert J. Nielsen,0,0,1,0,1,1,low
+sacci|robert,Robert L. Sacci,0,0,1,0,1,1,low
+kennedy|robert,Robert M. Kennedy,0,0,1,0,1,1,low
+sanz|robert,Robert Sanz,0,0,1,0,1,1,low
+seidel|robert,Robert Seidel,0,0,1,0,1,1,low
+vasquez|robert,Robert Vasquez,0,0,1,0,1,1,low
+wenisch|robert,Robert Wenisch,0,0,1,0,1,1,low
+fabbri|roberta,Roberta Fabbri,0,0,0,1,1,1,low
+girod|robin,Robin Girod,0,0,0,1,1,1,low
+fischer|roland,Roland A. Fischer,0,0,1,0,1,1,low
+schierholz|roland,Roland Schierholz,0,0,1,0,1,1,low
+chakraborty|romit,Romit Chakraborty,0,0,1,0,1,1,low
+shprints|ron,Ron Shprints,0,0,1,0,1,1,low
+ren|rong,Rong Ren,0,0,1,0,1,1,high
+xu|rong,Rong Xu,0,0,1,0,1,1,high
+zhang|rong,Rong Zhang,0,0,1,0,1,1,high
+zhang|rongchun,Rongchun Zhang,0,0,1,0,1,1,high
+liu|rongji,Rongji Liu,0,0,1,0,1,1,high
+bagacki|rory,Rory Bagacki,0,0,1,0,1,1,low
+yivlialin|rossella,Rossella Yivlialin,0,0,1,0,1,1,low
+irani|rowshanak,Rowshanak Irani,0,0,1,0,1,1,low
+rossi|ruggero,Ruggero Rossi,0,0,0,1,1,1,low
+bao|rui,Rui Bao,0,0,1,0,1,1,low
+guo|rui,Rui Guo,0,0,1,0,1,1,high
+huang|rui,Rui Huang,0,0,1,0,1,1,high
+jiang|rui,Rui Jiang,0,0,1,0,1,1,high
+si|rui,Rui Si,0,0,1,0,1,1,low
+yan|rui,Rui Yan,0,0,1,0,1,1,low
+zeng|rui,Rui Zeng,0,0,1,0,1,1,high
+zhang|rui,Rui Zhang,0,0,0,1,1,1,high
+wang|ruijie,Ruijie Wang,0,0,1,0,1,1,high
+pan|ruijun,Ruijun Pan,0,0,1,0,1,1,high
+pang|ruilvjing,Ruilvjing Pang,0,0,1,0,1,1,low
+liu|ruiyuan,Ruiyuan Liu,0,0,1,0,1,1,high
+chen|ruizhe,Ruizhe Chen,0,0,1,0,1,1,high
+qin|runzhi,Runzhi Qin,0,0,1,0,1,1,low
+yang|ruoou,Ruoou Yang,0,0,0,1,1,1,high
+pei|ruoqi,Ruoqi Pei,0,0,1,0,1,1,low
+lin|ruoqian,Ruoqian Lin,0,0,0,1,1,1,high
+fang|ruyi,Ruyi Fang,0,0,1,0,1,1,low
+manso|ryan,Ryan H. Manso,0,0,1,0,1,1,low
+kingsburyc|ryan,Ryan Kingsbury[c],0,0,1,0,1,1,low
+richards|ryan,Ryan M. Richards,0,0,1,0,1,1,low
+jansonius|ryan,Ryan P. Jansonius,0,0,1,0,1,1,low
+wiser|ryan,Ryan Wiser,0,0,0,1,1,1,low
+witzke|ryan,Ryan Witzke,0,0,1,0,1,1,low
+takata|ryo,Ryo Takata,0,0,1,0,1,1,low
+senga|ryosuke,Ryosuke Senga,0,0,0,1,1,1,low
+wycisk|ryszard,Ryszard J. Wycisk,0,0,1,0,1,1,low
+uchida|ryusuke,Ryusuke Uchida,0,0,1,0,1,1,low
+katoh|ryuzi,Ryuzi Katoh,0,0,1,0,1,1,low
+eichel|rudigera,Rüdiger-A. Eichel,0,0,1,0,1,1,low
+diesing|s,S. Diesing,0,0,0,1,1,1,medium
+hardisty|s,S. S. Hardisty,0,0,1,0,1,1,medium
+tirosh|s,S. Tirosh,0,0,1,0,1,1,medium
+corby|sacha,Sacha Corby,0,0,1,0,1,1,low
+bauers|sage,Sage R. Bauers,0,0,1,0,1,1,low
+daemi|sahar,Sahar Daemi,0,0,0,1,1,1,low
+bag|saikat,Saikat Bag,0,0,1,0,1,1,low
+liu|sailin,Sailin Liu,0,0,1,0,1,1,high
+bsoulhaj|saja,Saja Bsoul-Haj,0,0,1,0,1,1,low
+abbas|saleem,Saleem Abbas,0,0,1,0,1,1,low
+hillman|sam,Sam A. J. Hillman,0,0,1,0,1,1,low
+sampath|a,"Sampath, A.",0,0,1,0,1,1,medium
+mollick|samraj,Samraj Mollick,0,0,0,1,1,1,low
+eisenberg|samuel,Samuel Eisenberg,0,0,1,0,1,1,low
+cobb|samuel,Samuel J. Cobb,0,0,0,1,1,1,low
+neyens|samuel,Samuel Neyens,0,0,0,1,1,1,low
+somerville|samuel,Samuel V. Somerville,0,0,1,0,1,1,low
+lee|sang,Sang Moon Lee,0,0,1,0,1,1,high
+senanayake|sanjaya,Sanjaya D. Senanayake,0,0,1,0,1,1,low
+chaudhuri|santanu,Santanu Chaudhuri2627,0,0,1,0,1,1,low
+pattanayak|santanu,Santanu Pattanayak,0,0,1,0,1,1,low
+ponja|sapna,Sapna D. Ponja,0,0,1,0,1,1,low
+ramesh|sapna,Sapna L. Ramesh,0,0,0,1,1,1,low
+cavaliere|sara,Sara Cavaliere□,0,0,1,0,1,1,low
+reardon|sara,Sara Reardon,0,0,0,1,1,1,low
+holmes|sarah,Sarah E. Holmes,0,0,1,0,1,1,low
+zaccarine|sarah,Sarah F. Zaccarine,0,0,1,0,1,1,low
+stewart|sarah,Sarah Stewart,0,0,1,0,1,1,low
+impeng|sarawoot,Sarawoot Impeng,0,0,1,0,1,1,low
+bureekaew|sareeya,Sareeya Bureekaew,0,0,1,0,1,1,low
+saddeler|sascha,Sascha Saddeler,0,0,1,0,1,1,low
+shaik|sason,Sason Shaik,0,0,1,0,1,1,low
+nihonyanagi|satoshi,Satoshi Nihonyanagi,0,0,1,0,1,1,low
+uchida|sayaka,Sayaka Uchida,0,0,1,0,1,1,low
+schlatter|o,"Schlatter, O.",0,0,1,0,1,1,medium
+schmid|m,"Schmid, M.",0,0,1,0,1,1,medium
+snyder|scott,Scott A. Snyder,0,0,1,0,1,1,low
+anderson|scott,Scott L. Anderson,0,0,1,0,1,1,low
+monaghan|scott,Scott Monaghan,0,0,1,0,1,1,low
+sandstrom|sean,Sean K. Sandstrom,0,0,1,0,1,1,low
+heffernan|sean,Sean M. J. Heffernan,0,0,1,0,1,1,low
+oener|sebastian,Sebastian Z. Oener,0,0,1,0,1,1,low
+rosini|sebastien,Sebastien Rosini,0,0,1,0,1,1,low
+sedighianrasouli|a,"Sedighian Rasouli, A.",0,0,1,0,1,1,medium
+chee|see,See Wee Chee,0,0,1,0,1,1,low
+sugawara|seiho,Seiho Sugawara,0,0,1,0,1,1,low
+alayoglu|selim,Selim Alayoglu,0,0,1,0,1,1,low
+wang|sen,Sen Wang,0,0,0,1,1,1,high
+chang|seo,Seo Hyoung Chang,0,0,0,1,1,1,low
+lee|seokhee,Seokhee Lee,0,0,1,0,1,1,high
+kim|seong,Seong Shik Kim,0,0,1,0,1,1,high
+park|seonghyeok,Seonghyeok Park,0,0,1,0,1,1,high
+ko|seongjae,Seongjae Ko,0,0,0,1,1,1,low
+kwon|seontaek,Seontaek Kwon,0,0,1,0,1,1,low
+durandvidal|serge,Serge Durand-Vidal,0,0,1,0,1,1,low
+tsarev|sergey,Sergey A. Tsarev,0,0,1,0,1,1,low
+aldoshin|sergey,Sergey M. Aldoshin,0,0,1,0,1,1,low
+luchkin|sergey,Sergey Y. Luchkin,0,0,1,0,1,1,low
+bakovic|sergio,Sergio I. Perez Bakovic,0,0,1,0,1,1,low
+rojas|sergio,Sergio Rojas,0,0,0,1,1,1,low
+tosoni|sergio,Sergio Tosoni,0,0,1,0,1,1,low
+lee|seung,Seung Eun Lee,0,0,1,0,1,1,high
+hosseiny|seyed,Seyed S. Hosseiny,0,0,1,0,1,1,low
+zaman|shahid,Shahid Zaman,0,0,1,0,1,1,low
+ahmed|shamail,Shamail Ahmed,0,0,1,0,1,1,low
+yan|shan,Shan Yan,0,0,1,0,1,1,low
+chen|shang,Shang Chen,0,0,1,0,1,1,high
+jiang|shangkun,Shangkun Jiang,0,0,1,0,1,1,high
+li|shangyu,Shangyu Li,0,0,1,0,1,1,high
+li|shanlin,Shanlin Li,0,0,1,0,1,1,high
+bonke|shannon,Shannon A. Bonke,0,0,1,0,1,1,low
+zhang|shanqing,Shanqing Zhang,0,0,1,0,1,1,high
+lyu|shanzhi,Shanzhi Lyu,0,0,1,0,1,1,low
+zhang|shaoce,Shaoce Zhang,0,0,1,0,1,1,high
+chen|shaoqiang,Shaoqiang Chen,0,0,1,0,1,1,high
+zhang|shaoqing,Shaoqing Zhang,0,0,1,0,1,1,high
+ren|shaoxuan,Shaoxuan Ren,0,0,1,0,1,1,high
+wang|shaoyan,Shaoyan Wang,0,0,1,0,1,1,high
+hao|shaoyun,Shaoyun Hao,0,0,0,1,1,1,low
+bone|sharon,Sharon Bone,0,0,1,0,1,1,low
+marathe|shashidhara,Shashidhara Marathe,0,0,1,0,1,1,low
+marcott|shaun,Shaun A. Marcott,0,0,0,1,1,1,low
+baker|shefford,Shefford P. Baker,0,0,1,0,1,1,low
+bi|sheng,Sheng Bi,0,0,1,0,1,1,low
+yang|sheng,Sheng Yang,0,0,1,0,1,1,high
+huang|shenglan,Sheng-Lan Huang,0,0,1,0,1,1,high
+wang|shengnan,Shengnan Wang,0,0,1,0,1,1,high
+xu|shenzhen,Shenzhen Xu,0,0,1,0,1,1,high
+chen|shi,Shi Chen,0,0,1,0,1,1,high
+shi|h,"Shi, H.",0,0,1,0,1,1,medium
+yan|shicheng,Shicheng Yan,0,0,1,0,1,1,low
+yamazaki|shigeaki,Shigeaki Yamazaki,0,0,1,0,1,1,low
+sakurai|shigeki,Shigeki Sakurai,0,0,1,0,1,1,low
+mitsushima|shigenori,Shigenori Mitsushima,0,0,1,0,1,1,low
+liu|shijie,Shijie Liu,0,0,1,0,1,1,high
+qiu|shilun,Shilun Qiu,0,0,1,0,1,1,low
+li|shimei,Shimei Li,0,0,0,1,1,1,high
+zhou|shiming,Shiming Zhou,0,0,1,0,1,1,high
+hwang|shinjae,Shinjae Hwang,0,0,1,0,1,1,low
+otani|shinya,Shinya Otani,0,0,1,0,1,1,low
+suzuki|shinya,Shinya Suzuki,0,0,1,0,1,1,low
+huang|shiqi,Shiqi Huang,0,0,1,0,1,1,high
+wu|shiru,Shiru Wu,0,0,1,0,1,1,high
+yao|shiyan,Shiyan Yao,0,0,1,0,1,1,high
+liu|shiyang,Shiyang Liu,0,0,0,1,1,1,high
+miyanishi|shoji,Shoji Miyanishi,0,0,1,0,1,1,low
+becwar|shona,Shona M. Becwar,0,0,1,0,1,1,low
+feng|shouhua,Shouhua Feng,0,0,1,0,1,1,high
+liu|shoujie,Shoujie Liu,0,0,1,0,1,1,high
+ding|shouxiang,Shouxiang Ding,0,0,1,0,1,1,high
+chen|shu,Shu Chen,0,0,1,0,1,1,high
+wang|shu,Shu Wang,0,0,1,0,1,1,high
+lin|shuan,Shu-an Lin,0,0,1,0,1,1,high
+urashima|shuhei,Shu-hei Urashima,0,0,1,0,1,1,low
+gu|shuai,Shuai Gu,0,0,1,0,1,1,low
+qiu|shuai,Shuai Qiu,0,0,1,0,1,1,low
+kong|shuang,Shuang Kong,0,0,0,1,1,1,low
+liu|shuang,Shuang Liu,0,0,1,0,1,1,high
+yuan|shuang,Shuang Yuan,0,0,1,0,1,1,high
+wang|shuangyin,Shuangyin Wang,0,0,1,0,1,1,high
+jiao|shuhong,Shuhong Jiao,0,0,1,0,1,1,low
+ye|shuji,Shuji Ye,0,0,1,0,1,1,high
+mao|shulan,Shulan Mao,0,0,1,0,1,1,low
+li|shunning,Shunning Li,0,0,1,0,1,1,high
+yagi|shunsuke,Shunsuke Yagi,0,0,1,0,1,1,low
+sun|shuo,Shuo Sun,0,0,1,0,1,1,high
+hu|shuqi,Shuqi Hu,0,0,1,0,1,1,high
+wan|shusheng,Shusheng Wan,0,0,1,0,1,1,low
+kong|shuyi,Shuyi Kong,0,0,1,0,1,1,low
+parshotam|shyam,Shyam Parshotam,0,0,1,0,1,1,low
+jiao|sichen,Sichen Jiao,0,0,1,0,1,1,low
+wu|sicheng,Sicheng Wu,0,0,1,0,1,1,high
+subramanian|siddhartha,Siddhartha Subramanian,0,0,1,0,1,1,low
+di|sijia,Sijia Di,0,0,1,0,1,1,low
+nappini|silvia,Silvia Nappini,0,0,1,0,1,1,low
+dai|simin,Simin Dai,0,0,1,0,1,1,low
+cassegrain|simon,Simon Cassegrain,0,0,1,0,1,1,low
+jacques|simon,Simon D. M. Jacques,0,0,1,0,1,1,low
+schaper|simon,Simon J. Schaper,0,0,1,0,1,1,low
+luo|simon,Simon Luo,0,0,0,1,1,1,high
+bare|simon,Simon R. Bare,0,0,1,0,1,1,low
+pezzotti|simone,Simone Pezzotti,0,0,1,0,1,1,low
+rajappan|sinu,Sinu C. Rajappan,0,0,1,0,1,1,low
+xin|sisi,Sisi Xin,0,0,1,0,1,1,low
+wang|siwen,Siwen Wang,0,0,1,0,1,1,high
+hu|sixia,Sixia Hu,0,0,1,0,1,1,high
+zhang|sixie,Sixie Zhang,0,0,1,0,1,1,high
+gimenez|sixto,Sixto Giménez,0,0,1,0,1,1,low
+gu|siyong,Siyong Gu,0,0,1,0,1,1,low
+guo|siyu,Siyu Guo,0,0,1,0,1,1,high
+zhao|siyu,Siyu Zhao,0,0,1,0,1,1,high
+li|siyuan,Siyuan Li,0,0,1,0,1,1,high
+skroblin|d,"Skroblin, D.",0,0,1,0,1,1,medium
+nemsak|slavomir,Slavomír Nemšák,0,0,1,0,1,1,low
+smith|j,"Smith, J.A.",0,0,1,0,1,1,medium
+mallapaty|smriti,Smriti Mallapaty,0,0,0,1,1,1,low
+akhade|sneha,Sneha A. Akhade,0,0,1,0,1,1,low
+shubertzuleta|sofia,Sofia Shubert-Zuleta,0,0,1,0,1,1,low
+abbou|sofyane,Sofyane Abbou,0,0,1,0,1,1,low
+oyakhire|solomon,Solomon T. Oyakhire,0,0,1,0,1,1,low
+fang|song,Song Ru Fang,0,0,1,0,1,1,low
+zhang|song,Song Zhang,0,0,1,0,1,1,high
+bao|songsong,Song-Song Bao,0,0,1,0,1,1,low
+wang|songcan,Songcan Wang,0,0,1,0,1,1,high
+hwang|sooyeon,Sooyeon Hwang,0,0,1,0,1,1,low
+weng|sophia,Sophia Weng,0,0,1,0,1,1,low
+scott|soren,Soren B. Scott,0,0,1,0,1,1,low
+narayan|sri,Sri R. Narayan,0,0,1,0,1,1,low
+bent|stacey,Stacey F. Bent,0,0,1,0,1,1,low
+stannowski|b,"Stannowski, B.",0,0,1,0,1,1,medium
+glover|starla,Starla D. Glover,0,0,1,0,1,1,low
+weber|stefan,Stefan A. L. Weber,0,0,1,0,1,1,low
+diekhofer|stefan,Stefan Diekhöfer,0,0,1,0,1,1,low
+ingenhoven|stefan,Stefan Ingenhoven,0,0,1,0,1,1,low
+ringe|stefan,Stefan Ringe,0,0,1,0,1,1,low
+fischer|stephan,Stephan Fischer,0,0,1,0,1,1,low
+irle|stephan,Stephan Irle,0,0,1,0,1,1,low
+weitzner|stephen,Stephen E. Weitzner,0,0,1,0,1,1,low
+golledge|stephen,Stephen Golledge,0,0,1,0,1,1,low
+selkowitz|stephen,Stephen Selkowitz,0,0,0,1,1,1,low
+heald|steve,Steve M. Heald,0,0,1,0,1,1,low
+spurgeon|steven,Steven R. Spurgeon,0,0,1,0,1,1,low
+king|steven,Steven T. King,0,0,1,0,1,1,low
+stolterfoht|m,"Stolterfoht, M.",0,0,1,0,1,1,medium
+kim|su,Su Jae Kim,0,0,0,1,1,1,high
+nandy|subhajit,Subhajit Nandy,0,0,1,0,1,1,low
+lee|subin,Subin Lee,0,0,1,0,1,1,high
+liu|sufu,Sufu Liu,0,0,1,0,1,1,high
+cao|sujiao,Sujiao Cao,0,0,1,0,1,1,high
+das|sujit,Sujit Das,0,0,1,0,1,1,low
+hong|sukwon,Sukwon Hong,0,0,1,0,1,1,low
+verma|sumit,Sumit Verma,0,0,1,0,1,1,low
+watanabe|sumitaka,Sumitaka Watanabe,0,0,1,0,1,1,low
+yoon|sun,Sun Geun Yoon,0,0,1,0,1,1,high
+choi|sung,Sung Mook Choi,0,0,1,0,1,1,high
+kim|sung,Sung Won Kim,0,0,1,0,1,1,high
+park|sunghak,Sunghak Park,0,0,0,1,1,1,high
+kim|sungjun,Sungjun Kim,0,0,0,1,1,1,high
+kim|sungwon,Sungwon Kim,0,0,1,0,1,1,high
+heo|sungyeon,Sungyeon Heo,0,0,1,0,1,1,low
+thevuthasan|suntharampillai,Suntharampillai Thevuthasan,0,0,1,0,1,1,low
+cheema|suraj,Suraj S. Cheema,0,0,0,1,1,1,low
+singh|suryansh,Suryansh Singh,0,0,1,0,1,1,low
+zhu|suyun,Suyun Zhu,0,0,1,0,1,1,high
+pylypenko|svitlana,Svitlana Pylypenko,0,0,1,0,1,1,low
+escribano|sylvie,Sylvie Escribano,0,0,1,0,1,1,low
+katayama|syota,Syota Katayama,0,0,1,0,1,1,low
+bouwens|t,T. Bouwens,0,0,0,1,1,1,medium
+stovall|t,T. Nathan Stovall,0,0,1,0,1,1,medium
+kong|taehoon,Tae-Hoon Kong,0,0,1,0,1,1,low
+jeon|taehwa,Taehwa Jeon,0,0,0,1,1,1,low
+kuo|taijung,Tai-Jung Kuo,0,0,1,0,1,1,low
+matsui|taisuke,Taisuke Matsui,0,0,1,0,1,1,low
+zhu|taizhong,Taizhong Zhu,0,0,1,0,1,1,high
+seki|takakazu,Takakazu Seki,0,0,1,0,1,1,low
+imaoka|takane,Takane Imaoka,0,0,1,0,1,1,low
+gunji|takao,Takao Gunji,0,0,1,0,1,1,low
+hisatomi|takashi,Takashi Hisatomi,0,0,1,0,1,1,low
+ohsaka|takeo,Takeo Ohsaka,0,0,1,0,1,1,low
+sekimoto|takeyuki,Takeyuki Sekimoto,0,0,1,0,1,1,low
+varga|tamas,Tamas Varga,0,0,1,0,1,1,low
+gallo|tamires,Tamires Gallo,0,0,1,0,1,1,low
+tang|tang,Tang Tang,0,0,1,0,1,1,high
+benedetti|tania,Tania M. Benedetti,0,0,1,0,1,1,low
+rodenas|tania,Tania Ródenas,0,0,1,0,1,1,low
+geng|tanja,Tanja Geng,0,0,1,0,1,1,low
+chakraborty|tanmoy,Tanmoy Chakraborty,0,0,1,0,1,1,low
+ronson|tanya,Tanya K. Ronson,0,0,1,0,1,1,low
+cai|tao,Tao Cai,0,0,1,0,1,1,high
+cheng|tao,Tao Cheng,0,0,1,0,1,1,high
+dai|tao,Tao Dai,0,0,0,1,1,1,low
+deng|tao,Tao Deng,0,0,1,0,1,1,high
+wu|tao,Tao Wu,0,0,1,0,1,1,high
+zhang|tao,Tao Zhang,0,0,1,0,1,1,high
+zhuang|taotao,Taotao Zhuang,0,0,1,0,1,1,low
+ishihara|tatsumi,Tatsumi Ishihara,0,0,1,0,1,1,low
+taylor|m,"Taylor, M.K.",0,0,1,0,1,1,medium
+tessner|ted,Ted Tessner,0,0,1,0,1,1,low
+vegge|tejs,Tejs Vegge,0,0,1,0,1,1,low
+debela|tekalign,Tekalign T. Debela,0,0,1,0,1,1,low
+napporn|teko,Teko Napporn,0,0,1,0,1,1,low
+cui|tengda,Tengda Cui,0,0,1,0,1,1,low
+headgordon|teresa,Teresa Head-Gordon,0,0,1,0,1,1,low
+yamamoto|teruaki,Teruaki Yamamoto,0,0,1,0,1,1,low
+honma|tetsuo,Tetsuo Honma,0,0,1,0,1,1,low
+tano|tetsuro,Tetsuro Tano,0,0,1,0,1,1,low
+theile|c,"Theile, C.",0,0,1,0,1,1,medium
+mercy|thelakkattu,Thelakkattu Devassy Mercy,0,0,1,0,1,1,low
+agapie|theodor,Theodor Agapie,0,0,1,0,1,1,low
+phan|thi,Thi Binh Phan,0,0,1,0,1,1,low
+nguyen|thi,Thi Van Anh Nguyen,0,0,1,0,1,1,low
+encinas|thierry,Thierry Encinas,0,0,1,0,1,1,low
+ferber|thimo,Thimo H. Ferber,0,0,1,0,1,1,low
+batchelor|thomas,Thomas A. A. Batchelor,0,0,1,0,1,1,low
+alaan|thomas,Thomas Alaan,0,0,1,0,1,1,low
+backer|thomas,Thomas Bäcker,0,0,1,0,1,1,low
+bein|thomas,Thomas Bein,0,0,1,0,1,1,low
+defferriere|thomas,Thomas Defferriere,0,0,1,0,1,1,low
+ericson|thomas,Thomas Ericson,0,0,1,0,1,1,low
+ludwig|thomas,Thomas Ludwig,0,0,1,0,1,1,low
+moehl|thomas,Thomas Moehl,0,0,1,0,1,1,low
+mullan|thomas,Thomas Mullan,0,0,1,0,1,1,low
+quast|thomas,Thomas Quast,0,0,1,0,1,1,low
+turek|thomas,Thomas Turek,0,0,1,0,1,1,low
+liu|tian,Tian Liu,0,0,1,0,1,1,high
+yang|tian,Tian Yang,0,0,1,0,1,1,high
+zheng|tian,Tian Zheng,0,0,1,0,1,1,high
+sun|tianjiang,Tianjiang Sun,0,0,1,0,1,1,high
+wang|tianlei,Tianlei Wang,0,0,1,0,1,1,high
+liu|tianli,Tianli Liu,0,0,1,0,1,1,high
+lv|tianshi,Tianshi Lv,0,0,1,0,1,1,high
+ning|tianshu,Tianshu Ning,0,0,1,0,1,1,low
+li|tianshui,Tianshui Li,0,0,1,0,1,1,high
+li|tianyang,Tianyang Li,0,0,1,0,1,1,high
+kou|tianyi,Tianyi Kou,0,0,1,0,1,1,low
+li|tianyi,Tianyi Li,0,0,1,0,1,1,high
+li|tianyu,Tianyu Li,0,0,1,0,1,1,high
+zhu|tianyu,Tianyu Zhu,0,0,1,0,1,1,high
+wang|tiefeng,Tiefeng Wang,0,0,0,1,1,1,high
+lee|tienlin,Tien-Lin Lee,0,0,1,0,1,1,high
+kaspar|tiffany,Tiffany C. Kaspar,0,0,1,0,1,1,low
+schlotter|tilman,Tilman Schlotter,0,0,1,0,1,1,low
+eldred|tim,Tim B. Eldred,0,0,1,0,1,1,low
+starr|tim,Tim Starr,0,0,1,0,1,1,low
+lazaridis|timon,Timon Lazaridis,0,0,0,1,1,1,low
+davenport|timothy,Timothy C. Davenport,0,0,1,0,1,1,low
+clark|timothy,Timothy Clark,0,0,1,0,1,1,low
+ma|ting,Ting Ma,0,0,0,1,1,1,high
+chan|tingshan,Ting-Shan Chan,0,0,1,0,1,1,low
+wang|tingyun,Ting-Yun Wang,0,0,1,0,1,1,high
+wang|tingsheng,Tingsheng Wang,0,0,1,0,1,1,high
+zhao|tingting,Tingting Zhao,0,0,0,1,1,1,high
+montini|tiziano,Tiziano Montini,0,0,1,0,1,1,low
+loffler|tobias,Tobias Löffler,0,0,1,0,1,1,low
+morawietz|tobias,Tobias Morawietz,0,0,1,0,1,1,low
+goossens|tom,Tom Goossens,0,0,1,0,1,1,low
+edvinsson|tomas,Tomas Edvinsson,0,0,1,0,1,1,low
+youngman|tomas,Tomas H. Youngman,0,0,1,0,1,1,low
+zambelli|tomaso,Tomaso Zambelli,0,0,1,0,1,1,low
+klucznik|tomasz,Tomasz Klucznik,0,0,1,0,1,1,low
+kosmala|tomasz,Tomasz Kosmala,0,0,0,1,1,1,low
+higashi|tomohiro,Tomohiro Higashi,0,0,1,0,1,1,low
+suzuki|tomohiro,Tomohiro Suzuki,0,0,1,0,1,1,low
+saito|tomonori,Tomonori Saito,0,0,1,0,1,1,low
+kawaguchi|tomoya,Tomoya Kawaguchi,0,0,1,0,1,1,low
+liu|tongchao,Tongchao Liu,0,0,0,1,1,1,high
+wu|tongwei,Tongwei Wu,0,0,1,0,1,1,high
+heinz|tony,Tony F. Heinz,0,0,1,0,1,1,low
+topic|m,"Topic, M.",0,0,1,0,1,1,medium
+saatkamp|torben,Torben Saatkamp,0,0,1,0,1,1,low
+brezesinski|torsten,Torsten Brezesinski,0,0,1,0,1,1,low
+tanabe|toyokazu,Toyokazu Tanabe,0,0,1,0,1,1,low
+martin|trevor,Trevor R. Martin,0,0,1,0,1,1,low
+asset|tristan,Tristan Asset,0,0,1,0,1,1,low
+christiansen|troels,Troels Lindahl Christiansen,0,0,1,0,1,1,low
+chen|tsean,Tse-An Chen,0,0,1,0,1,1,high
+masubuchi|tsugunosuke,Tsugunosuke Masubuchi,0,0,1,0,1,1,low
+ohnishi|tsuyoshi,Tsuyoshi Ohnishi,0,0,1,0,1,1,low
+takami|tsuyoshi,Tsuyoshi Takami,0,0,1,0,1,1,low
+tang|tsz,Tsz Wing Tang,0,0,1,0,1,1,high
+haggren|tuomas,Tuomas Haggren,0,0,1,0,1,1,low
+tuul|,Tuul,0,0,1,0,1,1,medium
+quill|tyler,Tyler J. Quill,0,0,0,1,1,1,low
+hernandez|tyler,Tyler S. Hernandez,0,0,1,0,1,1,low
+shen|tzuhsien,Tzu-Hsien Shen,0,0,0,1,1,1,high
+heiz|ueli,Ueli Heiz,0,0,1,0,1,1,low
+pasaogullari|ugur,Ugur Pasaogullari,0,0,1,0,1,1,low
+lienert|ulrich,Ulrich Lienert,0,0,1,0,1,1,low
+rost|ulrich,Ulrich Rost,0,0,1,0,1,1,low
+kramm|ulrike,Ulrike I. Kramm,0,0,1,0,1,1,low
+krewer|ulrike,Ulrike Krewer,0,0,1,0,1,1,low
+unold|t,"Unold, T.",0,0,1,0,1,1,medium
+urban|j,"Urban, J.J.",0,0,1,0,1,1,medium
+morzan|uriel,Uriel N. Morzan,0,0,1,0,1,1,low
+michalczik|ursula,Ursula Michalczik,0,0,1,0,1,1,low
+premadasa|uvinduni,Uvinduni I. Premadasa,0,0,1,0,1,1,low
+oteo|uxue,Uxue Oteo,0,0,1,0,1,1,low
+nwabara|uzoma,Uzoma O. Nwabara,0,0,1,0,1,1,low
+veettil|v,V. Thazhe Veettil,0,0,1,0,1,1,medium
+migunov|vadim,Vadim Migunov,0,0,1,0,1,1,low
+deimede|valadoula,Valadoula Deimede,0,0,1,0,1,1,low
+valtchev|valentin,Valentin Valtchev,0,0,1,0,1,1,low
+fridland|valerie,Valerie Fridland,0,0,0,1,1,1,low
+vonk|vedran,Vedran Vonk,0,0,1,0,1,1,low
+honkimaki|veijo,Veijo Honkimäki,0,0,1,0,1,1,low
+sanchez|veronica,Verónica M. Sánchez,0,0,1,0,1,1,low
+snigirev|viacheslav,Viacheslav Snigirev,0,0,0,1,1,1,low
+fung|victor,Victor Fung,0,0,1,0,1,1,low
+guarochicomoreira|victor,Victor Guarochico-Moreira,0,0,1,0,1,1,low
+day|victor,Victor W. Day,0,0,1,0,1,1,low
+raj|vikalp,Vikalp Raj,0,0,0,1,1,1,low
+martin|vincent,Vincent Martin,0,0,1,0,1,1,low
+thoreton|vincent,Vincent Thoréton,0,0,1,0,1,1,low
+climent|victor,Víctor Climent,0,0,1,0,1,1,low
+efremov|vladimir,Vladimir Efremov,0,0,1,0,1,1,low
+mints|vladislav,Vladislav A. Mints,0,0,1,0,1,1,low
+koller|volkmar,Volkmar Koller,0,0,1,0,1,1,low
+klimavicius|vytautas,Vytautas Klimavicius,0,0,1,0,1,1,low
+ingram|wade,Wade F. Ingram,0,0,1,0,1,1,low
+marmisolle|waldemar,Waldemar Marmisollé,0,0,1,0,1,1,low
+drisdell|walter,Walter S. Drisdell,0,0,1,0,1,1,low
+walter|e,"Walter, E.",0,0,1,0,1,1,medium
+wahyudi|wandi,Wandi Wahyudi&,0,0,1,0,1,1,low
+zhang|wang,Wang Zhang,0,0,1,0,1,1,high
+wang|c,"Wang, C.",0,0,1,0,1,1,high
+wang|f,"Wang, F.",0,0,1,0,1,1,high
+wang|x,"Wang, X.",0,0,1,0,1,1,high
+hou|wangshu,Wangshu Hou,0,0,1,0,1,1,low
+oh|wangsuk,Wangsuk Oh,0,0,1,0,1,1,low
+lu|wanheng,Wanheng Lu,0,0,1,0,1,1,high
+song|wanjie,Wanjie Song,0,0,1,0,1,1,low
+yang|wanli,Wanli Yang•,0,0,1,0,1,1,high
+rahim|warda,Warda Rahim,0,0,1,0,1,1,low
+warmbold|a,"Warmbold, A.",0,0,1,0,1,1,medium
+cao|wei,Wei Cao,0,0,0,1,1,1,high
+chen|wei,Wei Chen,0,0,1,0,1,1,high
+li|wei,Wei Li,0,0,1,0,1,1,high
+mao|wei,Wei Mao,0,0,1,0,1,1,low
+qu|wei,Wei Qu,0,0,1,0,1,1,low
+ren|wei,Wei Ren,0,0,1,0,1,1,high
+tian|wei,Wei Tian,0,0,1,0,1,1,high
+wang|wei,Wei Wang,0,0,1,0,1,1,high
+xiao|wei,Wei Xiao,0,0,1,0,1,1,high
+zhao|wei,Wei Zhao,0,0,1,0,1,1,high
+lee|weihao,Wei-Hao Lee,0,0,1,0,1,1,high
+deng|weihua,Wei-Hua Deng,0,0,1,0,1,1,high
+huang|weiran,Wei-Ran Huang,0,0,1,0,1,1,high
+li|weixue,Wei-Xue Li,0,0,1,0,1,1,high
+chen|weiben,Weiben Chen,0,0,1,0,1,1,high
+zhang|weidong,Weidong Zhang,0,0,1,0,1,1,high
+xia|weifeng,Weifeng Xia,0,0,1,0,1,1,low
+chen|weihua,Weihua Chen,0,0,1,0,1,1,high
+zhang|weijia,Weijia Zhang,0,0,1,0,1,1,high
+yu|weilai,Weilai Yu,0,0,0,1,1,1,high
+xiao|weiping,Weiping Xiao,0,0,1,0,1,1,high
+wang|weitian,Weitian Wang,0,0,1,0,1,1,high
+cai|weiwei,Weiwei Cai,0,0,1,0,1,1,high
+zhang|weiwei,Weiwei Zhang,0,0,0,1,1,1,high
+ni|weiyan,Weiyan Ni,0,0,0,1,1,1,low
+li|weizheng,Weizheng Li,0,0,1,0,1,1,high
+wellala|n,"Wellala, N.P.N.",0,0,1,0,1,1,medium
+liu|wen,Wen Liu,0,0,1,0,1,1,high
+cheng|wenhui,Wen-Hui Cheng,0,0,1,0,1,1,high
+ke|wenjie,Wen-Jie Ke,0,0,1,0,1,1,low
+zhang|wenping,Wen-Ping Zhang,0,0,1,0,1,1,high
+cai|wenbin,Wen-bin Cai,0,0,1,0,1,1,high
+gong|wenbin,Wenbin Gong,0,0,1,0,1,1,low
+gu|wenbo,Wenbo Gu,0,0,1,0,1,1,low
+li|wenbo,Wenbo Li,0,0,1,0,1,1,high
+zhang|wenbo,Wenbo Zhang,0,0,1,0,1,1,high
+waiblinger|wendelin,Wendelin Waiblinger,0,0,1,0,1,1,low
+jia|wendi,Wendi Jia,0,0,1,0,1,1,low
+jiang|wenfeng,Wenfeng Jiang,0,0,1,0,1,1,high
+zhang|wenfeng,Wenfeng Zhang,0,0,1,0,1,1,high
+wengert|e,"Wengert, E.",0,0,0,1,1,1,medium
+zhao|wenguang,Wenguang Zhao,0,0,1,0,1,1,high
+niu|wenhan,Wenhan Niu,0,0,1,0,1,1,low
+bian|wenjuan,Wenjuan Bian,0,0,0,1,1,1,low
+shi|wenjuan,Wenjuan Shi,0,0,1,0,1,1,low
+zhang|wenjuan,Wenjuan Zhang,0,0,1,0,1,1,high
+gao|wenpei,Wenpei Gao,0,0,1,0,1,1,high
+yan|wenqi,Wenqi Yan,0,0,1,0,1,1,low
+gao|wenqiang,Wenqiang Gao,0,0,0,1,1,1,high
+han|wenqiao,Wenqiao Han,0,0,1,0,1,1,high
+gu|wenqing,Wenqing Gu,0,0,1,0,1,1,low
+wang|wenran,Wenran Wang,0,0,1,0,1,1,high
+yan|wentao,Wentao Yan,0,0,1,0,1,1,low
+zheng|wentao,Wentao Zheng,0,0,1,0,1,1,high
+li|wenwen,Wenwen Li,0,0,1,0,1,1,high
+xu|wenwen,Wenwen Xu,0,0,1,0,1,1,high
+li|wenxian,Wenxian Li,0,0,1,0,1,1,high
+wang|wenxuan,Wenxuan Wang,0,0,1,0,1,1,high
+hu|wenya,Wenya Hu,0,0,1,0,1,1,high
+niu|wenzhe,Wenzhe Niu,0,0,1,0,1,1,low
+liu|wenzhu,Wenzhu Liu,0,0,1,0,1,1,high
+lehnert|werner,Werner Lehnert,0,0,1,0,1,1,low
+samarakoon|widitha,Widitha S. Samarakoon,0,0,1,0,1,1,low
+beker|wiktor,Wiktor Beker,0,0,1,0,1,1,low
+judge|william,William D. Judge,0,0,0,1,1,1,low
+shepard|william,William E. Shepard,0,0,1,0,1,1,low
+huang|william,William Huang,0,0,1,0,1,1,high
+henao|wilson,Wilson Henao,0,0,1,0,1,1,low
+winikoff|s,"Winikoff, S.",0,0,1,0,1,1,medium
+harbich|wolfgang,Wolfgang Harbich,0,0,1,0,1,1,low
+cho|won,Won- Chul Cho,0,0,1,0,1,1,high
+noh|woo,Woo Yeong Noh,0,0,0,1,1,1,low
+zhou|wu,Wu Zhou,0,0,1,0,1,1,high
+jiang|wulv,Wulv Jiang,0,0,1,0,1,1,high
+gong|xi,Xi Gong,0,0,1,0,1,1,low
+du|xiwen,Xi-Wen Du,0,0,1,0,1,1,high
+qu|ximing,Xi-ming Qu,0,0,1,0,1,1,low
+kong|xian,Xian Kong,0,0,1,0,1,1,low
+yang|xian,Xian Yang,0,0,1,0,1,1,high
+wei|xiankui,Xian-Kui Wei,0,0,1,0,1,1,high
+han|xiang,Xiang Han,0,0,1,0,1,1,high
+liu|xiang,Xiang Liu,0,0,0,1,1,1,high
+kong|xiangyu,Xiang-Yu Kong,0,0,1,0,1,1,low
+xu|xiangdong,Xiangdong Xu,0,0,1,0,1,1,high
+li|xianghong,Xianghong Li,0,0,1,0,1,1,high
+he|xiangming,Xiangming He,0,0,1,0,1,1,high
+li|xiangyang,Xiangyang Li,0,0,1,0,1,1,high
+li|xiangyu,Xiangyu Li,0,0,1,0,1,1,high
+liang|xiangyu,Xiangyu Liang,0,0,1,0,1,1,high
+mao|xianwen,Xianwen Mao,0,0,0,1,1,1,low
+shi|xianxian,Xianxian Shi,0,0,0,1,1,1,low
+gao|xiao,Xiao Gao,0,0,1,0,1,1,high
+ji|xiao,Xiao Ji,0,0,1,0,1,1,low
+liang|xiao,Xiao Liang,0,0,1,0,1,1,high
+sun|xiao,Xiao Sun,0,0,1,0,1,1,high
+tang|xiao,Xiao Tang,0,0,1,0,1,1,high
+ye|xiaoliang,Xiao-Liang Ye,0,0,1,0,1,1,high
+dong|xiaoling,Xiao-Ling Dong,0,0,1,0,1,1,high
+xu|xiaoqi,Xiao-Qi Xu,0,0,1,0,1,1,high
+liu|xiaorui,Xiao-Rui Liu,0,0,1,0,1,1,high
+hu|xiaobo,Xiaobo Hu,0,0,1,0,1,1,high
+liu|xiaochun,Xiaochun Liu,0,0,1,0,1,1,high
+ren|xiaodi,Xiaodi Ren,0,0,1,0,1,1,high
+chen|xiaodong,Xiaodong Chen,0,0,1,0,1,1,high
+meng|xiaodong,Xiaodong Meng,0,0,1,0,1,1,low
+yang|xiaofang,Xiaofang Yang,0,0,1,0,1,1,high
+he|xiaofeng,Xiaofeng He,0,0,1,0,1,1,high
+she|xiaojie,Xiaojie She,0,0,0,1,1,1,low
+huang|xiaojuan,Xiaojuan Huang,0,0,1,0,1,1,high
+xi|xiaoke,Xiaoke Xi,0,0,1,0,1,1,low
+huang|xiaolei,Xiaolei Huang,0,0,1,0,1,1,high
+wang|xiaoliang,Xiaoliang Wang,0,0,1,0,1,1,high
+xiong|xiaolin,Xiaolin Xiong,0,0,1,0,1,1,low
+ai|xiaomeng,Xiaomeng Ai,0,0,1,0,1,1,low
+yan|xiaoming,Xiaoming Yan,0,0,1,0,1,1,low
+han|xiaopeng,Xiaopeng Han,0,0,1,0,1,1,high
+huang|xiaopeng,Xiaopeng Huang,0,0,1,0,1,1,high
+ding|xiaoqian,Xiaoqian Ding,0,0,1,0,1,1,high
+lin|xiaoqian,Xiaoqian Lin,0,0,1,0,1,1,high
+zhang|xiaoren,Xiaoren Zhang,0,0,1,0,1,1,high
+zhang|xiaosheng,Xiaosheng Zhang,0,0,0,1,1,1,high
+chen|xiaowen,Xiaowen Chen,0,0,0,1,1,1,high
+li|xiaowen,Xiaowen Li,0,0,1,0,1,1,high
+sun|xiaoxian,Xiaoxian Sun,0,0,1,0,1,1,high
+chen|xiaoxiao,Xiaoxiao Chen,0,0,1,0,1,1,high
+ma|xiaoxin,Xiaoxin Ma,0,0,1,0,1,1,high
+xia|xiaoxing,Xiaoxing Xia,0,0,1,0,1,1,low
+chen|xiaoxuan,Xiaoxuan Chen,0,0,1,0,1,1,high
+wang|xiaoyang,Xiaoyang Wang,0,0,1,0,1,1,high
+xie|xiaoying,Xiaoying Xie,0,0,1,0,1,1,high
+fang|xiaoyu,Xiaoyu Fang,0,0,1,0,1,1,low
+liu|xiaoyu,Xiaoyu Liu,0,0,1,0,1,1,high
+wang|xiaoyu,Xiaoyu Wang,0,0,1,0,1,1,high
+lin|xichang,Xichang Lin,0,0,1,0,1,1,high
+weihang|xie,Xie Weihang,0,0,1,0,1,1,low
+xie|l,"Xie, L.",0,0,1,0,1,1,high
+lu|xihong,Xihong Lu,0,0,1,0,1,1,high
+lv|ximeng,Ximeng Lv,0,0,1,0,1,1,high
+hua|xin,Xin Hua,0,0,1,0,1,1,low
+huang|xin,Xin Huang,0,0,1,0,1,1,high
+kang|xin,Xin Kang,0,0,1,0,1,1,high
+lu|xin,Xin Lu,0,0,0,1,1,1,high
+xiao|xin,Xin Xiao,0,0,1,0,1,1,high
+zhang|xin,Xin Zhang,0,0,1,0,1,1,high
+chen|xing,Xing Chen,0,0,1,0,1,1,high
+li|xing,Xing Li,0,0,1,0,1,1,high
+feng|xing,Xing- Yu Feng,0,0,1,0,1,1,high
+xiao|xingcheng,Xingcheng Xiao,0,0,1,0,1,1,high
+chen|xingmei,Xingmei Chen,0,0,1,0,1,1,high
+guo|xingpeng,Xingpeng Guo,0,0,1,0,1,1,high
+kang|xingsi,Xingsi Kang,0,0,1,0,1,1,high
+yu|xingxing,Xingxing Yu,0,0,1,0,1,1,high
+pan|xingyu,Xingyu Pan,0,0,1,0,1,1,high
+wang|xingzhu,Xingzhu Wang,0,0,1,0,1,1,high
+liang|xinhu,Xinhu Liang,0,0,0,1,1,1,high
+yang|xinrong,Xinrong Yang,0,0,1,0,1,1,high
+yuan|xintong,Xintong Yuan,0,0,0,1,1,1,high
+zhuang|xinyan,Xinyan Zhuang,0,0,1,0,1,1,low
+guo|xinyang,Xinyang Guo||,0,0,1,0,1,1,high
+wang|xinyang,Xinyang Wang,0,0,1,0,1,1,high
+chen|xinyi,Xinyi Chen,0,0,1,0,1,1,high
+liu|xinyi,Xinyi Liu,0,0,1,0,1,1,high
+guan|xinyu,Xinyu Guan,0,0,1,0,1,1,low
+li|xinyu,Xinyu Li,0,0,1,0,1,1,high
+xu|xinyu,Xinyu Xu,0,0,1,0,1,1,high
+xue|xinzhe,Xinzhe Xue,0,0,1,0,1,1,low
+dan|xiong,Xiong Dan,0,0,1,0,1,1,low
+peng|xiong,Xiong Peng,0,0,1,0,1,1,high
+xiao|xiong,Xiong Xiao,0,0,1,0,1,1,high
+lv|xiuliang,Xiu-Liang Lv,0,0,1,0,1,1,high
+wang|xiuli,Xiuli Wang,0,0,1,0,1,1,high
+zhou|xiuquan,Xiuquan Zhou,0,0,0,1,1,1,high
+zhang|xiuyun,Xiuyun Zhang,0,0,1,0,1,1,high
+li|xiyu,Xiyu Li,0,0,1,0,1,1,high
+chen|xu,Xu Chen,0,0,1,0,1,1,high
+hu|xu,Xu Hu,0,0,0,1,1,1,high
+jin|xu,Xu Jin,0,0,1,0,1,1,low
+yang|xu,Xu Yang,0,0,1,0,1,1,high
+yu|xu,Xu Yu,0,0,1,0,1,1,high
+yuan|xu,Xu Yuan,0,0,1,0,1,1,high
+zou|xu,Xu Zou,0,0,1,0,1,1,low
+xu|k,"Xu, K.",0,0,1,0,1,1,high
+xu|w,"Xu, W.",0,0,1,0,1,1,high
+xu|y,"Xu, Y.",0,0,1,0,1,1,high
+do|xuan,Xuan Huy Do,0,0,1,0,1,1,low
+zhao|xuan,Xuan Zhao,0,0,1,0,1,1,high
+chen|xuantong,Xuantong Chen,0,0,1,0,1,1,high
+zhang|xuanxuan,Xuanxuan Zhang,0,0,1,0,1,1,high
+cui|xudong,Xudong Cui,0,0,1,0,1,1,low
+ding|xue,Xue Ding,0,0,1,0,1,1,high
+li|xueli,Xueli Li,0,0,1,0,1,1,high
+liu|xueli,Xueli Liu,0,0,1,0,1,1,high
+qi|xueqiang,Xueqiang Qi,0,0,1,0,1,1,low
+zheng|xuerong,Xuerong Zheng,0,0,1,0,1,1,high
+cao|xueting,Xueting Cao,0,0,1,0,1,1,high
+ou|xuewu,Xuewu Ou,0,0,1,0,1,1,low
+fan|xueying,Xueying Fan,0,0,1,0,1,1,low
+hu|xueying,Xueying Hu,0,0,1,0,1,1,high
+guo|xugang,Xugang Guo,0,0,1,0,1,1,high
+mu|xulin,Xulin Mu,0,0,1,0,1,1,low
+cao|xun,Xun Cao,0,0,1,0,1,1,high
+hu|xun,Xun Hu,0,0,1,0,1,1,high
+huang|xun,Xun Huang,0,0,1,0,1,1,high
+gao|xuning,Xuning Gao,0,0,1,0,1,1,high
+zhou|xunzhu,Xunzhu Zhou,0,0,1,0,1,1,high
+yan|xuzhou,Xuzhou Yan,0,0,1,0,1,1,low
+grudeva|y,Y. Grudeva,0,0,1,0,1,1,medium
+zheng|yarong,Ya-Rong Zheng,0,0,0,1,1,1,high
+wu|yadong,Yadong Wu,0,0,1,0,1,1,high
+wang|yafei,Yafei Wang,0,0,1,0,1,1,high
+xu|yahong,Yahong Xu,0,0,1,0,1,1,high
+cui|yahui,Yahui Cui,0,0,1,0,1,1,low
+litman|yair,Yair Litman,0,0,0,1,1,1,low
+li|yajing,Yajing Li,0,0,1,0,1,1,high
+yuan|yakun,Yakun Yuan,0,0,0,1,1,1,high
+li|yali,Yali Li,0,0,1,0,1,1,high
+wang|yameng,Yameng Wang,0,0,1,0,1,1,high
+sirkin|yamila,Yamila A. Peérez Sirkin,0,0,1,0,1,1,low
+chen|yan,Yan Chen,0,0,1,0,1,1,high
+he|yan,Yan He,0,0,1,0,1,1,high
+jiao|yan,Yan Jiao,0,0,1,0,1,1,low
+jin|yan,Yan Jin,0,0,0,1,1,1,low
+li|yan,Yan Li,0,0,1,0,1,1,high
+liu|yan,Yan Liu,0,0,1,0,1,1,high
+su|yan,Yan Su,0,0,0,1,1,1,high
+xiang|yan,Yan Xiang,0,0,1,0,1,1,low
+xu|yan,Yan Xu,0,0,1,0,1,1,high
+zhang|yan,Yan Zhang,0,0,1,0,1,1,high
+yan|l,"Yan, L.",0,0,1,0,1,1,medium
+jiang|yanxia,Yan-xia Jiang,0,0,1,0,1,1,high
+miao|yanfeng,Yanfeng Miao,0,0,1,0,1,1,low
+li|yang,Yang Li,0,0,1,0,1,1,high
+ren|yang,Yang Ren,0,0,1,0,1,1,high
+xu|yang,Yang Xu,0,0,1,0,1,1,high
+li|yangguang,Yang-Guang Li,0,0,1,0,1,1,high
+lee|yangjin,Yangjin Lee,0,0,1,0,1,1,high
+jin|yangxin,Yangxin Jin,0,0,0,1,1,1,low
+sun|yangyunli,Yangyunli Sun,0,0,1,0,1,1,high
+ren|yanhao,Yanhao Ren,0,0,1,0,1,1,high
+ji|yanjiang,Yanjiang Ji,0,0,1,0,1,1,low
+zhuang|yanling,Yanling Zhuang,0,0,1,0,1,1,low
+chen|yanna,Yanna Chen,0,0,1,0,1,1,high
+liu|yannan,Yannan Liu,0,0,1,0,1,1,high
+tian|yanqing,Yanqing Tian,0,0,1,0,1,1,high
+zhu|yanwu,Yanwu Zhu,0,0,1,0,1,1,high
+zhang|yanxing,Yanxing Zhang,0,0,1,0,1,1,high
+fang|yanyan,Yanyan Fang,0,0,1,0,1,1,low
+wang|yanyan,Yanyan Wang,0,0,1,0,1,1,high
+gai|yanzhe,Yanzhe Gai,0,0,1,0,1,1,low
+xu|yanzhi,Yanzhi Xu,0,0,1,0,1,1,high
+chen|yao,Yao Chen,0,0,1,0,1,1,high
+lv|yao,Yao Lv,0,0,1,0,1,1,high
+wu|yao,Yao Wu,0,0,1,0,1,1,high
+zheng|yao,Yao Zheng,0,0,1,0,1,1,high
+wang|yaohui,Yao-Hui Wang,0,0,0,1,1,1,high
+xu|yaobin,Yaobin Xu,0,0,0,1,1,1,high
+wang|yapei,Yapei Wang,0,0,1,0,1,1,high
+zang|yaping,Yaping Zang,0,0,1,0,1,1,low
+sobolev|yaroslav,Yaroslav I. Sobolev,0,0,1,0,1,1,low
+lykhach|yaroslava,Yaroslava Lykhach,0,0,1,0,1,1,low
+li|yaru,Yaru Li,0,0,1,0,1,1,high
+gandomi|yasser,Yasser Ashraf Gandomi,0,0,1,0,1,1,low
+iriyama|yasutoshi,Yasutoshi Iriyama,0,0,0,1,1,1,low
+chen|yawei,Yawei Chen,0,0,1,0,1,1,high
+feng|yazhi,Yazhi Feng,0,0,1,0,1,1,high
+tian|ye,Ye Tian,0,0,1,0,1,1,high
+xu|ye,Ye Xu,0,0,1,0,1,1,high
+zhu|ye,Ye Zhu,0,0,1,0,1,1,high
+wang|yecheng,Yecheng Wang,0,0,0,1,1,1,high
+chen|yechuan,Yechuan Chen,0,0,1,0,1,1,high
+li|yefei,Yefei Li,0,0,1,0,1,1,high
+zou|yeguo,Yeguo Zou,0,0,1,0,1,1,low
+zhang|yehui,Yehui Zhang,0,0,1,0,1,1,high
+yoon|yein,Yein Yoon,0,0,1,0,1,1,high
+chen|yenting,Yen-Ting Chen,0,0,1,0,1,1,high
+jung|yeon,Yeon Sik Jung,0,0,1,0,1,1,high
+lee|yeongjun,Yeongjun Lee,0,0,1,0,1,1,high
+lin|yeoufu,Yeou-Fu Lin,0,0,1,0,1,1,high
+guan|yeqin,Yeqin Guan,0,0,0,1,1,1,low
+lu|yi,Yi Lu,0,0,1,0,1,1,high
+shen|yi,Yi Shen,0,0,1,0,1,1,high
+tang|yi,Yi Tang,0,0,1,0,1,1,high
+xu|yi,Yi Xu,0,0,1,0,1,1,high
+yu|yi,Yi Yu,0,0,1,0,1,1,high
+gu|yijie,Yi-Jie Gu,0,0,1,0,1,1,low
+bai|yiyang,Yi-Yang Bai,0,0,1,0,1,1,low
+lee|yiyang,Yi-Yang Lee,0,0,1,0,1,1,high
+deligiannakis|yiannis,Yiannis Deligiannakis,0,0,1,0,1,1,low
+deng|yida,Yida Deng,0,0,1,0,1,1,high
+liu|yifan,Yifan Liu,0,0,1,0,1,1,high
+xia|yifan,Yifan Xia,0,0,1,0,1,1,low
+yan|yifan,Yifan Yan,0,0,1,0,1,1,low
+mo|yifei,Yifei Mo,0,0,1,0,1,1,low
+zhen|yihan,Yihan Zhen,0,0,1,0,1,1,low
+zhu|yihan,Yihan Zhu,0,0,1,0,1,1,high
+zhang|yihe,Yihe Zhang,0,0,1,0,1,1,high
+liu|yihua,Yihua Liu,0,0,1,0,1,1,high
+liu|yijin,Yijin Liu,0,0,1,0,1,1,high
+kang|yikun,Yikun Kang,0,0,1,0,1,1,high
+cao|yili,Yili Cao,0,0,1,0,1,1,high
+ma|yilin,Yilin Ma,0,0,1,0,1,1,high
+zhao|yilong,Yilong Zhao,0,0,1,0,1,1,high
+min|yimeng,Yimeng Min,0,0,1,0,1,1,low
+jin|yiming,Yiming Jin,0,0,1,0,1,1,low
+mo|yiming,Yiming Mo,0,0,1,0,1,1,low
+hu|yin,Yin Hu,0,0,1,0,1,1,high
+zhang|yin,Yin Zhang,0,0,1,0,1,1,high
+jiang|ying,Ying Jiang,0,0,1,0,1,1,high
+long|ying,Ying Long,0,0,1,0,1,1,low
+shi|ying,Ying Shi,0,0,1,0,1,1,low
+xu|ying,Ying Xu,0,0,0,1,1,1,high
+liu|yinghuan,Ying-Huan Liu,0,0,1,0,1,1,high
+lu|yingrui,Ying-Rui Lu,0,0,1,0,1,1,high
+ma|yingzhong,Ying-Zhong Ma,0,0,1,0,1,1,high
+li|yingbo,Yingbo Li,0,0,1,0,1,1,high
+du|yingge,Yingge Du,0,0,1,0,1,1,high
+wang|yingge,Yingge Wang,0,0,1,0,1,1,high
+zhang|yingjuan,Yingjuan Zhang,0,0,1,0,1,1,high
+guo|yingjun,Yingjun Guo,0,0,1,0,1,1,high
+liu|yingya,Yingya Liu,0,0,1,0,1,1,high
+wen|yingyi,Yingyi Wen,0,0,1,0,1,1,low
+sun|yinqing,Yinqing Sun,0,0,1,0,1,1,high
+ying|yiran,Yiran Ying,0,0,1,0,1,1,low
+tang|yirong,Yirong Tang,0,0,1,0,1,1,high
+si|yitao,Yitao Si,0,0,1,0,1,1,low
+zeng|yitian,Yitian Zeng,0,0,1,0,1,1,high
+he|yiwen,Yiwen He,0,0,1,0,1,1,high
+wu|yiwen,Yiwen Wu,0,0,1,0,1,1,high
+he|yixiang,Yixiang He,0,0,1,0,1,1,high
+ouyang|yixin,Yixin Ouyang,0,0,1,0,1,1,low
+qiao|yixuan,Yixuan Qiao,0,0,1,0,1,1,low
+zhang|yixuan,Yixuan Zhang,0,0,1,0,1,1,high
+niu|yize,Yize Niu,0,0,1,0,1,1,low
+huang|yizhong,Yizhong Huang,0,0,1,0,1,1,high
+cho|yong,Yong Hyun Cho,0,0,1,0,1,1,high
+lu|yong,Yong Lu,0,0,1,0,1,1,high
+xie|yong,Yong Xie,0,0,1,0,1,1,high
+yang|yong,Yong Yang,0,0,1,0,1,1,high
+zhang|yong,Yong Zhang,0,0,1,0,1,1,high
+liu|yongchang,Yongchang Liu,0,0,1,0,1,1,high
+yao|yongchao,Yongchao Yao,0,0,1,0,1,1,high
+hu|yongfeng,Yongfeng Hu,0,0,1,0,1,1,high
+jia|yongfeng,Yongfeng Jia,0,0,1,0,1,1,low
+liu|yongfeng,Yongfeng Liu,0,0,1,0,1,1,high
+du|yonghua,Yonghua Du,0,0,1,0,1,1,high
+lei|yongjiu,Yongjiu Lei,0,0,1,0,1,1,low
+wang|yongkang,Yongkang Wang,0,0,1,0,1,1,high
+song|yongli,Yongli Song,0,0,1,0,1,1,low
+shi|yongliang,Yongliang Shi,0,0,1,0,1,1,low
+huang|yonglin,Yonglin Huang,0,0,1,0,1,1,high
+he|yongmin,Yongmin He,0,0,0,1,1,1,high
+zheng|yongping,Yongping Zheng,0,0,1,0,1,1,high
+meng|yongqiang,Yongqiang Meng,0,0,1,0,1,1,low
+xu|yongshan,Yongshan Xu,0,0,0,1,1,1,high
+luo|yongsong,Yongsong Luo,0,0,1,0,1,1,high
+kim|yongwook,Yongwook Kim,0,0,1,0,1,1,high
+luo|yongxin,Yongxin Luo,0,0,1,0,1,1,high
+nishiki|yoshinori,Yoshinori Nishiki,0,0,1,0,1,1,low
+zhu|youliang,You-Liang Zhu,0,0,1,0,1,1,high
+choi|youngeun,Youngeun Choi,0,0,1,0,1,1,high
+zhang|youtian,Youtian Zhang,0,0,1,0,1,1,high
+ni|youxuan,Youxuan Ni,0,0,1,0,1,1,low
+du|yu,Yu Du,0,0,1,0,1,1,high
+duan|yu,Yu Duan,0,0,1,0,1,1,low
+guo|yu,Yu Guo,0,0,1,0,1,1,high
+katayama|yu,Yu Katayama,0,0,1,0,1,1,low
+tian|yu,Yu Tian,0,0,1,0,1,1,high
+wang|yu,Yu Wang,0,0,1,0,1,1,high
+xue|yu,Yu Xue,0,0,1,0,1,1,low
+yan|yu,Yu Yan,0,0,1,0,1,1,low
+zhai|yu,Yu Zhai,0,0,1,0,1,1,low
+zhang|yu,Yu Zhang,0,0,1,0,1,1,high
+zhao|yu,Yu Zhao,0,0,0,1,1,1,high
+yu|y,"Yu, Y.",0,0,1,0,1,1,high
+guo|yuhua,Yu-Hua Guo,0,0,1,0,1,1,high
+ku|yuping,Yu-Ping Ku,0,0,1,0,1,1,low
+yin|yutung,Yu-Tung Yin,0,0,1,0,1,1,low
+li|yuyang,Yu-yang Li,0,0,1,0,1,1,high
+li|yuan,Yuan Fang Li,0,0,1,0,1,1,high
+gao|yuan,Yuan Gao,0,0,1,0,1,1,high
+wang|yuan,Yuan Wang,0,0,1,0,1,1,high
+xue|yuan,Yuan Xue,0,0,1,0,1,1,low
+zhang|yuan,Yuan Zhang,0,0,1,0,1,1,high
+zhou|yuan,Yuan Zhou,0,0,1,0,1,1,high
+ren|yuanfu,Yuanfu Ren,0,0,1,0,1,1,high
+chen|yuang,Yuang Chen,0,0,1,0,1,1,high
+chen|yuanjun,Yuanjun Chen,0,0,0,1,1,1,high
+zhu|yuanmin,Yuanmin Zhu,0,0,1,0,1,1,high
+wu|yuanzhe,Yuanzhe Wu,0,0,1,0,1,1,high
+jiang|yuanzhi,Yuanzhi Jiang,0,0,0,1,1,1,high
+yuan|yubo,Yubo Yuan,0,0,1,0,1,1,high
+hu|yuchao,Yuchao Hu,0,0,1,0,1,1,high
+yan|yuchen,Yuchen Yan,0,0,1,0,1,1,low
+wen|yucheng,Yucheng Wen,0,0,1,0,1,1,low
+tsao|yuchi,Yuchi Tsao,0,0,1,0,1,1,low
+cai|yuchun,Yuchun Cai,0,0,1,0,1,1,high
+jiang|yue,Yue Jiang,0,0,1,0,1,1,high
+ma|yue,Yue Ma,0,0,1,0,1,1,high
+qi|yue,Yue Qi,0,0,0,1,1,1,low
+yu|yue,Yue Yu,0,0,1,0,1,1,high
+fang|yueping,Yueping Fang,0,0,1,0,1,1,low
+chen|yuetian,Yuetian Chen,0,0,1,0,1,1,high
+yang|yufei,Yufei Yang,0,0,1,0,1,1,high
+yuan|yufei,Yufei Yuan,0,0,1,0,1,1,high
+zhang|yufei,Yufei Zhang,0,0,1,0,1,1,high
+chen|yufeng,Yufeng Chen,0,0,1,0,1,1,high
+hijikata|yuh,Yuh Hijikata,0,0,1,0,1,1,low
+li|yuhang,Yuhang Li,0,0,0,1,1,1,high
+liu|yuhua,Yuhua Liu,0,0,0,1,1,1,high
+chen|yuhui,Yuhui Chen,0,0,1,0,1,1,high
+akada|yuji,Yuji Akada,0,0,1,0,1,1,low
+wang|yujie,Yujie Wang,0,0,1,0,1,1,high
+kinoshita|yuki,Yuki Kinoshita,0,0,1,0,1,1,low
+nagata|yuki,Yuki Nagata,0,0,1,0,1,1,low
+orikasa|yuki,Yuki Orikasa,0,0,1,0,1,1,low
+kaneko|yukihiro,Yukihiro Kaneko,0,0,1,0,1,1,low
+jeon|yukwon,Yukwon Jeon,0,0,1,0,1,1,low
+lekina|yulia,Yulia Lekina,0,0,1,0,1,1,low
+an|yun,Yun An,0,0,1,0,1,1,low
+wang|yun,Yun Wang,0,0,1,0,1,1,high
+du|yunfan,Yun-Fan Du,0,0,1,0,1,1,high
+lai|yungchieh,Yungchieh Lai,0,0,1,0,1,1,high
+han|yunhu,Yunhu Han,0,0,1,0,1,1,high
+li|yunqi,Yunqi Li,0,0,1,0,1,1,high
+shi|yunru,Yunru Shi,0,0,1,0,1,1,low
+ding|yunxuan,Yunxuan Ding,0,0,1,0,1,1,high
+li|yuqi,Yuqi Li,0,0,0,1,1,1,high
+wang|yuqi,Yuqi Wang,0,0,1,0,1,1,high
+yang|yuqi,Yuqi Yang,0,0,1,0,1,1,high
+chen|yuqing,Yuqing Chen,0,0,1,0,1,1,high
+grin|yuri,Yuri Grin,0,0,1,0,1,1,low
+pihosh|yuriy,Yuriy Pihosh,0,0,1,0,1,1,low
+lei|yusheng,Yusheng Lei,0,0,0,1,1,1,low
+fujita|yushi,Yushi Fujita,0,0,1,0,1,1,low
+zhu|yusong,Yusong Zhu,0,0,1,0,1,1,high
+khan|yusuf,Yusuf Khan,0,0,1,0,1,1,low
+nojima|yusuke,Yusuke Nojima,0,0,1,0,1,1,low
+li|yutao,Yutao Li,0,0,1,0,1,1,high
+cai|yuting,Yuting Cai,0,0,1,0,1,1,high
+luo|yuting,Yuting Luo,0,0,0,1,1,1,high
+elias|yuval,Yuval Elias,0,0,1,0,1,1,low
+zhao|yuwei,Yuwei Zhao,0,0,1,0,1,1,high
+lu|yuxian,Yuxian Lu,0,0,1,0,1,1,high
+dong|yuxiao,Yuxiao Dong,0,0,1,0,1,1,high
+chen|yuxin,Yuxin Chen,0,0,1,0,1,1,high
+zhang|yuxin,Yuxin Zhang,0,0,0,1,1,1,high
+lin|yuxing,Yuxing Lin,0,0,1,0,1,1,high
+liu|yuyang,Yuyang Liu,0,0,1,0,1,1,high
+clifford|zachary,Zachary Clifford,0,0,1,0,1,1,low
+berquist|zachary,Zachary J. Berquist,0,0,1,0,1,1,low
+bare|zachary,Zachary J. L. Bare,0,0,1,0,1,1,low
+smith|zachary,Zachary P. Smith,0,0,1,0,1,1,low
+rouse|zachary,Zachary W. Rouse,0,0,1,0,1,1,low
+borneman|zandrie,Zandrie Borneman,0,0,1,0,1,1,low
+zappe|h,"Zappe, H.",0,0,1,0,1,1,medium
+shen|ze,Ze Xiang Shen,0,0,1,0,1,1,high
+zhu|zehao,Zehao Zhu,0,0,1,0,1,1,high
+sun|zehui,Zehui Sun,0,0,1,0,1,1,high
+piskulich|zeke,Zeke A. Piskulich,0,0,1,0,1,1,low
+jian|zelang,Zelang Jian,0,0,1,0,1,1,low
+chen|zeng,Zeng Chen,0,0,1,0,1,1,high
+zhuo|zengqing,Zengqing Zhuo,0,0,1,0,1,1,low
+liu|zening,Zening Liu,0,0,1,0,1,1,high
+gao|zeyu,Zeyu Gao,0,0,1,0,1,1,high
+hui|zeyu,Zeyu Hui,0,0,1,0,1,1,low
+zhang|b,"Zhang, B.",0,0,1,0,1,1,high
+zhang|m,"Zhang, M.",0,0,1,0,1,1,high
+zhang|q,"Zhang, Q.",0,0,1,0,1,1,high
+zhang|s,"Zhang, S.",0,0,1,0,1,1,high
+zhang|x,"Zhang, X.",0,0,1,0,1,1,high
+lei|zhanwu,Zhanwu Lei,0,0,1,0,1,1,low
+huang|zhaodong,Zhaodong Huang,0,0,1,0,1,1,high
+xiao|zhaohui,Zhaohui Xiao,0,0,1,0,1,1,high
+xia|zhaoming,Zhaoming Xia,0,0,1,0,1,1,low
+liu|zhaoping,Zhaoping Liu,0,0,1,0,1,1,high
+bai|zhaowen,Zhaowen Bai,0,0,1,0,1,1,low
+jiang|zhaoxuan,Zhaoxuan Jiang,0,0,0,1,1,1,high
+chen|zhe,Zhe Chen,0,0,1,0,1,1,high
+sun|zhe,Zhe Sun,0,0,1,0,1,1,high
+sun|zhefei,Zhefei Sun,0,0,1,0,1,1,high
+he|zhen,Zhen He,0,0,1,0,1,1,high
+su|zhen,Zhen Su,0,0,1,0,1,1,high
+gu|zhenao,Zhenao Gu,0,0,1,0,1,1,low
+wang|zhencui,Zhencui Wang,0,0,1,0,1,1,high
+hu|zhendong,Zhendong Hu,0,0,1,0,1,1,high
+zhang|zheng,Zheng Zhang,0,0,1,0,1,1,high
+liu|zhengbo,Zhengbo Liu,0,0,1,0,1,1,high
+zhang|zhengfu,Zhengfu Zhang,0,0,1,0,1,1,high
+pu|zhenghao,Zhenghao Pu,0,0,1,0,1,1,low
+tian|zhengnan,Zhengnan Tian,0,0,1,0,1,1,high
+xu|zhengrui,Zhengrui Xu,0,0,1,0,1,1,high
+zhang|zhenguo,Zhenguo Zhang,0,0,1,0,1,1,high
+cai|zhengwei,Zhengwei Cai,0,0,1,0,1,1,high
+liu|zhengxin,Zhengxin Liu,0,0,1,0,1,1,high
+zhang|zhengyan,Zhengyan Zhang,0,0,1,0,1,1,high
+yu|zhengyou,Zhengyou Yu,0,0,1,0,1,1,high
+xie|zhengzheng,Zhengzheng Xie,0,0,1,0,1,1,high
+sun|zhenhua,Zhenhua Sun,0,0,1,0,1,1,high
+yan|zhenhua,Zhenhua Yan,0,0,1,0,1,1,low
+zeng|zhenhua,Zhenhua Zeng,0,0,1,0,1,1,high
+li|zhenjiang,Zhenjiang Li,0,0,1,0,1,1,high
+dou|zhenlan,Zhenlan Dou,0,0,1,0,1,1,low
+xu|zhenming,Zhenming Xu,0,0,1,0,1,1,high
+pan|zhenxiao,Zhenxiao Pan,0,0,1,0,1,1,high
+feng|zhenxing,Zhenxing Feng,0,0,1,0,1,1,high
+zhao|zhenyang,Zhenyang Zhao,0,0,1,0,1,1,high
+shi|zhenyu,Zhenyu Shi,0,0,0,1,1,1,low
+zhang|zhenyu,Zhenyu Zhang,0,0,1,0,1,1,high
+chai|zhi,Zhi Chai,0,0,1,0,1,1,low
+xu|zhi,Zhi Xu,0,0,1,0,1,1,high
+fu|zhihua,Zhi-Hua Fu,0,0,1,0,1,1,low
+zhang|zhiming,Zhi-Ming Zhang,0,0,0,1,1,1,high
+huangfu|zhichao,Zhi-chao Huang-fu,0,0,1,0,1,1,low
+yan|zhifei,Zhifei Yan,0,0,1,0,1,1,low
+xu|zhihang,Zhihang Xu,0,0,1,0,1,1,high
+chen|zhihao,Zhihao Chen,0,0,1,0,1,1,high
+li|zhiheng,Zhiheng Li,0,0,1,0,1,1,high
+wang|zhijie,Zhijie Wang,0,0,1,0,1,1,high
+ju|zhijin,Zhijin Ju,0,0,1,0,1,1,low
+cai|zhijun,Zhijun Cai,0,0,1,0,1,1,high
+pan|zhiliang,Zhiliang Pan,0,0,0,1,1,1,high
+li|zhimin,Zhimin Li,0,0,1,0,1,1,high
+liu|zhipan,Zhipan Liu,0,0,1,0,1,1,high
+wen|zhipeng,Zhipeng Wen,0,0,1,0,1,1,low
+wu|zhipeng,Zhipeng Wu,0,0,1,0,1,1,high
+wang|zhiqi,Zhiqi Wang,0,0,1,0,1,1,high
+zou|zhiqing,Zhiqing Zou,0,0,1,0,1,1,low
+lv|zhisheng,Zhisheng Lv,0,0,1,0,1,1,high
+xiao|zhitong,Zhitong Xiao,0,0,1,0,1,1,high
+hu|zhiwei,Zhiwei Hu,0,0,1,0,1,1,high
+jiang|zhiwei,Zhiwei Jiang,0,0,0,1,1,1,high
+li|zhiwei,Zhiwei Li,0,0,1,0,1,1,high
+wei|zhixiang,Zhixiang Wei,0,0,1,0,1,1,high
+lu|zhiyi,Zhiyi Lu,0,0,1,0,1,1,high
+zhang|zhiyong,Zhiyong Zhang,0,0,1,0,1,1,high
+jin|zhiyu,Zhiyu Jin,0,0,1,0,1,1,low
+zhang|zhiyuan,Zhiyuan Zhang,0,0,1,0,1,1,high
+wang|zhong,Zhong Wang,0,0,1,0,1,1,high
+xie|zhong,Zhong Xie,0,0,1,0,1,1,high
+zeng|zhong,Zhong Zeng,0,0,1,0,1,1,high
+zheng|zhong,Zhong Zheng,0,0,1,0,1,1,high
+hou|zhonghuai,Zhong-Huai Hou,0,0,1,0,1,1,low
+lang|zhongling,Zhong-Ling Lang,0,0,1,0,1,1,low
+chen|zhongfang,Zhongfang Chen,0,0,1,0,1,1,high
+wang|zhongfeng,Zhongfeng Wang,0,0,1,0,1,1,high
+wang|zhongqi,Zhongqi Wang,0,0,1,0,1,1,high
+wang|zhongting,Zhongting Wang,0,0,1,0,1,1,high
+wang|zhongyan,Zhongyan Wang,0,0,1,0,1,1,high
+wu|zhongyi,Zhongyi Wu,0,0,1,0,1,1,high
+jiang|zhou,Zhou Jiang,0,0,1,0,1,1,high
+lu|zhouguang,Zhouguang Lu,0,0,1,0,1,1,high
+yue|zhouying,Zhouying Yue,0,0,1,0,1,1,low
+chen|zhu,Zhu Chen,0,0,1,0,1,1,high
+zhu|b,"Zhu, B.",0,0,1,0,1,1,high
+kang|zhuo,Zhuo Kang,0,0,1,0,1,1,high
+li|zichao,Zichao Li,0,0,1,0,1,1,high
+wu|zihe,Zihe Wu,0,0,1,0,1,1,high
+ge|zijuan,Zijuan Ge,0,0,1,0,1,1,low
+tian|ziqi,Ziqi Tian,0,0,1,0,1,1,high
+liang|ziwei,Ziwei Liang,0,0,1,0,1,1,high
+yang|ziwei,Ziwei Yang,0,0,1,0,1,1,high
+liu|zixiang,Zixiang Liu,0,0,1,0,1,1,high
+li|zixiao,Zixiao Li,0,0,1,0,1,1,high
+yu|zixun,Zixun Yu,0,0,1,0,1,1,high
+wang|ziyuan,Ziyuan Wang,0,0,1,0,1,1,high
+wang|ziyun,Ziyun Wang,0,0,1,0,1,1,high
+wang|zizhun,Zizhun Wang,0,0,1,0,1,1,high
+hegedus|zoltan,Zoltan Hegedüs,0,0,1,0,1,1,low
+yang|zongfan,Zongfan Yang,0,0,1,0,1,1,high
+liu|zongwen,Zongwen Liu,0,0,1,0,1,1,high
+chen|zongyuan,Zongyuan Chen,0,0,1,0,1,1,high
+koszo|zsofia,Zsófia Kószó,0,0,1,0,1,1,low
+li|lanthurization,lanthurization by Zhuangnan Li,0,0,0,1,1,1,high
+unknown|stronger,stronger Mn– O bonds by unknown,0,0,0,1,1,1,low

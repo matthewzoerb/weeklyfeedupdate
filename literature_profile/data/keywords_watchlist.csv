@@ -1,0 +1,157 @@
+keyword,topic,n_titles,weight,basis,confidence,source
+oxide,materials_synthesis_nanostructures,82,1.0,observed,medium,taxonomy_term_hit_count
+catalyst,electrocatalyst_design_active_sites,73,0.89,observed,medium,taxonomy_term_hit_count
+ions,electrode_electrolyte_interface_edl,66,0.805,observed,medium,taxonomy_term_hit_count
+electrolyte,battery_liquid_electrolytes_sei,57,0.695,observed,medium,taxonomy_term_hit_count
+CO2,co2_co_reduction,56,0.683,observed,medium,taxonomy_term_hit_count
+membrane,membrane_electrolyzers_fuel_cells,54,0.659,observed,medium,taxonomy_term_hit_count
+battery,battery_liquid_electrolytes_sei,46,0.561,observed,medium,taxonomy_term_hit_count
+lithium,battery_liquid_electrolytes_sei,44,0.537,observed,medium,taxonomy_term_hit_count
+interfacial,electrode_electrolyte_interface_edl,25,0.305,observed,medium,taxonomy_term_hit_count
+interface,electrode_electrolyte_interface_edl,23,0.28,observed,medium,taxonomy_term_hit_count
+electrolysis,membrane_electrolyzers_fuel_cells,22,0.268,observed,medium,taxonomy_term_hit_count
+operando,operando_spectroscopy_microscopy,22,0.268,observed,medium,taxonomy_term_hit_count
+molecular,molecular_surface_modification_sams,22,0.268,observed,medium,taxonomy_term_hit_count
+perovskite,materials_synthesis_nanostructures,21,0.256,observed,medium,taxonomy_term_hit_count
+cations,electrode_electrolyte_interface_edl,20,0.244,observed,medium,taxonomy_term_hit_count
+solar,photoelectrochemistry_solar,19,0.232,observed,medium,taxonomy_term_hit_count
+electrocatalyst,electrocatalyst_design_active_sites,18,0.22,observed,medium,taxonomy_term_hit_count
+spectroscop,operando_spectroscopy_microscopy,17,0.207,observed,medium,taxonomy_term_hit_count
+anode,battery_liquid_electrolytes_sei,17,0.207,observed,medium,taxonomy_term_hit_count
+oxygen evolution,oxygen_evolution_water_oxidation,16,0.195,observed,medium,taxonomy_term_hit_count
+synthesis,materials_synthesis_nanostructures,16,0.195,observed,medium,taxonomy_term_hit_count
+kinetics,electroanalysis_kinetics_transport,16,0.195,observed,medium,taxonomy_term_hit_count
+electrolyzer,membrane_electrolyzers_fuel_cells,14,0.171,observed,medium,taxonomy_term_hit_count
+iridium,oxygen_evolution_water_oxidation,14,0.171,observed,medium,taxonomy_term_hit_count
+imaging,operando_spectroscopy_microscopy,14,0.171,observed,medium,taxonomy_term_hit_count
+nanoparticle,materials_synthesis_nanostructures,14,0.171,observed,medium,taxonomy_term_hit_count
+co2 reduction,,14,0.171,observed,medium,title_bigram_frequency
+in situ,operando_spectroscopy_microscopy,13,0.159,observed,medium,taxonomy_term_hit_count
+cathode,solid_state_batteries_cathodes,13,0.159,observed,medium,taxonomy_term_hit_count
+photovolt,photoelectrochemistry_solar,13,0.159,observed,medium,taxonomy_term_hit_count
+diffusion,electroanalysis_kinetics_transport,13,0.159,observed,medium,taxonomy_term_hit_count
+bipolar,membrane_electrolyzers_fuel_cells,12,0.146,observed,medium,taxonomy_term_hit_count
+framework,materials_synthesis_nanostructures,12,0.146,observed,medium,taxonomy_term_hit_count
+abstract available,,12,0.146,observed,medium,title_bigram_frequency
+anion exchange,membrane_electrolyzers_fuel_cells,11,0.134,observed,medium,taxonomy_term_hit_count
+fuel cell,membrane_electrolyzers_fuel_cells,11,0.134,observed,medium,taxonomy_term_hit_count
+in situ,operando_spectroscopy_microscopy,11,0.134,observed,medium,taxonomy_term_hit_count
+solvation,battery_liquid_electrolytes_sei,11,0.134,observed,medium,taxonomy_term_hit_count
+ion transport,ceramic_ionics_proton_conductors,11,0.134,observed,medium,taxonomy_term_hit_count
+metal oxide,,11,0.134,observed,medium,title_bigram_frequency
+ionomer,membrane_electrolyzers_fuel_cells,10,0.122,observed,medium,taxonomy_term_hit_count
+seawater,oxygen_evolution_water_oxidation,10,0.122,observed,medium,taxonomy_term_hit_count
+lithium metal,battery_liquid_electrolytes_sei,10,0.122,observed,medium,taxonomy_term_hit_count
+solid state,solid_state_batteries_cathodes,10,0.122,observed,medium,taxonomy_term_hit_count
+solid electrolyte,solid_state_batteries_cathodes,10,0.122,observed,medium,taxonomy_term_hit_count
+alloy,materials_synthesis_nanostructures,10,0.122,observed,medium,taxonomy_term_hit_count
+cost,energy_systems_policy_techno_economics,10,0.122,observed,medium,taxonomy_term_hit_count
+selectivity,electrocatalyst_design_active_sites,10,0.122,observed,medium,taxonomy_term_hit_count
+solar cells,,10,0.122,observed,medium,title_bigram_frequency
+platinum,oxygen_reduction_pt_catalysts,9,0.11,observed,low,taxonomy_term_hit_count
+lithium ion,battery_liquid_electrolytes_sei,9,0.11,observed,low,taxonomy_term_hit_count
+intercalation,solid_state_batteries_cathodes,9,0.11,observed,low,taxonomy_term_hit_count
+semiconductor,photoelectrochemistry_solar,9,0.11,observed,low,taxonomy_term_hit_count
+active site,electrocatalyst_design_active_sites,9,0.11,observed,low,taxonomy_term_hit_count
+active sites,,9,0.11,observed,low,title_bigram_frequency
+exchange membrane,,9,0.11,observed,low,title_bigram_frequency
+catalyst layer,membrane_electrolyzers_fuel_cells,8,0.098,observed,low,taxonomy_term_hit_count
+single atom,oxygen_reduction_pt_catalysts,8,0.098,observed,low,taxonomy_term_hit_count
+nanoscale,operando_spectroscopy_microscopy,8,0.098,observed,low,taxonomy_term_hit_count
+tandem,photoelectrochemistry_solar,8,0.098,observed,low,taxonomy_term_hit_count
+gas diffusion,membrane_electrolyzers_fuel_cells,7,0.085,observed,low,taxonomy_term_hit_count
+water oxidation,oxygen_evolution_water_oxidation,7,0.085,observed,low,taxonomy_term_hit_count
+ethylene,co2_co_reduction,7,0.085,observed,low,taxonomy_term_hit_count
+double layer,electrode_electrolyte_interface_edl,7,0.085,observed,low,taxonomy_term_hit_count
+X ray,operando_spectroscopy_microscopy,7,0.085,observed,low,taxonomy_term_hit_count
+insertion,battery_liquid_electrolytes_sei,7,0.085,observed,low,taxonomy_term_hit_count
+zinc,battery_liquid_electrolytes_sei,7,0.085,observed,low,taxonomy_term_hit_count
+photoelectro,photoelectrochemistry_solar,7,0.085,observed,low,taxonomy_term_hit_count
+dissolution,electrocatalyst_design_active_sites,7,0.085,observed,low,taxonomy_term_hit_count
+bipolar membrane,,7,0.085,observed,low,title_bigram_frequency
+electrochemical co2,,7,0.085,observed,low,title_bigram_frequency
+covalent organic,,7,0.085,observed,low,title_bigram_frequency
+oxygen reduction,oxygen_reduction_pt_catalysts,6,0.073,observed,low,taxonomy_term_hit_count
+ammonia,nitrogen_cycle_electrosynthesis,6,0.073,observed,low,taxonomy_term_hit_count
+energy storage,battery_liquid_electrolytes_sei,6,0.073,observed,low,taxonomy_term_hit_count
+Li ion,battery_liquid_electrolytes_sei,6,0.073,observed,low,taxonomy_term_hit_count
+silicon,battery_liquid_electrolytes_sei,6,0.073,observed,low,taxonomy_term_hit_count
+ceramic,ceramic_ionics_proton_conductors,6,0.073,observed,low,taxonomy_term_hit_count
+defect,ceramic_ionics_proton_conductors,6,0.073,observed,low,taxonomy_term_hit_count
+emission,energy_systems_policy_techno_economics,6,0.073,observed,low,taxonomy_term_hit_count
+vacanc,electrocatalyst_design_active_sites,6,0.073,observed,low,taxonomy_term_hit_count
+water electrolysis,membrane_electrolyzers_fuel_cells,5,0.061,observed,low,taxonomy_term_hit_count
+interfacial water,electrode_electrolyte_interface_edl,5,0.061,observed,low,taxonomy_term_hit_count
+proton transport,electrode_electrolyte_interface_edl,5,0.061,observed,low,taxonomy_term_hit_count
+adsorb,electrode_electrolyte_interface_edl,5,0.061,observed,low,taxonomy_term_hit_count
+interphase,battery_liquid_electrolytes_sei,5,0.061,observed,low,taxonomy_term_hit_count
+flow batter,battery_liquid_electrolytes_sei,5,0.061,observed,low,taxonomy_term_hit_count
+high voltage,solid_state_batteries_cathodes,5,0.061,observed,low,taxonomy_term_hit_count
+protonic,ceramic_ionics_proton_conductors,5,0.061,observed,low,taxonomy_term_hit_count
+proton conduct,ceramic_ionics_proton_conductors,5,0.061,observed,low,taxonomy_term_hit_count
+nanosheet,materials_synthesis_nanostructures,5,0.061,observed,low,taxonomy_term_hit_count
+high entropy,materials_synthesis_nanostructures,5,0.061,observed,low,taxonomy_term_hit_count
+faradaic,electroanalysis_kinetics_transport,5,0.061,observed,low,taxonomy_term_hit_count
+intermediate,electrocatalyst_design_active_sites,5,0.061,observed,low,taxonomy_term_hit_count
+solvation structure,,5,0.061,observed,low,title_bigram_frequency
+alkaline water,,5,0.061,observed,low,title_bigram_frequency
+proton exchange,,5,0.061,observed,low,title_bigram_frequency
+tandem solar,,5,0.061,observed,low,title_bigram_frequency
+joule available,,5,0.061,observed,low,title_bigram_frequency
+available online,,5,0.061,observed,low,title_bigram_frequency
+NiFe,oxygen_evolution_water_oxidation,4,0.049,observed,low,taxonomy_term_hit_count
+IrOx,oxygen_evolution_water_oxidation,4,0.049,observed,low,taxonomy_term_hit_count
+water splitting,oxygen_evolution_water_oxidation,4,0.049,observed,low,taxonomy_term_hit_count
+hydrogen evolution,hydrogen_evolution_oxidation,4,0.049,observed,low,taxonomy_term_hit_count
+water structure,electrode_electrolyte_interface_edl,4,0.049,observed,low,taxonomy_term_hit_count
+sodium ion,battery_liquid_electrolytes_sei,4,0.049,observed,low,taxonomy_term_hit_count
+dendrite,battery_liquid_electrolytes_sei,4,0.049,observed,low,taxonomy_term_hit_count
+graphite,battery_liquid_electrolytes_sei,4,0.049,observed,low,taxonomy_term_hit_count
+theor,theory_modeling_ml,4,0.049,observed,low,taxonomy_term_hit_count
+spinel,materials_synthesis_nanostructures,4,0.049,observed,low,taxonomy_term_hit_count
+sustainab,energy_systems_policy_techno_economics,4,0.049,observed,low,taxonomy_term_hit_count
+industrial,energy_systems_policy_techno_economics,4,0.049,observed,low,taxonomy_term_hit_count
+renewable,energy_systems_policy_techno_economics,4,0.049,observed,low,taxonomy_term_hit_count
+spin,electrocatalyst_design_active_sites,4,0.049,observed,low,taxonomy_term_hit_count
+coordination,molecular_surface_modification_sams,4,0.049,observed,low,taxonomy_term_hit_count
+lattice oxygen,,4,0.049,observed,low,title_bigram_frequency
+membrane wat,,4,0.049,observed,low,title_bigram_frequency
+fuel cells,,4,0.049,observed,low,title_bigram_frequency
+aqueous electrolyte,,4,0.049,observed,low,title_bigram_frequency
+reduction reaction,,4,0.049,observed,low,title_bigram_frequency
+charge transfer,,4,0.049,observed,low,title_bigram_frequency
+co2 electrolysis,,4,0.049,observed,low,title_bigram_frequency
+organic frameworks,,4,0.049,observed,low,title_bigram_frequency
+PEM,membrane_electrolyzers_fuel_cells,3,0.037,observed,low,taxonomy_term_hit_count
+polymer electrolyte,membrane_electrolyzers_fuel_cells,3,0.037,observed,low,taxonomy_term_hit_count
+acidic water,oxygen_evolution_water_oxidation,3,0.037,observed,low,taxonomy_term_hit_count
+hydrogen production,hydrogen_evolution_oxidation,3,0.037,observed,low,taxonomy_term_hit_count
+multicarbon,co2_co_reduction,3,0.037,observed,low,taxonomy_term_hit_count
+nanoconfine,electrode_electrolyte_interface_edl,3,0.037,observed,low,taxonomy_term_hit_count
+microscop,operando_spectroscopy_microscopy,3,0.037,observed,low,taxonomy_term_hit_count
+ultrafast,operando_spectroscopy_microscopy,3,0.037,observed,low,taxonomy_term_hit_count
+sulfide,solid_state_batteries_cathodes,3,0.037,observed,low,taxonomy_term_hit_count
+Li rich,solid_state_batteries_cathodes,3,0.037,observed,low,taxonomy_term_hit_count
+layered oxide,solid_state_batteries_cathodes,3,0.037,observed,low,taxonomy_term_hit_count
+solid oxide,ceramic_ionics_proton_conductors,3,0.037,observed,low,taxonomy_term_hit_count
+sulfide,materials_synthesis_nanostructures,3,0.037,observed,low,taxonomy_term_hit_count
+decarboni,energy_systems_policy_techno_economics,3,0.037,observed,low,taxonomy_term_hit_count
+voltammetr,electroanalysis_kinetics_transport,3,0.037,observed,low,taxonomy_term_hit_count
+sensing,electroanalysis_kinetics_transport,3,0.037,observed,low,taxonomy_term_hit_count
+bubble,electroanalysis_kinetics_transport,3,0.037,observed,low,taxonomy_term_hit_count
+surface oxygen,electrocatalyst_design_active_sites,3,0.037,observed,low,taxonomy_term_hit_count
+ligand,molecular_surface_modification_sams,3,0.037,observed,low,taxonomy_term_hit_count
+anion exchange membrane electrolyzer,membrane_electrolyzers_fuel_cells,11,0.1,inferred,low,analyst_expansion_of:membrane_electrolyzers_fuel_cells
+ionomer,membrane_electrolyzers_fuel_cells,10,0.1,inferred,low,analyst_expansion_of:membrane_electrolyzers_fuel_cells
+bipolar membrane,membrane_electrolyzers_fuel_cells,10,0.1,inferred,low,analyst_expansion_of:membrane_electrolyzers_fuel_cells
+potential of zero charge,electrode_electrolyte_interface_edl,9,0.1,inferred,low,analyst_expansion_of:electrode_electrolyte_interface_edl
+interfacial water structure,electrode_electrolyte_interface_edl,8,0.1,inferred,low,analyst_expansion_of:electrode_electrolyte_interface_edl
+cation effects electrocatalysis,electrode_electrolyte_interface_edl,3,0.1,inferred,low,analyst_expansion_of:electrode_electrolyte_interface_edl
+electrochemical double layer,electrode_electrolyte_interface_edl,1,0.1,inferred,low,analyst_expansion_of:electrode_electrolyte_interface_edl
+operando spectroscopy,operando_spectroscopy_microscopy,1,0.1,inferred,low,analyst_expansion_of:operando_spectroscopy_microscopy
+molecular surface modification of electrodes,molecular_surface_modification_sams,1,0.1,inferred,low,analyst_expansion_of:molecular_surface_modification_sams
+catalyst-coated membrane,membrane_electrolyzers_fuel_cells,0,0.1,inferred,low,analyst_expansion_of:membrane_electrolyzers_fuel_cells
+surface-enhanced Raman electrochemistry,operando_spectroscopy_microscopy,0,0.1,inferred,low,analyst_expansion_of:operando_spectroscopy_microscopy
+sum-frequency generation interface,operando_spectroscopy_microscopy,0,0.1,inferred,low,analyst_expansion_of:operando_spectroscopy_microscopy
+self-assembled monolayer electrode,molecular_surface_modification_sams,0,0.1,inferred,low,analyst_expansion_of:molecular_surface_modification_sams
+N-heterocyclic carbene monolayer,molecular_surface_modification_sams,0,0.1,inferred,low,analyst_expansion_of:molecular_surface_modification_sams

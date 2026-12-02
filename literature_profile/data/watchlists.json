@@ -1,0 +1,1936 @@
+{
+ "journals": [
+  {
+   "name": "Journal of the American Chemical Society",
+   "abbreviation": "J. Am. Chem. Soc.",
+   "tier": 1,
+   "weight": 0.1744,
+   "confidence": "high",
+   "basis": "observed"
+  },
+  {
+   "name": "Nature",
+   "abbreviation": "Nature",
+   "tier": 1,
+   "weight": 0.137,
+   "confidence": "high",
+   "basis": "observed"
+  },
+  {
+   "name": "ACS Catalysis",
+   "abbreviation": "ACS Catal.",
+   "tier": 1,
+   "weight": 0.1192,
+   "confidence": "high",
+   "basis": "observed"
+  },
+  {
+   "name": "ACS Energy Letters",
+   "abbreviation": "ACS Energy Lett.",
+   "tier": 1,
+   "weight": 0.1103,
+   "confidence": "high",
+   "basis": "observed"
+  },
+  {
+   "name": "Energy & Environmental Science",
+   "abbreviation": "Energy Environ. Sci.",
+   "tier": 2,
+   "weight": 0.0872,
+   "confidence": "high",
+   "basis": "observed"
+  },
+  {
+   "name": "ACS Applied Energy Materials",
+   "abbreviation": "ACS Appl. Energy Mater.",
+   "tier": 2,
+   "weight": 0.0801,
+   "confidence": "high",
+   "basis": "observed"
+  },
+  {
+   "name": "Chemistry of Materials",
+   "abbreviation": "Chem. Mater.",
+   "tier": 2,
+   "weight": 0.0658,
+   "confidence": "high",
+   "basis": "observed"
+  },
+  {
+   "name": "Nano Letters",
+   "abbreviation": "Nano Lett.",
+   "tier": 2,
+   "weight": 0.0409,
+   "confidence": "high",
+   "basis": "observed"
+  },
+  {
+   "name": "Nature Energy",
+   "abbreviation": "Nat. Energy",
+   "tier": 3,
+   "weight": 0.0374,
+   "confidence": "high",
+   "basis": "observed"
+  },
+  {
+   "name": "Nature Catalysis",
+   "abbreviation": "Nat. Catal.",
+   "tier": 3,
+   "weight": 0.0338,
+   "confidence": "medium",
+   "basis": "observed"
+  },
+  {
+   "name": "The Journal of Physical Chemistry Letters",
+   "abbreviation": "J. Phys. Chem. Lett.",
+   "tier": 3,
+   "weight": 0.0338,
+   "confidence": "medium",
+   "basis": "observed"
+  },
+  {
+   "name": "Nature Chemistry",
+   "abbreviation": "Nat. Chem.",
+   "tier": 3,
+   "weight": 0.0214,
+   "confidence": "medium",
+   "basis": "observed"
+  },
+  {
+   "name": "Science",
+   "abbreviation": "Science",
+   "tier": 3,
+   "weight": 0.0178,
+   "confidence": "medium",
+   "basis": "observed"
+  },
+  {
+   "name": "Joule",
+   "abbreviation": "Joule",
+   "tier": 3,
+   "weight": 0.0178,
+   "confidence": "medium",
+   "basis": "observed"
+  },
+  {
+   "name": "Nature Materials",
+   "abbreviation": "Nat. Mater.",
+   "tier": 3,
+   "weight": 0.0107,
+   "confidence": "low",
+   "basis": "observed"
+  },
+  {
+   "name": "Nature Reviews Materials",
+   "abbreviation": "Nat. Rev. Mater.",
+   "tier": 3,
+   "weight": 0.0071,
+   "confidence": "low",
+   "basis": "observed"
+  },
+  {
+   "name": "Nature Nanotechnology",
+   "abbreviation": "Nat. Nanotechnol.",
+   "tier": 3,
+   "weight": 0.0053,
+   "confidence": "low",
+   "basis": "observed"
+  }
+ ],
+ "authors": [
+  {
+   "name": "Serhiy Cherevko",
+   "openalex_id": "",
+   "tier": 1,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Marc T. M. Koper",
+   "openalex_id": "A5028485156",
+   "tier": 1,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred; also user-specified follow"
+  },
+  {
+   "name": "Thomas F. Jaramillo",
+   "openalex_id": "",
+   "tier": 1,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Thomas J. Schmidt",
+   "openalex_id": "",
+   "tier": 1,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Daniel G. Nocera",
+   "openalex_id": "",
+   "tier": 1,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Curtis P. Berlinguette",
+   "openalex_id": "",
+   "tier": 1,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Peter Strasser",
+   "openalex_id": "",
+   "tier": 1,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Shannon W. Boettcher",
+   "openalex_id": "",
+   "tier": 1,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Delia J. Milliron",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Edward H. Sargent",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Yang Shao-Horn",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Dirk Henkensmeier",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Jun Chen",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Michael V. Mirkin",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Tianyou Zhai",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Yanguang Li",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Yi Cui",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Adam Z. Weber",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Lei Wang",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Simon Thiele",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Wenjie Li",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Christopher Hahn",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Ivan P. Parkin",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Michal Bajdich",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Primož Jovanovič",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Qiang Li",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Thomas Böhm",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Wolfgang Schuhmann",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Xin Wang",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Yogesh Surendranath",
+   "openalex_id": "A5021899292",
+   "tier": 2,
+   "confidence": "user_specified",
+   "basis": "user-specified follow (observed counts shown)"
+  },
+  {
+   "name": "Yuhang Dai",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Markus Bierling",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Wei Zhang",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Eric B. Duoss",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Konrad Ehelebe",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Eric W. Lees",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Qunlei Wen",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Samuel S. Veroneau",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Agnes E. Thorarinsdottir",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Simon Fleischmann",
+   "openalex_id": "",
+   "tier": 2,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Kelsey A. Stoerzinger",
+   "openalex_id": "A5037449353",
+   "tier": 2,
+   "confidence": "user_specified",
+   "basis": "user-specified follow (observed counts shown)"
+  },
+  {
+   "name": "Felix Gunkel",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Feng Jiao",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "James M. Mayer",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Nathan S. Lewis",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Patrice Simon",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Young Moo Lee",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Alexis Grimaud",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Andrei Tokmakoff",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Andrej Singer",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Arumugam Manthiram",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Bo Yu",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Brent C. Melot",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Carl K. Brozek",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Csaba Janáky",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Daniel V. Esposito",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "David W. Flaherty",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Emily A. Carter",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Feng Lin",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Guihua Yu",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Haolong Li",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Harry L. Tuller",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "James R. Durrant",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Jianhui Hou",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Jing-Juan Xu",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Johannes Kasnatscheew",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Jun Ming",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Kimberly A. See",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Liqiang Mai",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Michael D. Fayer",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Michael D. McGehee",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Ning Yan",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Shu-Hong Yu",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Steven Holdcroft",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Tianshou Zhao",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Tong Li",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Véronique Balland",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Xiaoming Sun",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Yongbing Tang",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Yoonseob Kim",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Yoshiharu Uchimoto",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Luka Suhadolnik",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Christopher J. Barile",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Guanjie He",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Héctor D. Abruña",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Ib Chorkendorff",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Jan Rossmeisl",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Juan Herranz",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Long Chen",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Martin Winter",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Scott A. Chambers",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Victor A. Beck",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Wei Huang",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Wilson A. Smith",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Yushan Yan",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Ellen H. G. Backus",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Rik V. Mom",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Wenping Sun",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Koushik Barman",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "medium",
+   "basis": "observed(counts); tier=inferred"
+  },
+  {
+   "name": "Nanjun Chen",
+   "openalex_id": "",
+   "tier": 3,
+   "confidence": "low",
+   "basis": "observed(counts); tier=inferred"
+  }
+ ],
+ "keywords": [
+  {
+   "keyword": "oxide",
+   "topic": "materials_synthesis_nanostructures",
+   "weight": 1.0,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "catalyst",
+   "topic": "electrocatalyst_design_active_sites",
+   "weight": 0.89,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "ions",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.805,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "electrolyte",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.695,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "CO2",
+   "topic": "co2_co_reduction",
+   "weight": 0.683,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "membrane",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.659,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "battery",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.561,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "lithium",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.537,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "interfacial",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.305,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "interface",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.28,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "electrolysis",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.268,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "operando",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.268,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "molecular",
+   "topic": "molecular_surface_modification_sams",
+   "weight": 0.268,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "perovskite",
+   "topic": "materials_synthesis_nanostructures",
+   "weight": 0.256,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "cations",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.244,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "solar",
+   "topic": "photoelectrochemistry_solar",
+   "weight": 0.232,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "electrocatalyst",
+   "topic": "electrocatalyst_design_active_sites",
+   "weight": 0.22,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "spectroscop",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.207,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "anode",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.207,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "oxygen evolution",
+   "topic": "oxygen_evolution_water_oxidation",
+   "weight": 0.195,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "synthesis",
+   "topic": "materials_synthesis_nanostructures",
+   "weight": 0.195,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "kinetics",
+   "topic": "electroanalysis_kinetics_transport",
+   "weight": 0.195,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "electrolyzer",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.171,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "iridium",
+   "topic": "oxygen_evolution_water_oxidation",
+   "weight": 0.171,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "imaging",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.171,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "nanoparticle",
+   "topic": "materials_synthesis_nanostructures",
+   "weight": 0.171,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "co2 reduction",
+   "topic": "",
+   "weight": 0.171,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "in situ",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.159,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "cathode",
+   "topic": "solid_state_batteries_cathodes",
+   "weight": 0.159,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "photovolt",
+   "topic": "photoelectrochemistry_solar",
+   "weight": 0.159,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "diffusion",
+   "topic": "electroanalysis_kinetics_transport",
+   "weight": 0.159,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "bipolar",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.146,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "framework",
+   "topic": "materials_synthesis_nanostructures",
+   "weight": 0.146,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "abstract available",
+   "topic": "",
+   "weight": 0.146,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "anion exchange",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.134,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "fuel cell",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.134,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "in situ",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.134,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "solvation",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.134,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "ion transport",
+   "topic": "ceramic_ionics_proton_conductors",
+   "weight": 0.134,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "metal oxide",
+   "topic": "",
+   "weight": 0.134,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "ionomer",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.122,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "seawater",
+   "topic": "oxygen_evolution_water_oxidation",
+   "weight": 0.122,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "lithium metal",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.122,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "solid state",
+   "topic": "solid_state_batteries_cathodes",
+   "weight": 0.122,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "solid electrolyte",
+   "topic": "solid_state_batteries_cathodes",
+   "weight": 0.122,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "alloy",
+   "topic": "materials_synthesis_nanostructures",
+   "weight": 0.122,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "cost",
+   "topic": "energy_systems_policy_techno_economics",
+   "weight": 0.122,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "selectivity",
+   "topic": "electrocatalyst_design_active_sites",
+   "weight": 0.122,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "solar cells",
+   "topic": "",
+   "weight": 0.122,
+   "basis": "observed",
+   "confidence": "medium"
+  },
+  {
+   "keyword": "platinum",
+   "topic": "oxygen_reduction_pt_catalysts",
+   "weight": 0.11,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "lithium ion",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.11,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "intercalation",
+   "topic": "solid_state_batteries_cathodes",
+   "weight": 0.11,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "semiconductor",
+   "topic": "photoelectrochemistry_solar",
+   "weight": 0.11,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "active site",
+   "topic": "electrocatalyst_design_active_sites",
+   "weight": 0.11,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "active sites",
+   "topic": "",
+   "weight": 0.11,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "exchange membrane",
+   "topic": "",
+   "weight": 0.11,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "catalyst layer",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.098,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "single atom",
+   "topic": "oxygen_reduction_pt_catalysts",
+   "weight": 0.098,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "nanoscale",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.098,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "tandem",
+   "topic": "photoelectrochemistry_solar",
+   "weight": 0.098,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "gas diffusion",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "water oxidation",
+   "topic": "oxygen_evolution_water_oxidation",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "ethylene",
+   "topic": "co2_co_reduction",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "double layer",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "X ray",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "insertion",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "zinc",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "photoelectro",
+   "topic": "photoelectrochemistry_solar",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "dissolution",
+   "topic": "electrocatalyst_design_active_sites",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "bipolar membrane",
+   "topic": "",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "electrochemical co2",
+   "topic": "",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "covalent organic",
+   "topic": "",
+   "weight": 0.085,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "oxygen reduction",
+   "topic": "oxygen_reduction_pt_catalysts",
+   "weight": 0.073,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "ammonia",
+   "topic": "nitrogen_cycle_electrosynthesis",
+   "weight": 0.073,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "energy storage",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.073,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "Li ion",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.073,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "silicon",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.073,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "ceramic",
+   "topic": "ceramic_ionics_proton_conductors",
+   "weight": 0.073,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "defect",
+   "topic": "ceramic_ionics_proton_conductors",
+   "weight": 0.073,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "emission",
+   "topic": "energy_systems_policy_techno_economics",
+   "weight": 0.073,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "vacanc",
+   "topic": "electrocatalyst_design_active_sites",
+   "weight": 0.073,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "water electrolysis",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "interfacial water",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "proton transport",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "adsorb",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "interphase",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "flow batter",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "high voltage",
+   "topic": "solid_state_batteries_cathodes",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "protonic",
+   "topic": "ceramic_ionics_proton_conductors",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "proton conduct",
+   "topic": "ceramic_ionics_proton_conductors",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "nanosheet",
+   "topic": "materials_synthesis_nanostructures",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "high entropy",
+   "topic": "materials_synthesis_nanostructures",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "faradaic",
+   "topic": "electroanalysis_kinetics_transport",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "intermediate",
+   "topic": "electrocatalyst_design_active_sites",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "solvation structure",
+   "topic": "",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "alkaline water",
+   "topic": "",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "proton exchange",
+   "topic": "",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "tandem solar",
+   "topic": "",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "joule available",
+   "topic": "",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "available online",
+   "topic": "",
+   "weight": 0.061,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "NiFe",
+   "topic": "oxygen_evolution_water_oxidation",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "IrOx",
+   "topic": "oxygen_evolution_water_oxidation",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "water splitting",
+   "topic": "oxygen_evolution_water_oxidation",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "hydrogen evolution",
+   "topic": "hydrogen_evolution_oxidation",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "water structure",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "sodium ion",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "dendrite",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "graphite",
+   "topic": "battery_liquid_electrolytes_sei",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "theor",
+   "topic": "theory_modeling_ml",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "spinel",
+   "topic": "materials_synthesis_nanostructures",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "sustainab",
+   "topic": "energy_systems_policy_techno_economics",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "industrial",
+   "topic": "energy_systems_policy_techno_economics",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "renewable",
+   "topic": "energy_systems_policy_techno_economics",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "spin",
+   "topic": "electrocatalyst_design_active_sites",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "coordination",
+   "topic": "molecular_surface_modification_sams",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "lattice oxygen",
+   "topic": "",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "membrane wat",
+   "topic": "",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "fuel cells",
+   "topic": "",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "aqueous electrolyte",
+   "topic": "",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "reduction reaction",
+   "topic": "",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "charge transfer",
+   "topic": "",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "co2 electrolysis",
+   "topic": "",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "organic frameworks",
+   "topic": "",
+   "weight": 0.049,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "PEM",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "polymer electrolyte",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "acidic water",
+   "topic": "oxygen_evolution_water_oxidation",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "hydrogen production",
+   "topic": "hydrogen_evolution_oxidation",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "multicarbon",
+   "topic": "co2_co_reduction",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "nanoconfine",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "microscop",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "ultrafast",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "sulfide",
+   "topic": "solid_state_batteries_cathodes",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "Li rich",
+   "topic": "solid_state_batteries_cathodes",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "layered oxide",
+   "topic": "solid_state_batteries_cathodes",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "solid oxide",
+   "topic": "ceramic_ionics_proton_conductors",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "sulfide",
+   "topic": "materials_synthesis_nanostructures",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "decarboni",
+   "topic": "energy_systems_policy_techno_economics",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "voltammetr",
+   "topic": "electroanalysis_kinetics_transport",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "sensing",
+   "topic": "electroanalysis_kinetics_transport",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "bubble",
+   "topic": "electroanalysis_kinetics_transport",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "surface oxygen",
+   "topic": "electrocatalyst_design_active_sites",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "ligand",
+   "topic": "molecular_surface_modification_sams",
+   "weight": 0.037,
+   "basis": "observed",
+   "confidence": "low"
+  },
+  {
+   "keyword": "anion exchange membrane electrolyzer",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "ionomer",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "bipolar membrane",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "potential of zero charge",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "interfacial water structure",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "cation effects electrocatalysis",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "electrochemical double layer",
+   "topic": "electrode_electrolyte_interface_edl",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "operando spectroscopy",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "molecular surface modification of electrodes",
+   "topic": "molecular_surface_modification_sams",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "catalyst-coated membrane",
+   "topic": "membrane_electrolyzers_fuel_cells",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "surface-enhanced Raman electrochemistry",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "sum-frequency generation interface",
+   "topic": "operando_spectroscopy_microscopy",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "self-assembled monolayer electrode",
+   "topic": "molecular_surface_modification_sams",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  },
+  {
+   "keyword": "N-heterocyclic carbene monolayer",
+   "topic": "molecular_surface_modification_sams",
+   "weight": 0.1,
+   "basis": "inferred",
+   "confidence": "low"
+  }
+ ]
+}

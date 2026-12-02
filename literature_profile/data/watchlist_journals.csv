@@ -1,0 +1,18 @@
+rank,journal,abbreviation,publisher,n_publications,share_of_resolved,cumulative_share,watch_tier,basis,confidence
+1,Journal of the American Chemical Society,J. Am. Chem. Soc.,American Chemical Society,98,0.1744,0.1744,1,observed,high
+2,Nature,Nature,Springer Nature,77,0.137,0.3114,1,observed,high
+3,ACS Catalysis,ACS Catal.,American Chemical Society,67,0.1192,0.4306,1,observed,high
+4,ACS Energy Letters,ACS Energy Lett.,American Chemical Society,62,0.1103,0.5409,1,observed,high
+5,Energy & Environmental Science,Energy Environ. Sci.,Royal Society of Chemistry,49,0.0872,0.6281,2,observed,high
+6,ACS Applied Energy Materials,ACS Appl. Energy Mater.,American Chemical Society,45,0.0801,0.7082,2,observed,high
+7,Chemistry of Materials,Chem. Mater.,American Chemical Society,37,0.0658,0.774,2,observed,high
+8,Nano Letters,Nano Lett.,American Chemical Society,23,0.0409,0.8149,2,observed,high
+9,Nature Energy,Nat. Energy,Springer Nature,21,0.0374,0.8523,3,observed,high
+10,Nature Catalysis,Nat. Catal.,Springer Nature,19,0.0338,0.8861,3,observed,medium
+11,The Journal of Physical Chemistry Letters,J. Phys. Chem. Lett.,American Chemical Society,19,0.0338,0.9199,3,observed,medium
+12,Nature Chemistry,Nat. Chem.,Springer Nature,12,0.0214,0.9413,3,observed,medium
+13,Science,Science,AAAS,10,0.0178,0.9591,3,observed,medium
+14,Joule,Joule,Cell Press/Elsevier,10,0.0178,0.9769,3,observed,medium
+15,Nature Materials,Nat. Mater.,Springer Nature,6,0.0107,0.9875,3,observed,low
+16,Nature Reviews Materials,Nat. Rev. Mater.,Springer Nature,4,0.0071,0.9947,3,observed,low
+17,Nature Nanotechnology,Nat. Nanotechnol.,Springer Nature,3,0.0053,1.0,3,observed,low
