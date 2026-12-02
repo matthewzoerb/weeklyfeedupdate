@@ -53,6 +53,7 @@ def fetch_candidates(start, end):
                 "journal": ((w.get("primary_location") or {}).get("source") or {}).get("display_name", ""),
                 "date": w.get("publication_date"),
                 "abstract": abstract_text(w.get("abstract_inverted_index"))[:1800],
+                "score": w.get("relevance_score") or 0,
             }
     return list(seen.values())
 
@@ -90,6 +91,23 @@ Return ONLY JSON: [{{"index": <int>, "why": "<note>"}}, ...] ordered most to lea
     return json.loads(text)
 
 
+def snippet(text, limit=450):
+    if not text:
+        return "(No abstract available.)"
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    end = max(cut.rfind(". "), cut.rfind("? "))
+    return (cut[: end + 1] if end > 150 else cut.rsplit(" ", 1)[0] + "...")
+
+
+def fallback_picks(cands):
+    """No API key: rank by OpenAlex relevance, show abstract excerpt."""
+    ranked = sorted(range(len(cands)), key=lambda i: cands[i]["score"], reverse=True)
+    return [{"index": i, "why": snippet(cands[i]["abstract"]), "label": "Abstract excerpt"}
+            for i in ranked[: CFG["max_papers_in_briefing"]]]
+
+
 def main():
     end = dt.date.today()
     start = end - dt.timedelta(days=CFG["days_back"])
@@ -99,7 +117,7 @@ def main():
     if not cands:
         lines.append("No candidate papers found this week.")
     else:
-        picks = ask_claude(cands)
+        picks = ask_claude(cands) if os.environ.get("ANTHROPIC_API_KEY") else fallback_picks(cands)
         for n, p in enumerate(picks, 1):
             c = cands[p["index"]]
             lines += [
@@ -108,10 +126,10 @@ def main():
                 f"*{c['journal']}, {c['date']}*  ",
                 f"**DOI:** [{c['doi'].replace('https://doi.org/', '')}]({c['doi']})",
                 "",
-                f"**Why it matters:** {p['why']}",
+                f"**{p.get('label', 'Why it matters')}:** {p['why']}",
                 "",
             ]
-        lines.append("---\n*Notes are generated from abstracts only; read the paper before relying on them.*")
+        lines.append("---\n*Ranked by OpenAlex relevance; excerpts are from abstracts. Read the paper before relying on them.*")
     out = "\n".join(lines)
     os.makedirs("briefings", exist_ok=True)
     path = f"briefings/{end}.md"
