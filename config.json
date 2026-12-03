@@ -19,6 +19,9 @@
     "Marc T. M. Koper (Leiden)": "A5028485156",
     "Kelsey A. Stoerzinger (Oregon State)": "A5037449353"
   },
+  "watched_author_names": {
+    "Benjamin Kafin (Oregon, Nazin lab)": "Benjamin Kafin"
+  },
   "journal_only": true,
   "min_score": 3,
   "max_watchlist_author_papers": 10,

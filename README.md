@@ -17,5 +17,8 @@ Each entry: title, first and last author, journal/date, hyperlinked DOI, and a s
 `feed.py` scores each candidate from `literature_profile/data/watchlists.json` and `config.json`:
 journal tier (+1 to +2), watched author in first/last position (+1 to +3), your own `my_keywords` (+3 each, cap 6), lab keywords (+1 each, generic ones +0.3, cap 4), and `exclude_terms` (-6 each). Papers need `min_score` (default 3). Journal-only by default (drops Zenodo/repositories). Each entry prints its score and reasons. Tier 1-2 watchlist authors are resolved to OpenAlex IDs on the first run (cached in `literature_profile/data/author_ids.json`; ambiguous names stay blank). Edit `config.json` to tune everything.
 
+## Following authors
+`watched_authors` in `config.json` follows authors by OpenAlex ID (`"Label": "A50..."`). For someone with no OpenAlex profile yet (e.g. a student before their first paper), add them to `watched_author_names` instead (`"Label": "Full Name"`); the feed then matches the name as printed on the paper. Both show up under "Papers from authors you follow", preprints included. Once the person has an OpenAlex ID you can move them to `watched_authors`.
+
 ## Email delivery
 Add these repo secrets (Settings > Secrets and variables > Actions) and each briefing is emailed after it is generated: `SMTP_HOST`, `SMTP_USER`, `SMTP_PASSWORD`, optionally `SMTP_PORT` (default 587), `EMAIL_TO` (default Matthew.zoerb@berkeley.edu), `EMAIL_FROM`. For Gmail use `smtp.gmail.com`, your address, and an app password. Without them the workflow opens a GitHub issue instead (GitHub emails that to your account).
