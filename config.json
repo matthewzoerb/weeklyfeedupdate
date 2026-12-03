@@ -17,7 +17,14 @@
   "watched_authors": {
     "Yogesh Surendranath (MIT)": "A5021899292",
     "Marc T. M. Koper (Leiden)": "A5028485156",
-    "Kelsey A. Stoerzinger (Oregon State)": "A5037449353"
+    "Kelsey A. Stoerzinger (Minnesota, MARIE PI)": "A5037449353",
+    "Bharat Jalan (Minnesota, MARIE)": "A5067013123",
+    "Matthew Neurock (Minnesota, MARIE)": "A5010884148",
+    "Ted M. Pappenfus (Minnesota Morris, MARIE)": "A5028583699",
+    "Shannon W. Boettcher (UC Berkeley, MARIE)": "A5032458792",
+    "Gary S. Harlow (Oregon, MARIE)": "A5089330808",
+    "George V. Nazin (Oregon, MARIE)": "A5069723022",
+    "Cathleen M. Crudden (Queen's, MARIE)": "A5048301965"
   },
   "journal_only": true,
   "min_score": 3,
