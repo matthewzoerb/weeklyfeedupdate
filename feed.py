@@ -167,26 +167,6 @@ def fetch_by_authors(id_to_label, start, end):
     return list(out.values())
 
 
-def fetch_by_names(label_to_name, start, end):
-    """Followed authors without an OpenAlex profile yet: match the name as printed on the paper.
-    Includes preprints (e.g. ChemRxiv, arXiv), like the ID-based follow."""
-    out = {}
-    for label, name in label_to_name.items():
-        flt = f"raw_author_name.search:{name},from_publication_date:{start},to_publication_date:{end},has_doi:true"
-        p = {"filter": flt, "per-page": 50, "sort": "publication_date:desc", "select": SELECT, "mailto": MAILTO}
-        try:
-            data = http_json("https://api.openalex.org/works?" + urllib.parse.urlencode(p))
-        except Exception as e:
-            print(f"warn: name fetch '{name}' failed: {e}", file=sys.stderr); continue
-        for w in (data or {}).get("results", []):
-            c = safe_cand(w)
-            if not c: continue
-            c["followed"] = [label]
-            out[c["doi"]] = c
-        time.sleep(0.1)
-    return list(out.values())
-
-
 def resolve_watchlist_authors():
     """Resolve tier 1-2 watchlist authors (that are not already followed) to OpenAlex IDs; cached in repo."""
     cache = json.load(open(AUTHOR_CACHE)) if os.path.exists(AUTHOR_CACHE) else {}
@@ -238,13 +218,6 @@ def main():
     S, E = start.isoformat(), end.isoformat()
     followed_ids = {v: k for k, v in CFG.get("watched_authors", {}).items()}
     followed = fetch_by_authors(followed_ids, S, E)
-    by_doi = {c["doi"]: c for c in followed}
-    for c in fetch_by_names(CFG.get("watched_author_names", {}), S, E):
-        if c["doi"] in by_doi:
-            by_doi[c["doi"]]["followed"] = sorted(set(by_doi[c["doi"]]["followed"]) | set(c["followed"]))
-        else:
-            by_doi[c["doi"]] = c
-    followed = list(by_doi.values())
     seen = {c["doi"] for c in followed}
     lines = [f"# Weekly research briefing: {start} to {end}", "", "# Papers from authors you follow", ""]
     if followed:
